@@ -1,0 +1,737 @@
+/* ─── Dark Mode CSS Variables ─────────────────────────────────────────────── */
+
+:root {
+  --bg-primary: #f5f7fa;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #fafafa;
+  --text-primary: #1a1a1a;
+  --text-secondary: #5f6368;
+  --text-tertiary: #757575;
+  --border-color: rgba(0, 0, 0, 0.08);
+  --border-light: rgba(0, 0, 0, 0.06);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+  --accent-primary: #4caf50;
+  --accent-secondary: #2e7d32;
+  --hover-bg: #f5f9f6;
+  --active-bg: linear-gradient(90deg, #e8f5e9 0%, #f1f8f4 100%);
+  --card-bg: #ffffff;
+  --input-bg: #ffffff;
+  --code-bg: #f5f5f5;
+}
+
+.dark-mode,
+html.dark-mode {
+  /* Backgrounds — deep navy-slate, not pure black */
+  --bg-primary: #111827;
+  --bg-secondary: #1f2937;
+  --bg-tertiary: #283548;
+  /* Text — warm off-white, not harsh pure white */
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-tertiary: #64748b;
+  /* Borders — subtle, visible but not glaring */
+  --border-color: rgba(148, 163, 184, 0.15);
+  --border-light: rgba(148, 163, 184, 0.08);
+  /* Shadows — deeper for dark bg */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.6);
+  /* Accent — slightly brighter green for dark bg readability */
+  --accent-primary: #4ade80;
+  --accent-secondary: #22c55e;
+  --hover-bg: #2d3f30;
+  --active-bg: linear-gradient(90deg, #1a3a22 0%, #1e3329 100%);
+  --card-bg: #1e2a3a;
+  --input-bg: #1a2332;
+  --code-bg: #0f172a;
+}
+
+/* ─── Base App ────────────────────────────────────────────────────────────── */
+
+.dark-mode body,
+.dark-mode .dashboard-app {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.dark-mode .main-content {
+  background: var(--bg-primary);
+}
+
+/* ─── Sidebar ─────────────────────────────────────────────────────────────── */
+
+.sidebar.dark {
+  background: var(--bg-secondary);
+  border-right: 1px solid var(--border-color);
+  box-shadow: 2px 0 20px rgba(0, 0, 0, 0.4);
+}
+
+.sidebar.dark .sidebar-header {
+  background: linear-gradient(135deg, #1a2535 0%, #1f2937 100%);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.sidebar.dark .logo-text {
+  background: linear-gradient(135deg, #4ade80 0%, #22c55e 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.sidebar.dark .version-badge {
+  background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+  color: #fff;
+}
+
+.sidebar.dark .collapse-btn {
+  background: var(--bg-tertiary);
+  border-color: var(--border-color);
+  color: var(--text-secondary);
+}
+
+.sidebar.dark .collapse-btn:hover {
+  background: var(--accent-primary);
+  color: #fff;
+  border-color: var(--accent-primary);
+}
+
+.sidebar.dark .nav-label {
+  color: var(--text-tertiary);
+  letter-spacing: 0.08em;
+}
+
+.sidebar.dark .nav-item {
+  color: var(--text-secondary);
+}
+
+.sidebar.dark .nav-item:hover {
+  background: var(--hover-bg);
+  color: var(--text-primary);
+}
+
+.sidebar.dark .nav-item.active,
+.dark-mode .sidebar .nav-item.active {
+  background: var(--active-bg);
+  color: #ffffff !important;
+  border-left: 3px solid var(--accent-primary);
+}
+
+.sidebar.dark .nav-item.active .nav-icon svg,
+.dark-mode .sidebar .nav-item.active .nav-icon svg {
+  stroke: #ffffff !important;
+}
+
+.sidebar.dark .quick-action {
+  background: rgba(74, 222, 128, 0.08);
+  border-color: rgba(74, 222, 128, 0.25);
+  color: var(--accent-primary);
+}
+
+.sidebar.dark .quick-action:hover {
+  background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+  color: #fff;
+}
+
+.sidebar.dark .sidebar-footer {
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border-color);
+}
+
+.sidebar.dark .stats-card {
+  background: var(--card-bg);
+  border-color: var(--border-color);
+}
+
+.sidebar.dark .stat-label {
+  color: var(--text-tertiary);
+}
+
+.sidebar.dark .stat-value {
+  background: linear-gradient(135deg, #4ade80 0%, #22c55e 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.sidebar.dark .system-status {
+  color: var(--text-secondary);
+}
+
+/* ─── TopBar ──────────────────────────────────────────────────────────────── */
+
+.dark-mode .topbar {
+  background: rgba(31, 41, 55, 0.97);
+  border-bottom: 1px solid var(--border-color);
+  backdrop-filter: blur(20px);
+}
+
+.dark-mode .breadcrumb-item {
+  color: var(--text-secondary);
+}
+
+.dark-mode .breadcrumb-item.active {
+  color: var(--accent-primary);
+  font-weight: 600;
+}
+
+.dark-mode .breadcrumb-separator {
+  color: var(--text-tertiary);
+}
+
+.dark-mode .action-icon {
+  background: var(--bg-tertiary);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-color);
+}
+
+.dark-mode .action-icon:hover {
+  background: var(--hover-bg);
+  color: var(--text-primary);
+}
+
+.dark-mode .dark-mode-toggle {
+  background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+  border-color: #fbbf24;
+  box-shadow: 0 2px 8px rgba(251, 191, 36, 0.3);
+}
+
+/* Language selector */
+.dark-mode .lang-btn {
+  background: var(--bg-tertiary);
+  border-color: var(--border-color);
+  color: var(--text-primary);
+}
+
+.dark-mode .lang-btn:hover {
+  background: var(--hover-bg);
+  border-color: var(--accent-primary);
+}
+
+.dark-mode .lang-code {
+  color: var(--text-primary);
+}
+
+.dark-mode .lang-arrow {
+  color: var(--text-tertiary);
+}
+
+.dark-mode .lang-dropdown {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-lg);
+}
+
+.dark-mode .lang-header {
+  border-bottom: 1px solid var(--border-color);
+}
+
+.dark-mode .lang-title {
+  color: var(--text-primary);
+}
+
+.dark-mode .lang-option {
+  color: var(--text-primary);
+}
+
+.dark-mode .lang-option:hover {
+  background: var(--hover-bg);
+}
+
+.dark-mode .lang-option.active {
+  background: rgba(74, 222, 128, 0.1);
+}
+
+.dark-mode .lang-option .lang-name {
+  color: var(--text-primary);
+}
+
+.dark-mode .lang-check {
+  color: var(--accent-primary);
+}
+
+/* Icon buttons */
+.dark-mode .icon-btn {
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+}
+
+.dark-mode .icon-btn:hover {
+  background: var(--hover-bg);
+  color: var(--text-primary);
+}
+
+.dark-mode .notification-dot {
+  border-color: var(--bg-secondary);
+}
+
+/* User profile */
+.dark-mode .user-profile {
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+}
+
+.dark-mode .user-profile:hover {
+  background: var(--hover-bg);
+  border-color: var(--accent-primary);
+}
+
+.dark-mode .user-name {
+  color: var(--text-primary);
+}
+
+.dark-mode .user-role {
+  color: var(--text-tertiary);
+}
+
+/* ─── Cards ───────────────────────────────────────────────────────────────── */
+
+.dark-mode .history-card,
+.dark-mode .metric-card,
+.dark-mode .agent-card,
+.dark-mode .insight-card,
+.dark-mode .scheme-card,
+.dark-mode .weather-card {
+  background: var(--card-bg);
+  border-color: var(--border-color);
+  box-shadow: var(--shadow-sm);
+  color: var(--text-primary);
+}
+
+.dark-mode .history-card:hover,
+.dark-mode .metric-card:hover,
+.dark-mode .agent-card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: rgba(74, 222, 128, 0.4);
+}
+
+/* SmartDashboard Tailwind cards */
+.dark-mode .bg-white {
+  background: var(--card-bg) !important;
+  border-color: var(--border-color) !important;
+}
+
+.dark-mode .text-gray-700,
+.dark-mode .text-gray-800 {
+  color: var(--text-primary) !important;
+}
+
+.dark-mode .text-gray-500,
+.dark-mode .text-gray-600 {
+  color: var(--text-secondary) !important;
+}
+
+.dark-mode .text-gray-400 {
+  color: var(--text-tertiary) !important;
+}
+
+.dark-mode .border-gray-100,
+.dark-mode .border-gray-50 {
+  border-color: var(--border-color) !important;
+}
+
+.dark-mode .bg-gray-50,
+.dark-mode .bg-gray-50\/50 {
+  background: rgba(255, 255, 255, 0.03) !important;
+}
+
+.dark-mode .bg-gray-100 {
+  background: var(--bg-tertiary) !important;
+}
+
+/* ─── Form Elements ───────────────────────────────────────────────────────── */
+
+.dark-mode input[type="text"],
+.dark-mode input[type="search"],
+.dark-mode textarea,
+.dark-mode select {
+  background: var(--input-bg);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+.dark-mode input[type="text"]:focus,
+.dark-mode input[type="search"]:focus,
+.dark-mode textarea:focus,
+.dark-mode select:focus {
+  border-color: var(--accent-primary);
+  background: var(--bg-tertiary);
+  box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.12);
+}
+
+.dark-mode input::placeholder,
+.dark-mode textarea::placeholder {
+  color: var(--text-tertiary);
+}
+
+.dark-mode .query-form input {
+  background: var(--input-bg);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+/* ─── Buttons ─────────────────────────────────────────────────────────────── */
+
+.dark-mode button.action-btn.primary {
+  background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(34, 197, 94, 0.3);
+}
+
+.dark-mode button.action-btn.primary:hover {
+  box-shadow: 0 4px 16px rgba(34, 197, 94, 0.45);
+}
+
+.dark-mode .scheme-btn,
+.dark-mode .link-btn {
+  background: var(--bg-tertiary);
+  color: var(--accent-primary);
+  border-color: var(--border-color);
+}
+
+.dark-mode .scheme-btn:hover,
+.dark-mode .link-btn:hover {
+  background: var(--hover-bg);
+  border-color: var(--accent-primary);
+}
+
+/* ─── Tags & Badges ───────────────────────────────────────────────────────── */
+
+.dark-mode .intent-tag,
+.dark-mode .status-badge,
+.dark-mode .scheme-badge {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+}
+
+.dark-mode .agent-status.active {
+  background: rgba(74, 222, 128, 0.15);
+  color: var(--accent-primary);
+  border-color: rgba(74, 222, 128, 0.3);
+}
+
+.dark-mode .agent-status.inactive {
+  background: rgba(100, 116, 139, 0.15);
+  color: var(--text-tertiary);
+  border-color: var(--border-color);
+}
+
+.dark-mode .nav-badge {
+  background: #ef4444;
+  color: #fff;
+}
+
+/* ─── View Container & Headers ────────────────────────────────────────────── */
+
+.dark-mode .view-container {
+  color: var(--text-primary);
+  background: var(--bg-primary);
+}
+
+.dark-mode .view-header h2 {
+  color: var(--text-primary);
+}
+
+.dark-mode .view-description {
+  color: var(--text-secondary);
+}
+
+/* ─── Loading & Empty States ──────────────────────────────────────────────── */
+
+.dark-mode .loading-message,
+.dark-mode .no-data-message {
+  background: var(--bg-tertiary);
+  color: var(--text-secondary);
+  border-color: var(--border-color);
+}
+
+/* ─── Analytics ───────────────────────────────────────────────────────────── */
+
+.dark-mode .metric-value {
+  color: var(--text-primary);
+}
+
+.dark-mode .metric-label {
+  color: var(--text-secondary);
+}
+
+.dark-mode .metric-change {
+  color: var(--text-tertiary);
+}
+
+.dark-mode .metric-change.positive {
+  color: var(--accent-primary);
+}
+
+.dark-mode .metric-change.negative {
+  color: #f87171;
+}
+
+.dark-mode .intent-bar .bar {
+  background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary));
+}
+
+.dark-mode .intent-bar .bar-label {
+  color: var(--text-secondary);
+}
+
+.dark-mode .query-item {
+  background: var(--bg-tertiary);
+  border-color: var(--border-color);
+}
+
+.dark-mode .query-rank {
+  color: var(--accent-primary);
+}
+
+.dark-mode .query-text {
+  color: var(--text-primary);
+}
+
+.dark-mode .query-count {
+  color: var(--text-secondary);
+}
+
+/* ─── Agent Monitor ───────────────────────────────────────────────────────── */
+
+.dark-mode .agent-card {
+  background: var(--card-bg);
+}
+
+.dark-mode .agent-header h3 {
+  color: var(--text-primary);
+}
+
+.dark-mode .stat-label {
+  color: var(--text-tertiary);
+}
+
+.dark-mode .stat-value {
+  color: var(--text-primary);
+}
+
+.dark-mode .activity-info span {
+  color: var(--text-secondary) !important;
+}
+
+/* ─── Insights ────────────────────────────────────────────────────────────── */
+
+.dark-mode .insight-card {
+  background: var(--card-bg);
+}
+
+.dark-mode .insight-card.success {
+  border-left: 4px solid var(--accent-primary);
+  background: rgba(74, 222, 128, 0.05);
+}
+
+.dark-mode .insight-card.alert {
+  border-left: 4px solid #f87171;
+  background: rgba(248, 113, 113, 0.05);
+}
+
+.dark-mode .insight-card.info {
+  border-left: 4px solid #60a5fa;
+  background: rgba(96, 165, 250, 0.05);
+}
+
+.dark-mode .insight-content h3 {
+  color: var(--text-primary);
+}
+
+.dark-mode .insight-content p {
+  color: var(--text-secondary);
+}
+
+.dark-mode .insight-time {
+  color: var(--text-tertiary);
+}
+
+/* ─── Weather ─────────────────────────────────────────────────────────────── */
+
+.dark-mode .weather-current {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+}
+
+.dark-mode .weather-temp {
+  color: var(--text-primary);
+}
+
+.dark-mode .weather-condition {
+  color: var(--text-secondary);
+}
+
+.dark-mode .weather-details .detail-item {
+  color: var(--text-secondary);
+}
+
+.dark-mode .forecast-day {
+  background: var(--bg-tertiary);
+  border-color: var(--border-color);
+}
+
+.dark-mode .forecast-day-name {
+  color: var(--text-secondary);
+}
+
+.dark-mode .forecast-temp {
+  color: var(--text-primary);
+}
+
+.dark-mode .advisory-item {
+  border-color: var(--border-color);
+}
+
+.dark-mode .advisory-item p {
+  color: var(--text-primary);
+}
+
+.dark-mode .weather-updated {
+  color: var(--text-tertiary);
+}
+
+/* ─── Schemes ─────────────────────────────────────────────────────────────── */
+
+.dark-mode .scheme-card {
+  background: var(--card-bg);
+}
+
+.dark-mode .scheme-card h3 {
+  color: var(--text-primary);
+}
+
+.dark-mode .scheme-description {
+  color: var(--text-secondary);
+}
+
+.dark-mode .detail-label {
+  color: var(--text-tertiary);
+}
+
+.dark-mode .scheme-search {
+  background: var(--input-bg);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+/* ─── Query History ───────────────────────────────────────────────────────── */
+
+.dark-mode .history-card {
+  background: var(--card-bg);
+}
+
+.dark-mode .history-query {
+  color: var(--text-primary);
+}
+
+.dark-mode .history-time {
+  color: var(--text-tertiary);
+}
+
+.dark-mode .status-badge.success {
+  background: rgba(74, 222, 128, 0.15);
+  color: var(--accent-primary);
+}
+
+/* ─── Result Display ──────────────────────────────────────────────────────── */
+
+.dark-mode .result-container {
+  background: var(--card-bg);
+  border-color: var(--border-color);
+}
+
+.dark-mode .result-section h3 {
+  color: var(--text-primary);
+}
+
+.dark-mode .result-section p,
+.dark-mode .result-section li {
+  color: var(--text-secondary);
+}
+
+.dark-mode .entity-tag {
+  background: rgba(74, 222, 128, 0.1);
+  color: var(--accent-primary);
+  border: 1px solid rgba(74, 222, 128, 0.25);
+}
+
+/* ─── Knowledge Graph ─────────────────────────────────────────────────────── */
+
+.dark-mode .kg-container,
+.dark-mode .kg-viz-container {
+  background: var(--card-bg);
+  border-color: var(--border-color);
+}
+
+.dark-mode .kg-toolbar,
+.dark-mode .kg-controls-bar {
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+.dark-mode .kg-info-panel,
+.dark-mode .kg-node-panel {
+  background: var(--card-bg);
+  border-left: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+.dark-mode .kg-canvas-wrapper {
+  background: #0d1b2a;
+}
+
+/* ─── Error Display ───────────────────────────────────────────────────────── */
+
+.dark-mode .error-container {
+  background: rgba(248, 113, 113, 0.08);
+  border-color: rgba(248, 113, 113, 0.25);
+}
+
+.dark-mode .error-message {
+  color: #fca5a5;
+}
+
+/* ─── Footer ──────────────────────────────────────────────────────────────── */
+
+.dark-mode .dashboard-footer {
+  background: rgba(31, 41, 55, 0.97);
+  border-top: 1px solid var(--border-color);
+}
+
+.dark-mode .footer-section {
+  color: var(--text-secondary);
+}
+
+/* ─── Scrollbar ───────────────────────────────────────────────────────────── */
+
+.dark-mode ::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+.dark-mode ::-webkit-scrollbar-thumb {
+  background: var(--bg-tertiary);
+  border: 2px solid var(--bg-secondary);
+}
+
+.dark-mode ::-webkit-scrollbar-thumb:hover {
+  background: #374151;
+}
+
+/* ─── Transitions ─────────────────────────────────────────────────────────── */
+
+.sidebar,
+.topbar,
+.dashboard-app,
+.main-content,
+*[class*="card"],
+*[class*="container"] {
+  transition: background-color 0.25s ease,
+              color 0.25s ease,
+              border-color 0.25s ease,
+              box-shadow 0.25s ease;
+}

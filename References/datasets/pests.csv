@@ -1,0 +1,101 @@
+pest_id,name,damage_type,peak_season,control_method
+1,Rice Stem Borer,Stem,Kharif,Chemical + Pheromone Trap
+2,Brown Planthopper,Leaf,Kharif,Chemical
+3,Leaf Folder,Leaf,Kharif,Chemical + Biological
+4,Gall Midge,Stem,Kharif,Resistant Varieties
+5,Rice Hispa,Leaf,Kharif,Chemical
+6,Green Leafhopper,Leaf,Kharif,Chemical
+7,White Backed Planthopper,Leaf,Kharif,Chemical
+8,Aphid Wheat,Leaf,Rabi,Chemical
+9,Termite Wheat,Root,Rabi,Chemical
+10,Army Worm Wheat,Leaf,Rabi,Chemical
+11,Pink Stem Borer Wheat,Stem,Rabi,Cultural + Chemical
+12,Shoot Fly Maize,Stem,Kharif,Seed Treatment + Chemical
+13,Stem Borer Maize,Stem,Kharif,Chemical + Biological
+14,Fall Army Worm,Leaf,Kharif,Chemical + Biological
+15,Corn Earworm,Fruit,Kharif,Chemical
+16,Aphid Maize,Leaf,Kharif,Chemical
+17,Shoot Fly Sorghum,Stem,Kharif,Seed Treatment
+18,Stem Borer Sorghum,Stem,Kharif,Chemical
+19,Aphid Sorghum,Leaf,Kharif,Chemical
+20,Midge Sorghum,Fruit,Kharif,Chemical
+21,Shoot Fly Pearl Millet,Stem,Kharif,Seed Treatment
+22,Stem Borer Pearl Millet,Stem,Kharif,Chemical
+23,Pod Borer Chickpea,Fruit,Rabi,Chemical + Biological
+24,Bruchid Chickpea,Fruit,Storage,Fumigation
+25,Aphid Chickpea,Leaf,Rabi,Chemical
+26,Pod Fly Pigeonpea,Fruit,Kharif,Chemical
+27,Pod Borer Pigeonpea,Fruit,Kharif,Chemical + Biological
+28,Plume Moth Pigeonpea,Leaf,Kharif,Chemical
+29,Aphid Lentil,Leaf,Rabi,Chemical
+30,Pod Borer Lentil,Fruit,Rabi,Chemical
+31,Aphid Pea,Leaf,Rabi,Chemical
+32,Pod Borer Pea,Fruit,Rabi,Chemical
+33,Whitefly Greengram,Leaf,Kharif,Chemical
+34,Pod Borer Greengram,Fruit,Kharif,Chemical
+35,Aphid Greengram,Leaf,Kharif,Chemical
+36,Whitefly Blackgram,Leaf,Kharif,Chemical
+37,Pod Borer Blackgram,Fruit,Kharif,Chemical
+38,Aphid Blackgram,Leaf,Kharif,Chemical
+39,Stem Fly Soybean,Stem,Kharif,Seed Treatment
+40,Girdle Beetle Soybean,Stem,Kharif,Chemical
+41,Green Semilooper Soybean,Leaf,Kharif,Chemical
+42,Tobacco Caterpillar Soybean,Leaf,Kharif,Chemical
+43,Leaf Miner Groundnut,Leaf,Kharif,Chemical
+44,Aphid Groundnut,Leaf,Kharif,Chemical
+45,Thrips Groundnut,Leaf,Kharif,Chemical
+46,Tobacco Caterpillar Groundnut,Leaf,Kharif,Chemical
+47,White Grub Groundnut,Root,Kharif,Seed Treatment + Chemical
+48,Head Borer Sunflower,Fruit,Kharif,Chemical
+49,Aphid Sunflower,Leaf,Kharif,Chemical
+50,Tobacco Caterpillar Sunflower,Leaf,Kharif,Chemical
+51,Aphid Mustard,Leaf,Rabi,Chemical
+52,Painted Bug Mustard,Fruit,Rabi,Chemical
+53,Sawfly Mustard,Leaf,Rabi,Chemical
+54,Leaf Webber Sesame,Leaf,Kharif,Chemical
+55,Capsule Borer Sesame,Fruit,Kharif,Chemical
+56,Aphid Sesame,Leaf,Kharif,Chemical
+57,Semilooper Castor,Leaf,Kharif,Chemical
+58,Capsule Borer Castor,Fruit,Kharif,Chemical
+59,Leafhopper Castor,Leaf,Kharif,Chemical
+60,Pink Bollworm Cotton,Fruit,Kharif,Pheromone Trap + Chemical
+61,American Bollworm Cotton,Fruit,Kharif,Chemical + Biological
+62,Spotted Bollworm Cotton,Fruit,Kharif,Chemical
+63,Tobacco Caterpillar Cotton,Leaf,Kharif,Chemical + Biological
+64,Whitefly Cotton,Leaf,Kharif,Chemical
+65,Aphid Cotton,Leaf,Kharif,Chemical
+66,Jassid Cotton,Leaf,Kharif,Chemical
+67,Thrips Cotton,Leaf,Kharif,Chemical
+68,Red Hairy Caterpillar Cotton,Leaf,Kharif,Chemical
+69,Semilooper Jute,Leaf,Kharif,Chemical
+70,Hairy Caterpillar Jute,Leaf,Kharif,Chemical
+71,Early Shoot Borer Sugarcane,Stem,Perennial,Cultural + Chemical
+72,Top Borer Sugarcane,Stem,Perennial,Chemical
+73,Root Borer Sugarcane,Root,Perennial,Cultural
+74,Scale Insect Sugarcane,Stem,Perennial,Chemical
+75,Whitefly Sugarcane,Leaf,Perennial,Chemical
+76,Fruit Borer Tomato,Fruit,Kharif,Chemical + Biological
+77,Leaf Miner Tomato,Leaf,Kharif,Chemical
+78,Whitefly Tomato,Leaf,Kharif,Chemical
+79,Aphid Tomato,Leaf,Kharif,Chemical
+80,Thrips Onion,Leaf,Rabi,Chemical
+81,Maggot Onion,Root,Rabi,Seed Treatment
+82,Mite Onion,Leaf,Rabi,Acaricide
+83,Cutworm Potato,Stem,Rabi,Chemical
+84,Aphid Potato,Leaf,Rabi,Chemical
+85,Potato Tuber Moth,Tuber,Storage,Fumigation
+86,Fruit and Shoot Borer Brinjal,Fruit,Kharif,Chemical + Biological
+87,Epilachna Beetle Brinjal,Leaf,Kharif,Chemical
+88,Aphid Brinjal,Leaf,Kharif,Chemical
+89,Diamond Back Moth Cabbage,Leaf,Rabi,Chemical + Biological
+90,Cabbage Butterfly,Leaf,Rabi,Chemical
+91,Aphid Cabbage,Leaf,Rabi,Chemical
+92,Diamond Back Moth Cauliflower,Leaf,Rabi,Chemical + Biological
+93,Aphid Cauliflower,Leaf,Rabi,Chemical
+94,Shoot and Fruit Borer Okra,Fruit,Kharif,Chemical + Biological
+95,Jassid Okra,Leaf,Kharif,Chemical
+96,Whitefly Okra,Leaf,Kharif,Chemical
+97,Fruit Borer Chilli,Fruit,Kharif,Chemical + Biological
+98,Thrips Chilli,Leaf,Kharif,Chemical
+99,Mite Chilli,Leaf,Kharif,Acaricide
+100,Aphid Chilli,Leaf,Kharif,Chemical

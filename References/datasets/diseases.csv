@@ -1,0 +1,201 @@
+disease_id,name,type,severity,favorable_temp_min_c,favorable_temp_max_c,favorable_humidity_min,favorable_humidity_max
+1,Blast,Fungal,High,25,30,85,95
+2,Brown Spot,Fungal,Medium,25,30,80,90
+3,Bacterial Blight,Bacterial,High,25,34,70,90
+4,Sheath Blight,Fungal,High,28,32,90,100
+5,False Smut,Fungal,Medium,25,28,85,95
+6,Tungro Virus,Viral,High,25,35,60,90
+7,Narrow Brown Leaf Spot,Fungal,Low,25,30,80,90
+8,Leaf Scald,Fungal,Medium,22,28,85,95
+9,Yellow Rust,Fungal,High,10,20,70,100
+10,Brown Rust,Fungal,Medium,15,25,70,90
+11,Black Rust,Fungal,High,20,30,80,100
+12,Powdery Mildew Wheat,Fungal,Medium,15,22,50,70
+13,Karnal Bunt,Fungal,High,18,25,70,80
+14,Loose Smut,Fungal,Medium,15,25,60,80
+15,Flag Smut,Fungal,Low,18,25,65,85
+16,Fusarium Head Blight,Fungal,High,20,30,80,95
+17,Septoria Leaf Blotch,Fungal,Medium,18,24,85,95
+18,Tan Spot,Fungal,Medium,15,25,70,90
+19,Maydis Leaf Blight,Fungal,High,20,30,80,95
+20,Turcicum Leaf Blight,Fungal,High,18,27,80,90
+21,Common Rust Maize,Fungal,Medium,16,23,70,90
+22,Banded Leaf Blight,Fungal,Medium,25,30,85,95
+23,Post Flowering Stalk Rot,Fungal,High,28,35,60,80
+24,Downy Mildew Maize,Fungal,High,20,25,90,100
+25,Charcoal Rot,Fungal,High,30,40,40,60
+26,Grain Mold,Fungal,Medium,25,32,85,95
+27,Ergot,Fungal,Medium,18,25,70,90
+28,Leaf Spot Sorghum,Fungal,Low,25,30,75,90
+29,Anthracnose Sorghum,Fungal,Medium,24,30,80,95
+30,Sooty Stripe,Fungal,Low,22,28,80,90
+31,Downy Mildew Pearl Millet,Fungal,High,22,28,85,95
+32,Blast Finger Millet,Fungal,High,20,28,80,95
+33,Brown Spot Finger Millet,Fungal,Medium,25,30,75,90
+34,Foot Rot Finger Millet,Fungal,Medium,25,32,85,95
+35,Net Blotch,Fungal,Medium,15,22,75,90
+36,Leaf Stripe Barley,Fungal,Low,15,20,80,90
+37,Covered Smut Barley,Fungal,Medium,18,24,65,85
+38,Spot Blotch Barley,Fungal,Medium,20,28,70,90
+39,Wilt Chickpea,Fungal,High,25,30,60,80
+40,Root Rot Chickpea,Fungal,High,22,28,70,90
+41,Blight Chickpea,Fungal,Medium,15,25,75,90
+42,Dry Root Rot Chickpea,Fungal,High,28,35,50,70
+43,Sterility Mosaic Pigeonpea,Viral,High,25,35,60,80
+44,Wilt Pigeonpea,Fungal,High,28,35,60,80
+45,Phytophthora Blight Pigeonpea,Fungal,High,25,30,85,95
+46,Rust Lentil,Fungal,Medium,18,25,75,90
+47,Stemphylium Blight Lentil,Fungal,Medium,20,28,80,90
+48,Powdery Mildew Pea,Fungal,Medium,15,22,60,80
+49,Rust Pea,Fungal,Low,18,25,70,85
+50,Yellow Mosaic Greengram,Viral,High,28,35,50,70
+51,Powdery Mildew Greengram,Fungal,Medium,25,32,60,80
+52,Cercospora Leaf Spot Greengram,Fungal,Low,25,30,75,90
+53,Yellow Mosaic Blackgram,Viral,High,28,35,50,70
+54,Leaf Crinkle Blackgram,Viral,Medium,25,32,60,80
+55,Powdery Mildew Blackgram,Fungal,Medium,25,30,65,85
+56,Wilt Soybean,Fungal,High,25,30,70,90
+57,Rust Soybean,Fungal,Medium,22,28,80,95
+58,Pod Blight Soybean,Fungal,Medium,25,30,85,95
+59,Yellow Mosaic Soybean,Viral,High,28,35,50,70
+60,Tikka Leaf Spot,Fungal,High,28,32,80,95
+61,Rust Groundnut,Fungal,Medium,24,30,75,90
+62,Collar Rot Groundnut,Fungal,High,30,35,80,95
+63,Stem Rot Groundnut,Fungal,High,28,35,85,95
+64,Bud Necrosis Groundnut,Viral,Medium,25,35,60,80
+65,Alternaria Blight Sunflower,Fungal,Medium,25,30,80,90
+66,Rust Sunflower,Fungal,Low,22,28,70,85
+67,Downy Mildew Sunflower,Fungal,High,18,24,85,95
+68,Charcoal Rot Sunflower,Fungal,High,30,38,50,70
+69,White Rust Mustard,Fungal,High,12,20,85,95
+70,Alternaria Blight Mustard,Fungal,High,15,25,75,90
+71,Downy Mildew Mustard,Fungal,Medium,15,22,85,95
+72,Powdery Mildew Mustard,Fungal,Low,20,28,60,80
+73,Phyllody Sesame,Bacterial,High,25,35,60,80
+74,Alternaria Leaf Spot Sesame,Fungal,Medium,25,30,80,90
+75,Powdery Mildew Sesame,Fungal,Low,25,30,65,85
+76,Wilt Castor,Fungal,High,28,35,70,90
+77,Gray Mold Castor,Fungal,Medium,22,28,85,95
+78,Leaf Spot Castor,Fungal,Low,25,30,75,90
+79,Root Rot Cotton,Fungal,High,28,35,70,90
+80,Wilt Cotton,Fungal,High,28,35,65,85
+81,Boll Rot Cotton,Fungal,High,25,32,85,95
+82,Bacterial Blight Cotton,Bacterial,High,25,32,75,90
+83,Leaf Curl Virus Cotton,Viral,High,28,38,50,70
+84,Alternaria Leaf Spot Cotton,Fungal,Medium,25,30,80,90
+85,Stem Rot Jute,Fungal,High,28,35,85,95
+86,Anthracnose Jute,Fungal,Medium,25,30,80,90
+87,Root Rot Jute,Fungal,Medium,25,32,75,90
+88,Red Rot Sugarcane,Fungal,High,28,35,80,95
+89,Smut Sugarcane,Fungal,Medium,25,32,70,85
+90,Wilt Sugarcane,Fungal,High,30,38,65,85
+91,Leaf Scald Sugarcane,Bacterial,Medium,28,35,75,90
+92,Grassy Shoot Sugarcane,Viral,High,25,35,60,80
+93,Early Blight Tomato,Fungal,High,24,29,80,90
+94,Late Blight Tomato,Fungal,High,15,21,85,95
+95,Septoria Leaf Spot Tomato,Fungal,Medium,20,27,85,95
+96,Bacterial Wilt Tomato,Bacterial,High,28,35,70,90
+97,Tomato Mosaic Virus,Viral,High,25,30,50,70
+98,Fusarium Wilt Tomato,Fungal,High,28,32,65,85
+99,Verticillium Wilt Tomato,Fungal,Medium,22,28,70,90
+100,Powdery Mildew Tomato,Fungal,Low,20,27,60,80
+101,Purple Blotch Onion,Fungal,High,20,30,85,95
+102,Stemphylium Blight Onion,Fungal,Medium,22,28,80,90
+103,Basal Rot Onion,Fungal,High,28,35,70,90
+104,Downy Mildew Onion,Fungal,Medium,15,22,85,95
+105,Late Blight Potato,Fungal,High,10,25,85,95
+106,Early Blight Potato,Fungal,High,24,29,80,90
+107,Common Scab Potato,Bacterial,Medium,20,30,50,70
+108,Black Scurf Potato,Fungal,Medium,15,25,70,90
+109,Leaf Roll Virus Potato,Viral,High,20,28,60,80
+110,Little Leaf Brinjal,Viral,High,28,35,50,70
+111,Bacterial Wilt Brinjal,Bacterial,High,30,38,70,90
+112,Damping Off Brinjal,Fungal,Medium,25,30,85,95
+113,Cercospora Leaf Spot Brinjal,Fungal,Low,25,30,75,90
+114,Black Rot Cabbage,Bacterial,High,25,30,75,90
+115,Downy Mildew Cabbage,Fungal,Medium,15,22,85,95
+116,Alternaria Leaf Spot Cabbage,Fungal,Medium,20,27,80,90
+117,Clubroot Cabbage,Fungal,High,18,24,85,95
+118,Downy Mildew Cauliflower,Fungal,Medium,15,22,85,95
+119,Black Rot Cauliflower,Bacterial,High,25,30,75,90
+120,Alternaria Leaf Spot Cauliflower,Fungal,Medium,20,27,80,90
+121,Yellow Vein Mosaic Okra,Viral,High,28,38,50,70
+122,Cercospora Leaf Spot Okra,Fungal,Low,25,30,75,90
+123,Powdery Mildew Okra,Fungal,Low,25,32,60,80
+124,Anthracnose Chilli,Fungal,High,25,32,85,95
+125,Cercospora Leaf Spot Chilli,Fungal,Medium,25,30,80,90
+126,Powdery Mildew Chilli,Fungal,Low,25,30,65,85
+127,Bacterial Wilt Chilli,Bacterial,High,30,38,70,90
+128,Leaf Curl Virus Chilli,Viral,High,28,38,50,70
+129,Alternaria Leaf Blight Carrot,Fungal,Medium,20,28,80,90
+130,Cercospora Leaf Blight Carrot,Fungal,Medium,22,28,75,90
+131,Powdery Mildew Carrot,Fungal,Low,20,28,60,80
+132,Downy Mildew Cucumber,Fungal,High,15,22,85,95
+133,Powdery Mildew Cucumber,Fungal,Medium,20,30,60,80
+134,Anthracnose Cucumber,Fungal,High,22,27,85,95
+135,Angular Leaf Spot Cucumber,Bacterial,Medium,24,28,80,90
+136,Gummy Stem Blight Cucumber,Fungal,Medium,20,28,75,90
+137,Downy Mildew Bitter Gourd,Fungal,High,20,28,85,95
+138,Powdery Mildew Bitter Gourd,Fungal,Medium,25,32,60,80
+139,Cercospora Leaf Spot Bitter Gourd,Fungal,Low,25,30,75,90
+140,Downy Mildew Bottle Gourd,Fungal,High,20,28,85,95
+141,Powdery Mildew Bottle Gourd,Fungal,Medium,25,32,60,80
+142,Anthracnose Pumpkin,Fungal,High,22,28,85,95
+143,Powdery Mildew Pumpkin,Fungal,Medium,25,30,60,80
+144,Downy Mildew Pumpkin,Fungal,High,18,24,85,95
+145,Cercospora Leaf Spot Spinach,Fungal,Low,20,28,75,90
+146,Downy Mildew Spinach,Fungal,High,10,20,85,95
+147,White Rust Spinach,Fungal,Medium,15,25,80,90
+148,Damping Off Coriander,Fungal,Medium,20,28,85,95
+149,Powdery Mildew Coriander,Fungal,Low,25,30,60,80
+150,Purple Blotch Garlic,Fungal,High,20,30,85,95
+151,Basal Rot Garlic,Fungal,High,28,35,70,90
+152,Rust Garlic,Fungal,Low,18,25,75,90
+153,Rhizome Rot Ginger,Fungal,High,25,32,85,95
+154,Bacterial Wilt Ginger,Bacterial,High,30,38,75,90
+155,Leaf Spot Ginger,Fungal,Medium,25,30,80,90
+156,Leaf Spot Turmeric,Fungal,Medium,25,30,80,90
+157,Rhizome Rot Turmeric,Fungal,High,28,35,85,95
+158,Scale Insect Turmeric,Pest,Low,25,35,60,80
+159,Anthracnose Mango,Fungal,High,25,32,80,95
+160,Powdery Mildew Mango,Fungal,Medium,20,30,60,80
+161,Bacterial Canker Mango,Bacterial,Medium,28,35,70,90
+162,Malformation Mango,Fungal,High,20,28,70,85
+163,Sooty Mold Mango,Fungal,Low,25,32,80,90
+164,Panama Disease Banana,Fungal,High,24,32,80,95
+165,Sigatoka Leaf Spot Banana,Fungal,High,25,30,90,100
+166,Bunchy Top Banana,Viral,High,25,35,60,80
+167,Bacterial Soft Rot Banana,Bacterial,Medium,28,35,75,90
+168,Anthracnose Papaya,Fungal,High,25,30,85,95
+169,Powdery Mildew Papaya,Fungal,Medium,25,32,60,80
+170,Papaya Ring Spot Virus,Viral,High,25,35,50,70
+171,Damping Off Papaya,Fungal,Medium,25,30,85,95
+172,Wilt Guava,Fungal,High,28,35,70,90
+173,Anthracnose Guava,Fungal,Medium,25,30,85,95
+174,Canker Guava,Bacterial,Medium,25,32,75,90
+175,Wilt Pomegranate,Fungal,High,28,35,65,85
+176,Bacterial Blight Pomegranate,Bacterial,High,28,35,75,90
+177,Fruit Rot Pomegranate,Fungal,Medium,25,30,85,95
+178,Sooty Mold Sapota,Fungal,Low,25,32,80,90
+179,Rust Sapota,Fungal,Low,24,30,75,90
+180,Anthracnose Custard Apple,Fungal,Medium,25,30,85,95
+181,Rust Fig,Fungal,Low,22,30,70,85
+182,Anthracnose Grapes,Fungal,High,25,30,85,95
+183,Downy Mildew Grapes,Fungal,High,18,24,85,95
+184,Powdery Mildew Grapes,Fungal,Medium,25,32,60,80
+185,Pierce Disease Grapes,Bacterial,High,25,32,70,90
+186,Citrus Canker,Bacterial,High,25,35,75,90
+187,Greening Disease Citrus,Bacterial,High,25,32,60,80
+188,Gummosis Citrus,Fungal,Medium,25,30,80,90
+189,Anthracnose Citrus,Fungal,Medium,25,28,85,95
+190,Tristeza Virus Citrus,Viral,High,24,28,50,70
+191,Black Rot Pineapple,Fungal,High,28,35,85,95
+192,Root Rot Pineapple,Fungal,High,28,35,80,95
+193,Fusarium Wilt Watermelon,Fungal,High,28,35,65,85
+194,Anthracnose Watermelon,Fungal,High,25,30,85,95
+195,Gummy Stem Blight Watermelon,Fungal,Medium,22,28,75,90
+196,Fire Blight Apple,Bacterial,High,18,27,70,90
+197,Scab Apple,Fungal,High,15,24,85,95
+198,Powdery Mildew Apple,Fungal,Medium,20,27,60,80
+199,Cedar Apple Rust,Fungal,Low,18,24,75,90
+200,Bitter Rot Apple,Fungal,Medium,22,30,80,95

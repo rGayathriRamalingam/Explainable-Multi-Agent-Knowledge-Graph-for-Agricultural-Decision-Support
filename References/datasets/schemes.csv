@@ -1,0 +1,41 @@
+scheme_id,scheme_name,scheme_type,focus_area,applicable_crop_categories,applicable_locations,applicable_seasons,description
+1,PM-KISAN,Central,Income Support,All,All India,All,Direct income support ₹6000/year to farmers
+2,PMFBY,Central,Crop Insurance,All,All India,All,Pradhan Mantri Fasal Bima Yojana — crop loss insurance
+3,PM-ASHA,Central,Price Support,"Cereal,Oilseed,Pulse",All India,"Kharif,Rabi","Ensures MSP for oilseeds, pulses, copra"
+4,PKVY,Central,Organic Farming,All,All India,All,Paramparagat Krishi Vikas Yojana — organic cluster farming
+5,NMOOP,Central,Oilseed Production,Oilseed,All India,"Kharif,Rabi",National Mission on Oilseeds and Oil Palm
+6,NHM,Central,Horticulture,"Fruit,Vegetable,Spice",All India,All,National Horticulture Mission
+7,MIDH,Central,Integrated Horticulture,"Fruit,Vegetable,Ornamental",All India,All,Mission for Integrated Development of Horticulture
+8,RKVY,Central,Agricultural Development,All,All India,All,Rashtriya Krishi Vikas Yojana
+9,NFSM,Central,Food Security,"Cereal,Pulse",All India,"Kharif,Rabi",National Food Security Mission
+10,SMAM,Central,Farm Mechanization,All,All India,All,Sub-Mission on Agricultural Mechanization
+11,ATMA,Central,Technology Dissemination,All,All India,All,Agricultural Technology Management Agency
+12,MNREGS-Agri,Central,Rural Employment,"Fodder,Plantation",All India,All,MGNREGA linked to farm bunding and plantation
+13,NMAET,Central,Agri Extension,All,All India,All,National Mission for Agricultural Extension and Technology
+14,Soil Health Card,Central,Soil Management,All,All India,All,Soil testing and fertilizer recommendation
+15,PM-KSY,Central,Water Conservation,All,All India,"Kharif,Rabi",Per Drop More Crop — micro irrigation
+16,PMKK,Central,Cold Chain,"Fruit,Vegetable",All India,All,Cold storage and supply chain for perishables
+17,NABARD KCC,Central,Credit,All,All India,All,Kisan Credit Card — short-term crop loans
+18,ISAM,Central,Storage,"Cereal,Pulse,Oilseed",All India,Rabi,Integrated Scheme on Agriculture Marketing
+19,ACABC,Central,Agribusiness,All,All India,All,Agri Clinics and Agri Business Centres
+20,PMKVY-Agri,Central,Skill Development,All,All India,All,Agricultural skill training scheme
+21,TN Uzhavar Passport,State-TN,Identity+Credit,All,Tamil Nadu,All,Farmer registration and welfare scheme
+22,TN CM Drought Relief,State-TN,Disaster Relief,"Cereal,Pulse,Oilseed",Tamil Nadu,Kharif,Drought compensation for TN farmers
+23,TN Crop Loan Waiver,State-TN,Debt Relief,All,Tamil Nadu,All,Agricultural loan waiver for TN farmers
+24,TN Precision Farming,State-TN,Technology,"Vegetable,Fruit",Tamil Nadu,All,Precision farming dev project TN
+25,TN Banana Mission,State-TN,Horticulture,Fruit,Tamil Nadu,All,Banana cultivation promotion in TN
+26,TN Sugarcane Dev,State-TN,Cash Crop,Sugar,Tamil Nadu,Perennial,Sugarcane productivity and price support
+27,TN Floricultural Mission,State-TN,Horticulture,Ornamental,Tamil Nadu,All,Flower cultivation and export promotion TN
+28,TN Pulse Village,State-TN,Food Security,Pulse,Tamil Nadu,Rabi,Pulse cultivation cluster scheme TN
+29,WDPSM Maharashtra,State-MH,Watershed,All,Maharashtra,Kharif,Watershed development for rain-fed areas
+30,MP Bhavantar Bhugtan,State-MP,Price Support,"Oilseed,Pulse",Madhya Pradesh,Kharif,Price difference payment for farmers
+31,UP Kisan Uday,State-UP,Solar Pumps,All,Uttar Pradesh,All,Solar pump distribution for irrigation
+32,Punjab Smart Farming,State-PB,Technology,Cereal,Punjab,"Kharif,Rabi",Digital agri services for Punjab farmers
+33,Kerala Coconut Dev,State-KL,Plantation,Plantation,Kerala,Perennial,Coconut plantation development board
+34,AP YSR Rythu Bharosa,State-AP,Income Support,All,Andhra Pradesh,All,AP farmer income support ₹13500/year
+35,Telangana Rythu Bandhu,State-TG,Income Support,All,Telangana,All,Investment support per acre for TG farmers
+36,Karnataka RKY,State-KA,Krishi,All,Karnataka,All,Raitha Kshema Yojana — farmer welfare KA
+37,WBMA West Bengal,State-WB,Marketing,"Vegetable,Fruit",West Bengal,All,Farmer-market direct link WB
+38,Rajasthan Kisan Mitra,State-RJ,Dryland Farming,"Cereal,Pulse",Rajasthan,Kharif,Support for desert-zone farmers
+39,NE Organic Mission,Central-NE,Organic,All,North East India,All,Organic farming mission for NE states
+40,PMKM Spice Mission,Central,Spice Dev,Spice,Spice-growing states,All,PM Krishi-Mitra for spice promotion

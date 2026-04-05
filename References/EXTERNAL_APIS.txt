@@ -1,0 +1,35 @@
+
+WEATHER API
+
+Provider:
+https://weather.indianapi.in
+
+Endpoint:
+/india/weather?city={city}
+
+Used Fields:
+temperature
+humidity
+rainfall
+
+Purpose:
+Climate filtering in Weather Agent
+
+Free Tier:
+1000 requests
+
+API key stored in .env
+
+
+GEMINI API
+
+Purpose:
+Used ONLY for out-of-scope queries:
+- greetings
+- general questions
+- non-agriculture queries
+
+Never used for KG reasoning.
+
+Flow:
+Low intent confidence → Gemini → direct response

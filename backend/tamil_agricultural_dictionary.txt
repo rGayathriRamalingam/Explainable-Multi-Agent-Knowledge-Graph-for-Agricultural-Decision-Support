@@ -1,0 +1,108 @@
+# Tamil Agricultural Dictionary
+# Format: Tamil_word → English_translation
+
+## Crops (பயிர்கள்)
+கோதுமை → wheat
+நெல் → rice
+அரிசி → rice
+பருத்தி → cotton
+கரும்பு → sugarcane
+சோளம் → maize
+கம்பு → bajra
+ராகி → ragi
+தினை → foxtail millet
+சாமை → little millet
+வரகு → kodo millet
+கேழ்வரகு → finger millet
+நிலக்கடலை → groundnut
+எள் → sesame
+கடுகு → mustard
+சூரியகாந்தி → sunflower
+தேங்காய் → coconut
+வாழை → banana
+மா → mango
+கொய்யா → guava
+
+## Diseases (நோய்கள்)
+நோய் → disease
+நோய்கள் → diseases
+வெடிப்பு நோய் → blast disease
+பழுப்பு புள்ளி → brown spot
+இலை சுருட்டு → leaf curl
+வாடல் நோய் → wilt disease
+அழுகல் → rot
+துரு நோய் → rust disease
+பூஞ்சை நோய் → fungal disease
+பாக்டீரியா நோய் → bacterial disease
+வைரஸ் நோய் → viral disease
+
+## Pests (பூச்சிகள்)
+பூச்சி → pest
+பூச்சிகள் → pests
+தண்டு துளைப்பான் → stem borer
+இலை சுருட்டு புழு → leaf roller
+பச்சை தத்து → green leafhopper
+வெள்ளை ஈ → whitefly
+அசுவினி → aphid
+காய் துளைப்பான் → fruit borer
+வேர் அரிப்பான் → root grub
+
+## Treatments (சிகிச்சைகள்)
+சிகிச்சை → treatment
+மருந்து → medicine
+பூச்சிக்கொல்லி → pesticide
+பூஞ்சைக்கொல்லி → fungicide
+இயற்கை முறை → organic method
+தெளிப்பு → spray
+கட்டுப்பாடு → control
+
+## Soil Types (மண் வகைகள்)
+மண் → soil
+கருப்பு மண் → black soil
+சிவப்பு மண் → red soil
+மணல் மண் → sandy soil
+களிமண் → clay soil
+வண்டல் மண் → alluvial soil
+
+## Seasons (பருவங்கள்)
+பருவம் → season
+குறுவை → kuruvai
+சம்பா → samba
+தாளடி → thaladi
+கோடை → summer
+மழைக்காலம் → rainy season
+
+## Farming Terms (விவசாய சொற்கள்)
+விவசாயம் → agriculture
+விவசாயி → farmer
+பயிர் → crop
+விளைச்சல் → yield
+உற்பத்தி → production
+விதை → seed
+உரம் → fertilizer
+நீர்ப்பாசனம் → irrigation
+அறுவடை → harvest
+விதைப்பு → sowing
+
+## Questions (கேள்விகள்)
+என்ன → what
+எது → which
+எப்படி → how
+எங்கே → where
+எப்போது → when
+ஏன் → why
+
+## Verbs (வினைச்சொற்கள்)
+பாதிக்கும் → affects
+தாக்கும் → attacks
+வளரும் → grows
+விளையும் → yields
+சிகிச்சை செய் → treat
+கட்டுப்படுத்து → control
+
+## Adjectives (பெயரடைகள்)
+ஏற்ற → suitable
+நல்ல → good
+சிறந்த → best
+அதிக → high
+குறைந்த → low

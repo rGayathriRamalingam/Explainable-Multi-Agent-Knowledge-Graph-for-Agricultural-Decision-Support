@@ -1,0 +1,6 @@
+season_id,season_name,start_month,end_month,avg_rainfall_mm,temp_range_c,humidity_level,duration_days,description,major_crops
+1,Kharif,June,November,750-1500 mm,25-40°C,High,75,Rainy/Monsoon,"Rice, Maize, Cotton, Soybean, Groundnut, Sorghum, Pearl Millet, Sugarcane"
+2,Rabi,October,March,250-500 mm,10-25°C,Low,25,Winter/Post-monsoon,"Wheat, Barley, Chickpea, Mustard, Linseed, Pea, Lentil, Coriander"
+3,Zaid,March,June,100-300 mm,25-42°C,Medium,50,Summer/Pre-monsoon,"Watermelon, Muskmelon, Cucumber, Fodder crops, Moong, Sunflower"
+4,Summer,March,June,50-200 mm,30-45°C,Very Low,30,Hot dry period,"Sunflower, Groundnut, Sesame, Cowpea, Bitter Gourd, Okra"
+5,Perennial,January,December,Variable,15-38°C,Moderate,365,Year-round,"Coconut, Sugarcane, Banana, Mango, Tea, Coffee, Rubber, Areca"

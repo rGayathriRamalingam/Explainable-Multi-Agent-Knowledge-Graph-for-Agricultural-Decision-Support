@@ -1,0 +1,551 @@
+crop_id,name,category,duration_days,temp_min_c,temp_max_c,water_requirement,ph_min,ph_max,yield_kg_per_hectare,msp_rs_per_quintal,input_cost_level
+1,Rice,Cereal,120,20,38,High,5.5,7,4500,2203,Medium
+2,Wheat,Cereal,120,10,25,Medium,6,7.5,3500,2275,Medium
+3,Maize,Cereal,90,18,35,Medium,5.5,7.5,5000,1962,Medium
+4,Sorghum,Cereal,110,20,40,Low,5.5,8,2500,3180,Low
+5,Pearl Millet,Cereal,75,25,42,Low,6,8,1800,2350,Low
+6,Finger Millet,Cereal,120,20,35,Low,5,7.5,2200,3578,Low
+7,Barley,Cereal,120,10,24,Medium,6,8,2800,1735,Medium
+8,Foxtail Millet,Cereal,90,20,35,Low,5.5,7.5,1500,3500,Low
+9,Little Millet,Cereal,85,20,35,Low,5.5,7.5,1200,3400,Low
+10,Kodo Millet,Cereal,95,20,35,Low,5.5,8,1000,3500,Low
+11,Barnyard Millet,Cereal,80,20,35,Low,5.5,8,1400,3600,Low
+12,Proso Millet,Cereal,75,20,35,Low,5.5,8,1300,3550,Low
+13,Oats,Cereal,110,10,25,Medium,5.5,7,2000,2800,Medium
+14,Brown Top Millet,Cereal,90,20,35,Low,5.5,7.5,1100,3700,Low
+15,Buckwheat,Cereal,70,15,30,Low,5.5,7,1000,4200,Low
+16,Quinoa,Cereal,120,10,30,Low,6,8.5,1500,5500,Medium
+17,Amaranth Grain,Cereal,90,18,35,Low,5.5,7.5,1200,4000,Low
+18,Teff,Cereal,100,15,27,Medium,5,7,900,6000,Medium
+19,Wild Rice,Cereal,180,15,30,High,5.5,7,1800,8000,High
+20,Black Rice,Cereal,130,20,35,High,5.5,7,3500,5000,Medium
+21,Red Rice,Cereal,125,20,35,Medium,5.5,7,3200,4500,Medium
+22,Glutinous Rice,Cereal,120,20,38,High,5.5,7,4200,3500,Medium
+23,Basmati Rice,Cereal,140,18,35,High,6,7.5,4000,3850,High
+24,Jasmine Rice,Cereal,125,22,38,High,5.5,7,4300,4200,High
+25,Arborio Rice,Cereal,135,20,35,High,5.5,7,4100,4500,High
+26,Emmer Wheat,Cereal,140,10,25,Medium,6,7.5,2800,3500,Medium
+27,Spelt Wheat,Cereal,145,10,24,Medium,6,7.5,2600,4000,Medium
+28,Einkorn Wheat,Cereal,150,10,24,Medium,6,7.5,2400,4500,Medium
+29,Durum Wheat,Cereal,130,12,28,Medium,6,7.5,3200,2800,Medium
+30,Sweet Corn,Cereal,80,18,32,Medium,5.5,7,8000,3500,Medium
+31,Baby Corn,Cereal,60,20,35,Medium,5.5,7,12000,4500,High
+32,Popcorn,Cereal,95,18,35,Medium,5.5,7.5,3500,4000,Medium
+33,Waxy Corn,Cereal,90,18,35,Medium,5.5,7.5,4800,3200,Medium
+34,White Sorghum,Cereal,115,20,40,Low,5.5,8,2300,3400,Low
+35,Brown Sorghum,Cereal,115,20,40,Low,5.5,8,2400,3300,Low
+36,Chickpea,Pulse,100,15,30,Low,6,7.5,1800,5230,Low
+37,Pigeon Pea,Pulse,150,20,35,Low,5.5,7.5,1500,6300,Low
+38,Lentil,Pulse,110,15,28,Low,6,7.5,1200,5500,Low
+39,Green Gram,Pulse,70,25,35,Low,6,7.5,800,7755,Low
+40,Black Gram,Pulse,75,25,35,Low,6.5,7.5,900,6600,Low
+41,Kidney Bean,Pulse,90,15,28,Medium,5.5,7,1500,5800,Medium
+42,Field Pea,Pulse,100,10,25,Low,6,7.5,2000,5050,Low
+43,Cowpea,Pulse,80,25,35,Low,5.5,7.5,1000,5675,Low
+44,Horse Gram,Pulse,120,20,35,Low,5,8,700,4800,Low
+45,Moth Bean,Pulse,85,25,40,Low,6,8,600,6225,Low
+46,Cluster Bean,Pulse,90,20,35,Low,6,8,1000,5650,Low
+47,Broad Bean,Pulse,120,10,25,Medium,6,7.5,2500,4500,Medium
+48,Lima Bean,Pulse,90,18,30,Medium,5.5,7,1800,5200,Medium
+49,Adzuki Bean,Pulse,100,15,30,Low,5.5,7,1200,6500,Medium
+50,Mung Bean,Pulse,65,25,35,Low,6,7.5,850,7500,Low
+51,Red Lentil,Pulse,105,15,28,Low,6,7.5,1100,5800,Low
+52,Yellow Lentil,Pulse,110,15,28,Low,6,7.5,1150,5700,Low
+53,Black Lentil,Pulse,115,15,28,Low,6,7.5,1000,6000,Low
+54,Pinto Bean,Pulse,95,15,28,Medium,5.5,7,1600,5500,Medium
+55,Navy Bean,Pulse,100,15,28,Medium,5.5,7,1700,5400,Medium
+56,Great Northern Bean,Pulse,105,15,28,Medium,5.5,7,1650,5450,Medium
+57,Cannellini Bean,Pulse,110,15,28,Medium,5.5,7,1750,5600,Medium
+58,Fava Bean,Pulse,125,10,25,Medium,6,7.5,2300,4800,Medium
+59,Soybean,Oilseed,100,20,32,Medium,6,7.5,2500,3950,Medium
+60,Groundnut,Oilseed,120,22,32,Low,5.5,7,2000,5850,Medium
+61,Sunflower,Oilseed,90,20,35,Medium,6,7.5,1800,6760,Medium
+62,Mustard,Oilseed,90,10,25,Low,6,7.5,1200,5450,Low
+63,Sesame,Oilseed,90,25,35,Low,5.5,8,600,7830,Low
+64,Safflower,Oilseed,120,15,30,Low,6,8,1000,5650,Low
+65,Linseed,Oilseed,120,10,25,Low,5.5,7.5,800,6050,Low
+66,Castor,Oilseed,150,20,35,Low,5.5,8.5,1500,5877,Low
+67,Niger Seed,Oilseed,110,15,30,Medium,5.5,7,700,6695,Low
+68,Rapeseed,Oilseed,140,10,25,Medium,5.5,7.5,1400,5200,Medium
+69,Palm Oil,Oilseed,1825,24,32,High,4,8,18000,9500,High
+70,Olive,Oilseed,1825,15,30,Low,6,8.5,4000,12000,High
+71,Coconut,Oilseed,2555,20,32,Medium,5.5,8,12000,10335,Medium
+72,Cotton,Fiber,150,20,35,Medium,6,8,2000,6620,Medium
+73,Jute,Fiber,120,24,35,High,6,7.5,2500,4750,Low
+74,Hemp,Fiber,100,15,28,Medium,6,7.5,1800,6500,Medium
+75,Flax,Fiber,100,10,25,Medium,5.5,7.5,1200,5800,Medium
+76,Kenaf,Fiber,120,20,35,Medium,5.5,7.5,3000,4200,Low
+77,Ramie,Fiber,365,20,30,High,6,7.5,4500,5500,Medium
+78,Sisal,Fiber,730,18,32,Low,6,8,8000,3800,Low
+79,Abaca,Fiber,730,25,35,High,5.5,7,9000,4500,Medium
+80,Coir,Fiber,1825,20,32,Medium,5.5,8,6000,3200,Low
+81,Kapok,Fiber,1825,22,35,Low,5.5,7.5,1500,5000,Low
+82,Roselle,Fiber,150,20,35,Medium,5.5,7.5,2200,4800,Low
+83,Sunn Hemp,Fiber,90,20,35,Low,5.5,8,1800,5200,Low
+84,Bamboo,Fiber,1095,15,35,Medium,5,7.5,12000,4500,Medium
+85,Banana Fiber,Fiber,365,20,35,High,5.5,7.5,8000,3500,Medium
+86,Pineapple Fiber,Fiber,365,20,32,Medium,4.5,6.5,7000,3800,Medium
+87,Sugarcane,Sugar,360,20,35,High,6,8,70000,3100,High
+88,Sugar Beet,Sugar,150,10,25,Medium,6,8,50000,4200,Medium
+89,Sweet Sorghum,Sugar,110,20,40,Low,5.5,8,35000,3500,Low
+90,Date Palm,Sugar,1825,20,40,Medium,6.5,8.5,25000,8500,High
+91,Maple,Sugar,3650,5,25,Medium,5.5,7,1500,15000,High
+92,Stevia,Sugar,180,15,30,Medium,6.5,7.5,3000,12000,Medium
+93,Agave,Sugar,2555,15,35,Low,6,8,8000,7500,Medium
+94,Palmyra Palm,Sugar,1825,25,38,Low,5.5,8,15000,6500,Medium
+95,Tomato,Vegetable,90,18,30,Medium,5.5,7,40000,1200,Medium
+96,Onion,Vegetable,120,15,30,Medium,6,7,25000,2366,Medium
+97,Potato,Vegetable,90,15,25,Medium,5,6.5,30000,1380,Medium
+98,Brinjal,Vegetable,120,20,35,Medium,5.5,7,20000,1500,Medium
+99,Cabbage,Vegetable,90,15,25,Medium,6,7.5,35000,1500,Medium
+100,Cauliflower,Vegetable,80,15,25,Medium,6,7.5,25000,1800,Medium
+101,Okra,Vegetable,60,25,35,Medium,6,7.5,12000,1500,Low
+102,Chilli,Vegetable,150,20,35,Medium,6,7,15000,5650,Medium
+103,Carrot,Vegetable,90,15,25,Medium,5.5,7,30000,1200,Medium
+104,Radish,Vegetable,45,15,25,Medium,5.5,7,25000,800,Low
+105,Beetroot,Vegetable,90,15,25,Medium,6,7.5,30000,1000,Medium
+106,Bitter Gourd,Vegetable,70,25,35,Medium,5.5,7,12000,1800,Low
+107,Bottle Gourd,Vegetable,75,25,35,Medium,6,7.5,25000,1200,Low
+108,Pumpkin,Vegetable,110,18,32,Medium,5.5,7,30000,1500,Low
+109,Ridge Gourd,Vegetable,65,25,35,Medium,6,7.5,15000,1300,Low
+110,Snake Gourd,Vegetable,70,25,35,Medium,6,7.5,18000,1400,Low
+111,Ash Gourd,Vegetable,100,20,35,Medium,5.5,7,40000,1100,Low
+112,Cucumber,Vegetable,60,20,30,Medium,5.5,7.5,20000,1200,Medium
+113,Pointed Gourd,Vegetable,90,20,35,High,5.5,7,15000,1500,Medium
+114,Ivy Gourd,Vegetable,180,20,35,Medium,5.5,7,12000,1600,Low
+115,Sponge Gourd,Vegetable,75,25,35,Medium,6,7.5,14000,1400,Low
+116,Cluster Bean,Vegetable,70,25,35,Low,6,8,8000,1200,Low
+117,French Bean,Vegetable,70,15,28,Medium,5.5,7,10000,1800,Medium
+118,Broad Bean,Vegetable,100,10,25,Medium,6,7.5,12000,1500,Medium
+119,Winged Bean,Vegetable,90,20,35,Medium,5.5,7,8000,1700,Medium
+120,Yardlong Bean,Vegetable,75,25,35,Medium,5.5,7,10000,1400,Low
+121,Garden Pea,Vegetable,90,10,25,Medium,6,7.5,8000,1600,Medium
+122,Spinach,Vegetable,45,15,25,Medium,6,7.5,15000,900,Low
+123,Fenugreek,Vegetable,40,15,25,Low,6,7.5,8000,1200,Low
+124,Coriander Leaves,Vegetable,40,15,25,Medium,6,7.5,6000,1500,Low
+125,Mint,Vegetable,60,15,30,Medium,6,7.5,8000,1800,Low
+126,Curry Leaf,Vegetable,365,20,35,Medium,5.5,7,3000,2500,Medium
+127,Amaranth Leaves,Vegetable,45,20,35,Medium,6,7.5,12000,1000,Low
+128,Lettuce,Vegetable,60,10,25,Medium,6,7,20000,1500,Medium
+129,Celery,Vegetable,120,15,25,High,6,7,30000,2000,Medium
+130,Parsley,Vegetable,75,10,25,Medium,5.5,7,15000,1800,Medium
+131,Leek,Vegetable,120,10,25,Medium,6,7.5,25000,1600,Medium
+132,Spring Onion,Vegetable,70,15,28,Medium,6,7,12000,1200,Low
+133,Garlic,Vegetable,150,10,25,Low,6,7.5,8000,5000,Medium
+134,Ginger,Vegetable,240,20,32,High,5.5,7,18000,8862,High
+135,Turmeric,Spice,270,20,35,High,5,7.5,25000,7558,Medium
+136,Capsicum,Vegetable,90,18,30,Medium,6,7,25000,2000,Medium
+137,Sweet Pepper,Vegetable,85,18,30,Medium,6,7,28000,2200,Medium
+138,Bell Pepper,Vegetable,90,18,30,Medium,6,7,30000,2500,Medium
+139,Zucchini,Vegetable,60,18,30,Medium,6,7.5,25000,1500,Medium
+140,Squash,Vegetable,75,18,32,Medium,6,7.5,22000,1400,Medium
+141,Eggplant,Vegetable,120,20,35,Medium,5.5,7,20000,1500,Medium
+142,Taro,Vegetable,210,20,35,High,5.5,7,15000,1200,Medium
+143,Yam,Vegetable,240,25,35,Medium,5.5,6.5,18000,1500,Medium
+144,Sweet Potato,Vegetable,120,20,32,Medium,5,7.5,25000,1500,Medium
+145,Turnip,Vegetable,60,15,25,Medium,5.5,7,20000,1000,Low
+146,Kohlrabi,Vegetable,70,15,25,Medium,6,7.5,15000,1200,Medium
+147,Brussels Sprouts,Vegetable,100,10,20,Medium,6,7.5,12000,2000,Medium
+148,Broccoli,Vegetable,80,15,25,Medium,6,7.5,18000,2200,Medium
+149,Kale,Vegetable,75,10,25,Medium,6,7.5,20000,1800,Medium
+150,Chinese Cabbage,Vegetable,75,15,25,Medium,6,7.5,30000,1400,Medium
+151,Pak Choi,Vegetable,60,15,25,Medium,6,7.5,25000,1300,Low
+152,Water Spinach,Vegetable,60,25,35,High,5.5,7,15000,1100,Low
+153,Drumstick,Vegetable,365,25,40,Low,6,7.5,12000,2500,Low
+154,Jackfruit,Fruit,1095,22,38,Medium,5.5,7.5,25000,1500,Medium
+155,Artichoke,Vegetable,120,15,25,Medium,6,7.5,12000,3000,High
+156,Asparagus,Vegetable,730,15,25,Medium,6,7.5,8000,4000,High
+157,Fennel,Vegetable,90,15,25,Medium,6,8,15000,2500,Medium
+158,Mushroom,Vegetable,45,15,25,High,6,7.5,12000,5000,High
+159,Bean Sprouts,Vegetable,7,20,30,High,6,7,8000,800,Low
+160,Water Chestnut,Vegetable,180,20,32,High,5.5,7,10000,1500,Medium
+161,Lotus Root,Vegetable,210,20,30,High,6,7.5,12000,2000,Medium
+162,Arrowroot,Vegetable,180,20,30,High,5.5,7,8000,1200,Medium
+163,Basella,Vegetable,60,25,35,Medium,6,7.5,12000,1000,Low
+164,Purslane,Vegetable,50,20,35,Low,5.5,7.5,8000,900,Low
+165,Endive,Vegetable,75,10,25,Medium,6,7,15000,1600,Medium
+166,Radicchio,Vegetable,80,10,25,Medium,6,7,12000,1800,Medium
+167,Arugula,Vegetable,40,10,25,Medium,6,7,10000,1500,Medium
+168,Swiss Chard,Vegetable,60,15,25,Medium,6,7.5,20000,1400,Low
+169,Collard Greens,Vegetable,75,10,25,Medium,6,7.5,18000,1300,Low
+170,Mustard Greens,Vegetable,45,15,25,Medium,6,7.5,15000,1200,Low
+171,Watercress,Vegetable,60,10,25,High,6.5,7.5,12000,1700,Medium
+172,Sorrel,Vegetable,60,10,25,Medium,5.5,7,10000,1400,Low
+173,Garden Cress,Vegetable,30,15,25,Medium,6,7,6000,1100,Low
+174,Dandelion,Vegetable,90,10,25,Medium,5.5,7.5,8000,1500,Low
+175,Chicory,Vegetable,90,10,25,Medium,5.5,7.5,12000,1600,Medium
+176,Horseradish,Vegetable,240,10,25,Medium,6,7,15000,3000,Medium
+177,Wasabi,Vegetable,730,8,20,High,6,7,8000,8000,High
+178,Rhubarb,Vegetable,730,10,25,Medium,5.5,7,15000,2500,Medium
+179,Salsify,Vegetable,120,10,25,Medium,6,7.5,10000,2000,Medium
+180,Scorzonera,Vegetable,150,10,25,Medium,6,7.5,12000,2200,Medium
+181,Burdock,Vegetable,120,10,25,Medium,5.5,7,15000,1800,Medium
+182,Jicama,Vegetable,150,20,30,Medium,5.5,7,25000,1500,Medium
+183,Oca,Vegetable,180,10,20,Medium,5.5,7,12000,1800,Medium
+184,Ulluco,Vegetable,180,10,20,Medium,5.5,7,10000,1700,Medium
+185,Mashua,Vegetable,180,10,20,Medium,5.5,7,8000,1600,Medium
+186,Manioc,Vegetable,300,25,35,Low,5.5,7,30000,1200,Low
+187,Cassava,Vegetable,300,25,35,Low,5.5,7,28000,1200,Low
+188,Elephant Foot Yam,Vegetable,270,25,35,High,5.5,7,40000,1500,Medium
+189,Greater Yam,Vegetable,270,25,35,Medium,5.5,7,35000,1400,Medium
+190,Aerial Yam,Vegetable,240,25,35,Medium,5.5,7,20000,1300,Medium
+191,Chinese Yam,Vegetable,210,20,30,Medium,5.5,7,25000,1600,Medium
+192,Purple Yam,Vegetable,240,25,35,Medium,5.5,7,22000,1500,Medium
+193,Celeriac,Vegetable,120,15,25,Medium,6,7,25000,1800,Medium
+194,Parsnip,Vegetable,120,10,25,Medium,5.5,7,20000,1500,Medium
+195,Hamburg Parsley,Vegetable,120,10,25,Medium,6,7,18000,1600,Medium
+196,Mango,Fruit,1095,24,38,Medium,5.5,7.5,12000,3500,Medium
+197,Banana,Fruit,365,15,35,High,5.5,7.5,35000,3000,Medium
+198,Papaya,Fruit,365,20,35,Medium,6,7,50000,2000,Low
+199,Guava,Fruit,730,20,35,Medium,5.5,7.5,15000,2500,Low
+200,Pomegranate,Fruit,730,15,35,Low,5.5,7.5,12000,4000,Medium
+201,Sapota,Fruit,1095,20,35,Medium,6,8,18000,2800,Medium
+202,Custard Apple,Fruit,730,20,35,Low,6.5,7.5,8000,3500,Low
+203,Fig,Fruit,730,18,35,Low,6,8,6000,4500,Medium
+204,Grapes,Fruit,730,15,35,Medium,6,7.5,20000,3500,High
+205,Orange,Fruit,1095,15,35,Medium,5.5,7.5,25000,3000,Medium
+206,Sweet Lime,Fruit,1095,18,35,Medium,6,7.5,22000,2800,Medium
+207,Lemon,Fruit,730,18,35,Medium,5.5,7.5,15000,3200,Medium
+208,Lime,Fruit,730,20,38,Medium,5.5,7.5,12000,3000,Medium
+209,Mandarin,Fruit,730,15,32,Medium,5.5,7.5,18000,2900,Medium
+210,Grapefruit,Fruit,1095,18,35,Medium,5.5,7.5,20000,3100,Medium
+211,Tangerine,Fruit,730,18,32,Medium,5.5,7.5,16000,2700,Medium
+212,Pineapple,Fruit,365,20,32,Medium,4.5,6.5,45000,2800,Medium
+213,Watermelon,Fruit,90,20,35,Medium,6,7.5,40000,1500,Medium
+214,Muskmelon,Fruit,90,20,35,Medium,6,7.5,25000,2000,Medium
+215,Apple,Fruit,1460,10,25,Medium,5.5,7,20000,4500,High
+216,Pear,Fruit,1460,10,25,Medium,5.5,7,18000,4000,High
+217,Peach,Fruit,1095,15,30,Medium,6,7.5,15000,3500,Medium
+218,Plum,Fruit,1095,15,30,Medium,5.5,7,12000,3200,Medium
+219,Apricot,Fruit,1095,15,30,Low,6,7.5,10000,4200,Medium
+220,Cherry,Fruit,1095,10,25,Medium,6,7.5,8000,5000,High
+221,Strawberry,Fruit,365,15,25,Medium,5.5,7,25000,5500,High
+222,Raspberry,Fruit,730,15,25,Medium,5.5,7,15000,6000,High
+223,Blackberry,Fruit,730,15,25,Medium,5.5,7,12000,5800,High
+224,Blueberry,Fruit,1095,10,25,Medium,4.5,5.5,8000,8000,High
+225,Cranberry,Fruit,1095,10,25,High,4,5.5,10000,7500,High
+226,Gooseberry,Fruit,730,15,30,Medium,5.5,7,8000,4000,Medium
+227,Currant,Fruit,730,15,25,Medium,5.5,7,6000,4500,Medium
+228,Kiwi,Fruit,1095,10,25,Medium,5.5,7,20000,6000,High
+229,Persimmon,Fruit,1095,15,30,Medium,6,7.5,15000,3800,Medium
+230,Dragon Fruit,Fruit,730,20,35,Low,6,7.5,20000,5000,Medium
+231,Passion Fruit,Fruit,365,18,30,Medium,5.5,7,15000,4500,Medium
+232,Star Fruit,Fruit,730,20,35,Medium,5.5,7,12000,3500,Low
+233,Rambutan,Fruit,1095,22,35,High,5.5,6.5,10000,5500,Medium
+234,Lychee,Fruit,1095,20,35,Medium,5.5,7,8000,6000,High
+235,Longan,Fruit,1095,20,35,Medium,5.5,7,7000,5800,High
+236,Mangosteen,Fruit,1825,22,35,High,5,6.5,5000,8000,High
+237,Durian,Fruit,1825,24,35,High,5.5,6.5,15000,7500,High
+238,Jackfruit,Fruit,1095,22,38,Medium,5.5,7.5,25000,1500,Medium
+239,Breadfruit,Fruit,1095,22,35,High,5.5,7.5,20000,2000,Medium
+240,Soursop,Fruit,730,22,35,Medium,5.5,7,12000,4000,Medium
+241,Cherimoya,Fruit,730,18,30,Medium,6,7.5,10000,5500,Medium
+242,Sugar Apple,Fruit,730,20,35,Low,6.5,7.5,8000,3500,Low
+243,Avocado,Fruit,1095,18,30,Medium,5,7,10000,7000,High
+244,Date,Fruit,1825,20,40,Low,6.5,8.5,8000,8500,Medium
+245,Carob,Fruit,1825,15,35,Low,6,8,6000,4500,Medium
+246,Tamarind,Fruit,2555,20,40,Low,5.5,8,5000,3800,Low
+247,Bael,Fruit,1095,25,40,Low,6.5,8,8000,2500,Low
+248,Wood Apple,Fruit,1095,25,40,Low,6.5,8,7000,2800,Low
+249,Jamun,Fruit,1095,20,38,Medium,5.5,7.5,12000,3000,Low
+250,Amla,Fruit,730,20,40,Low,5.5,7.5,10000,3500,Low
+251,Phalsa,Fruit,365,20,40,Low,6,8,6000,2800,Low
+252,Ber,Fruit,730,20,40,Low,6.5,8.5,8000,2500,Low
+253,Mulberry,Fruit,730,18,35,Medium,5.5,7.5,5000,3200,Low
+254,Karonda,Fruit,730,20,38,Low,6,8,6000,2500,Low
+255,Java Plum,Fruit,1095,20,38,Medium,5.5,7.5,12000,3000,Low
+256,Bignay,Fruit,730,22,35,Medium,5.5,7,8000,3500,Medium
+257,Malay Apple,Fruit,1095,22,35,High,5.5,7,15000,3000,Medium
+258,Rose Apple,Fruit,1095,22,35,Medium,5.5,7,12000,3200,Medium
+259,Water Apple,Fruit,1095,22,35,High,5.5,7,18000,2800,Medium
+260,Wax Apple,Fruit,1095,22,35,Medium,5.5,7,14000,3100,Medium
+261,Pitaya,Fruit,730,20,35,Low,6,7.5,18000,5000,Medium
+262,Acerola,Fruit,730,20,35,Medium,5.5,7,10000,6500,Medium
+263,Jabuticaba,Fruit,1825,18,30,High,5.5,6.5,12000,5000,High
+264,Feijoa,Fruit,1095,15,30,Medium,5.5,7,15000,4500,Medium
+265,Medlar,Fruit,1095,15,30,Medium,6,7.5,10000,3500,Medium
+266,Quince,Fruit,1095,15,30,Medium,6,7.5,12000,4000,Medium
+267,Loquat,Fruit,1095,15,30,Medium,5.5,7,8000,4200,Medium
+268,Miracle Fruit,Fruit,1095,20,30,High,4.5,6.5,3000,10000,High
+269,Jalapeno,Vegetable,75,20,35,Medium,6,7,8000,3500,Medium
+270,Habanero,Vegetable,90,25,38,Medium,6,7,5000,4500,Medium
+271,Carolina Reaper,Vegetable,90,25,38,Medium,6,7,4000,8000,High
+272,Ghost Pepper,Vegetable,100,25,38,Medium,6,7,3500,7500,High
+273,Thai Chilli,Vegetable,85,25,38,Medium,6,7,6000,4000,Medium
+274,Serrano Pepper,Vegetable,80,20,35,Medium,6,7,7000,3800,Medium
+275,Cardamom Small,Spice,730,10,35,High,4.5,7,300,1500,High
+276,Cardamom Large,Spice,730,10,35,High,4.5,7,250,1200,High
+277,Black Pepper,Spice,1095,20,35,High,5.5,7,2500,8000,High
+278,Cinnamon,Spice,730,20,35,High,5,6.5,1500,12000,High
+279,Clove,Spice,1825,20,32,High,5.5,6.5,800,15000,High
+280,Nutmeg,Spice,2555,20,35,High,5.5,7,1200,10000,High
+281,Vanilla,Spice,1095,20,30,High,5.5,7.5,500,40000,High
+282,Saffron,Spice,180,10,25,Low,6,8,8,250000,High
+283,Cumin,Spice,120,15,30,Low,6.5,8,900,8000,Medium
+284,Coriander Seed,Spice,90,15,30,Low,6,7.5,1200,6500,Low
+285,Fennel,Spice,180,10,25,Medium,6,8,1800,7500,Medium
+286,Fenugreek Seed,Spice,120,15,30,Low,6,7.5,1500,6800,Low
+287,Ajwain,Spice,120,15,30,Low,6.5,8,800,9000,Medium
+288,Nigella,Spice,120,15,30,Low,6,8,600,8500,Medium
+289,Anise,Spice,120,15,30,Low,6,7.5,1000,10000,Medium
+290,Star Anise,Spice,1095,15,30,Medium,5.5,7,800,12000,High
+291,Allspice,Spice,1825,20,30,High,5.5,7,1200,9000,High
+292,Bay Leaf,Spice,1825,15,30,Low,6,7.5,2000,8000,Medium
+293,Tarragon,Spice,730,15,25,Medium,6,7.5,1500,7500,Medium
+294,Oregano,Spice,365,15,30,Low,6,8,1800,6000,Low
+295,Thyme,Spice,365,15,25,Low,6,8,1200,7000,Medium
+296,Rosemary,Spice,730,15,30,Low,6,7.5,1500,8500,Medium
+297,Sage,Spice,730,15,25,Low,6,7.5,1000,7500,Medium
+298,Marjoram,Spice,365,15,30,Low,6.5,7.5,1200,6500,Medium
+299,Basil,Spice,90,20,35,Medium,5.5,7.5,2000,3500,Low
+300,Dill,Spice,70,15,25,Medium,5.5,7.5,1500,4000,Low
+301,Chives,Spice,365,10,25,Medium,6,7.5,2000,3000,Low
+302,Lemongrass,Spice,365,20,35,Medium,5.5,7.5,3000,5000,Low
+303,Galangal,Spice,365,20,35,High,5.5,7,12000,6000,Medium
+304,Black Cardamom,Spice,730,15,30,High,5,7,400,2500,High
+305,Mace,Spice,2555,20,35,High,5.5,7,300,18000,High
+306,Asafoetida,Spice,730,15,30,Low,6,8,800,20000,High
+307,Carom Seeds,Spice,120,15,30,Low,6.5,8,800,9000,Medium
+308,Poppy Seeds,Spice,120,15,30,Low,6.5,8,700,12000,Medium
+309,Mustard Seeds,Spice,90,15,30,Low,6,7.5,1000,6000,Low
+310,Celery Seeds,Spice,120,15,25,Medium,6,7.5,600,8000,Medium
+311,Caraway Seeds,Spice,120,10,25,Low,6,7.5,1200,7500,Medium
+312,Juniper Berries,Spice,730,10,25,Low,5.5,7.5,800,10000,Medium
+313,Sumac,Spice,730,15,35,Low,6,8,1500,9000,Medium
+314,Za'atar,Spice,365,15,30,Low,6.5,8,1200,7000,Medium
+315,Mahlab,Spice,1095,15,30,Low,6,7.5,600,11000,Medium
+316,Kokum,Spice,1825,20,35,High,5.5,7,3000,8000,Medium
+317,Mango Powder,Spice,1095,24,38,Medium,5.5,7.5,200,15000,Medium
+318,Pomegranate Seeds,Spice,730,15,35,Low,5.5,7.5,150,20000,Medium
+319,Dried Ginger,Spice,240,20,32,High,5.5,7,3000,12000,High
+320,Long Pepper,Spice,730,20,35,High,5.5,7,800,18000,High
+321,Cubeb Pepper,Spice,1095,20,35,High,5.5,7,600,20000,High
+322,Grains of Paradise,Spice,730,22,35,High,5.5,7,500,25000,High
+323,Horseradish Root,Spice,240,10,25,Medium,6,7,15000,3000,Medium
+324,Wasabi Root,Spice,730,8,20,High,6,7,8000,8000,High
+325,Kaffir Lime,Spice,1095,20,35,Medium,5.5,7,10000,6000,Medium
+326,Curry Leaves,Spice,365,20,35,Medium,5.5,7,3000,2500,Medium
+327,Pandanus,Spice,730,22,35,High,5.5,7,2000,5000,Medium
+328,Betel Leaf,Spice,365,20,35,Medium,5.5,7.5,15000,3000,Low
+329,Areca Nut,Plantation,2555,20,35,High,5,7.5,18000,10335,High
+330,Coconut,Plantation,2555,20,32,Medium,5.5,8,12000,10335,Medium
+331,Coffee,Plantation,1095,15,30,High,5,6.5,1200,8000,High
+332,Tea,Plantation,1095,15,30,High,4.5,6.5,2000,6000,High
+333,Cocoa,Plantation,1095,20,32,High,5,7.5,800,12000,High
+334,Rubber,Plantation,2555,20,35,High,4.5,7,1800,8500,High
+335,Cashew,Plantation,1095,20,35,Low,5.5,7,800,9000,Medium
+336,Oil Palm,Plantation,1825,24,32,High,4,8,20000,9500,High
+337,Black Wattle,Plantation,1825,15,30,Medium,5,7,8000,4500,Medium
+338,Eucalyptus,Plantation,1825,15,40,Low,5.5,7.5,12000,5000,Low
+339,Casuarina,Plantation,1825,20,40,Low,5.5,8,10000,4200,Low
+340,Teak,Plantation,7300,20,40,Medium,6,7.5,15000,8000,Medium
+341,Mahogany,Plantation,7300,22,35,Medium,5.5,7,12000,9000,High
+342,Sandalwood,Plantation,5475,20,35,Low,6,7.5,500,50000,High
+343,Neem,Plantation,3650,20,45,Low,5.5,8.5,8000,3500,Low
+344,Bamboo,Plantation,1095,15,35,Medium,5,7.5,12000,4500,Medium
+345,Silver Oak,Plantation,3650,18,35,Medium,5.5,7.5,10000,5500,Medium
+346,Poplar,Plantation,2555,15,30,High,6,8,15000,4000,Medium
+347,Acacia,Plantation,1825,20,40,Low,5.5,8,12000,4200,Low
+348,Subabul,Plantation,1095,20,40,Medium,5.5,8,18000,3800,Low
+349,Ailanthus,Plantation,2555,20,40,Low,5.5,8,14000,4500,Medium
+350,Melia,Plantation,2555,20,38,Low,5.5,7.5,10000,4000,Low
+351,Tulsi,Medicinal,365,20,35,Medium,6,7.5,2000,5000,Low
+352,Aloe Vera,Medicinal,730,20,40,Low,7,8.5,25000,4000,Low
+353,Ashwagandha,Medicinal,180,20,35,Low,6.5,8,600,8000,Medium
+354,Brahmi,Medicinal,365,20,35,High,6,7.5,3000,6000,Medium
+355,Shatavari,Medicinal,730,20,35,Medium,6.5,7.5,4000,7000,Medium
+356,Giloy,Medicinal,1095,20,40,Low,6,8,5000,5500,Low
+357,Neem,Medicinal,3650,20,45,Low,5.5,8.5,8000,3500,Low
+358,Moringa,Medicinal,365,25,40,Low,6,7.5,12000,2500,Low
+359,Stevia,Medicinal,180,15,30,Medium,6.5,7.5,3000,12000,Medium
+360,Gymnema,Medicinal,730,20,35,Medium,6,7.5,2000,8000,Medium
+361,Coleus,Medicinal,365,20,35,Medium,6,7.5,5000,6500,Medium
+362,Isabgol,Medicinal,120,15,30,Low,6,8,1200,7500,Medium
+363,Senna,Medicinal,365,20,40,Low,6.5,8.5,1500,6000,Low
+364,Safed Musli,Medicinal,240,20,35,Medium,6.5,7.5,3000,25000,High
+365,Kalmegh,Medicinal,120,20,35,Medium,6,7.5,2500,7000,Medium
+366,Amla,Medicinal,730,20,40,Low,5.5,7.5,10000,3500,Low
+367,Haritaki,Medicinal,1095,20,35,Low,6,7.5,5000,8000,Medium
+368,Bahera,Medicinal,1095,20,35,Low,6,7.5,5500,7500,Medium
+369,Pipali,Medicinal,730,20,35,Medium,5.5,7,1500,10000,Medium
+370,Chitrak,Medicinal,365,20,35,Low,6,7.5,2000,9000,Medium
+371,Vidanga,Medicinal,1095,20,35,Medium,5.5,7,800,12000,Medium
+372,Vacha,Medicinal,365,15,30,High,6,7.5,3500,15000,High
+373,Jatamansi,Medicinal,730,10,25,Medium,5.5,7,600,20000,High
+374,Shankhpushpi,Medicinal,365,20,35,Low,6,7.5,1200,8500,Medium
+375,Guggul,Medicinal,2555,20,40,Low,6.5,8.5,3000,18000,High
+376,Shilajit,Medicinal,3650,5,30,Low,6,8,100,50000,High
+377,Licorice,Medicinal,730,15,30,Medium,7,8.5,4000,10000,Medium
+378,Punarnava,Medicinal,365,20,35,Medium,6,7.5,2500,7500,Medium
+379,Bhumyamalaki,Medicinal,120,20,35,Medium,6,7.5,1800,8000,Medium
+380,Manjistha,Medicinal,730,20,35,Medium,5.5,7,3000,9500,Medium
+381,Kutki,Medicinal,730,5,25,Medium,5.5,7,1000,25000,High
+382,Pippali,Medicinal,730,20,35,Medium,5.5,7,1500,10000,Medium
+383,Ajwain,Medicinal,120,15,30,Low,6.5,8,800,9000,Medium
+384,Hing,Medicinal,730,15,30,Low,6,8,800,20000,High
+385,Kalonji,Medicinal,120,15,30,Low,6,8,600,8500,Medium
+386,Methi Seeds,Medicinal,120,15,30,Low,6,7.5,1500,6800,Low
+387,Jeera,Medicinal,120,15,30,Low,6.5,8,900,8000,Medium
+388,Dhania Seeds,Medicinal,90,15,30,Low,6,7.5,1200,6500,Low
+389,Saunf,Medicinal,180,10,25,Medium,6,8,1800,7500,Medium
+390,Tejpatta,Medicinal,1825,15,30,Low,6,7.5,2000,8000,Medium
+391,Dalchini,Medicinal,730,20,35,High,5,6.5,1500,12000,High
+392,Lavang,Medicinal,1825,20,32,High,5.5,6.5,800,15000,High
+393,Jaiphal,Medicinal,2555,20,35,High,5.5,7,1200,10000,High
+394,Elaichi,Medicinal,730,10,35,High,4.5,7,300,1500,High
+395,Kali Mirch,Medicinal,1095,20,35,High,5.5,7,2500,8000,High
+396,Lucerne,Fodder,365,15,30,Medium,6.5,8,50000,800,Low
+397,Berseem,Fodder,90,10,25,High,6.5,8,40000,700,Low
+398,Oat Fodder,Fodder,60,10,25,Medium,5.5,7,30000,600,Low
+399,Sorghum Fodder,Fodder,75,20,40,Low,5.5,8,35000,500,Low
+400,Maize Fodder,Fodder,70,18,35,Medium,5.5,7.5,40000,550,Low
+401,Pearl Millet Fodder,Fodder,65,25,42,Low,6,8,30000,600,Low
+402,Sudan Grass,Fodder,80,20,40,Medium,5.5,8,45000,650,Low
+403,Napier Grass,Fodder,365,20,38,High,5.5,7.5,70000,500,Low
+404,Guinea Grass,Fodder,365,20,38,High,5.5,7.5,60000,550,Low
+405,Para Grass,Fodder,365,22,38,High,5.5,7.5,65000,500,Low
+406,Rhodes Grass,Fodder,365,15,35,Medium,6,8,40000,600,Low
+407,Setaria,Fodder,365,20,35,Medium,5.5,7.5,50000,550,Low
+408,Stylo,Fodder,365,20,35,Medium,5.5,7.5,30000,700,Low
+409,Siratro,Fodder,365,20,35,Medium,5.5,7.5,35000,650,Low
+410,Desmanthus,Fodder,365,20,35,Low,6,8,25000,700,Low
+411,Gliricidia,Fodder,1095,20,35,Medium,5.5,7.5,40000,500,Low
+412,Sesbania,Fodder,120,20,40,Medium,5.5,8,30000,600,Low
+413,Cowpea Fodder,Fodder,60,25,35,Low,5.5,7.5,25000,650,Low
+414,Horse Gram Fodder,Fodder,90,20,35,Low,5,8,20000,700,Low
+415,Cluster Bean Fodder,Fodder,70,20,35,Low,6,8,22000,600,Low
+416,Strawflower,Ornamental,90,18,30,Medium,6,7.5,5000,3000,Medium
+417,Marigold,Ornamental,90,15,35,Medium,6,7.5,8000,2500,Low
+418,Chrysanthemum,Ornamental,120,15,25,Medium,6,7,10000,3500,Medium
+419,Rose,Ornamental,730,15,30,Medium,5.5,7,15000,5000,High
+420,Jasmine,Ornamental,730,20,35,Medium,6,7.5,8000,4000,Medium
+421,Tuberose,Ornamental,180,20,35,Medium,6.5,7.5,12000,3500,Medium
+422,Gladiolus,Ornamental,90,15,30,Medium,6,7.5,20000,4000,Medium
+423,Gerbera,Ornamental,365,15,30,Medium,6,7,25000,5500,High
+424,Carnation,Ornamental,365,10,25,Medium,6,7.5,18000,5000,High
+425,Anthurium,Ornamental,730,20,30,High,5.5,6.5,15000,8000,High
+426,Orchid,Ornamental,730,18,30,Medium,5.5,7,8000,10000,High
+427,Lily,Ornamental,120,15,30,Medium,6,7.5,12000,6000,High
+428,Dahlia,Ornamental,120,15,30,Medium,6,7.5,15000,3500,Medium
+429,Zinnia,Ornamental,75,20,35,Low,5.5,7.5,6000,2000,Low
+430,Petunia,Ornamental,90,15,30,Medium,5.5,7.5,8000,2500,Medium
+431,Pansy,Ornamental,90,10,25,Medium,5.5,7,10000,3000,Medium
+432,Salvia,Ornamental,120,15,30,Medium,6,7.5,7000,2800,Medium
+433,Aster,Ornamental,120,15,30,Medium,6,7.5,9000,3200,Medium
+434,Celosia,Ornamental,90,20,35,Low,6,7.5,8000,2200,Low
+435,Sunflower Ornamental,Ornamental,75,20,35,Medium,6,7.5,4000,2500,Low
+436,Cosmos,Ornamental,90,18,35,Low,6,7.5,5000,2000,Low
+437,Verbena,Ornamental,120,15,30,Medium,6,7.5,7000,2800,Medium
+438,Snapdragon,Ornamental,120,10,25,Medium,6,7.5,8000,3500,Medium
+439,Calendula,Ornamental,75,10,25,Low,6,7.5,6000,2500,Low
+440,Dianthus,Ornamental,90,10,25,Medium,6,7.5,7000,3000,Medium
+441,Bougainvillea,Ornamental,1095,18,38,Low,5.5,7.5,5000,4000,Low
+442,Hibiscus,Ornamental,730,20,35,Medium,6,7.5,8000,3500,Medium
+443,Ixora,Ornamental,730,20,35,Medium,5.5,7,6000,3000,Medium
+444,Plumeria,Ornamental,1095,20,35,Low,6,7.5,3000,5000,Medium
+445,Canna,Ornamental,365,20,35,Medium,6,7.5,10000,3000,Low
+446,Heliconia,Ornamental,365,22,35,High,5.5,7,12000,4000,Medium
+447,Bird of Paradise,Ornamental,1095,18,30,Medium,6,7.5,8000,6000,High
+448,Caladium,Ornamental,180,20,35,High,5.5,6.5,5000,5000,Medium
+449,Aglaonema,Ornamental,730,20,30,Medium,5.5,7,4000,6000,High
+450,Ficus,Ornamental,1825,20,35,Medium,6,7.5,6000,4500,Medium
+451,Croton,Ornamental,1095,22,35,Medium,5.5,7,5000,4000,Medium
+452,Dracaena,Ornamental,1825,18,32,Low,6,7.5,3000,5500,Medium
+453,Areca Palm,Ornamental,1825,20,35,High,5.5,7,8000,6000,High
+454,Money Plant,Ornamental,730,18,32,Medium,6,7.5,4000,3000,Low
+455,Philodendron,Ornamental,1095,20,30,Medium,5.5,7,5000,5000,Medium
+456,Monstera,Ornamental,1095,20,32,Medium,5.5,7,6000,6000,High
+457,Snake Plant,Ornamental,1095,18,35,Low,5.5,7.5,3000,4000,Low
+458,ZZ Plant,Ornamental,1095,18,32,Low,6,7.5,4000,5000,Medium
+459,Peace Lily,Ornamental,730,18,30,High,5.5,7,6000,5500,Medium
+460,Pothos,Ornamental,730,18,32,Medium,6,7.5,5000,3500,Low
+461,Syngonium,Ornamental,730,18,32,Medium,5.5,7,5000,4000,Medium
+462,Coleus,Ornamental,365,20,35,Medium,6,7.5,8000,2500,Low
+463,Begonia,Ornamental,365,15,30,Medium,5.5,7,10000,4500,Medium
+464,Impatiens,Ornamental,180,18,30,High,6,7.5,12000,3500,Medium
+465,Vinca,Ornamental,365,20,35,Medium,5.5,7.5,8000,2500,Low
+466,Portulaca,Ornamental,90,25,40,Low,5.5,8,5000,2000,Low
+467,Amaranthus Ornamental,Ornamental,75,20,35,Medium,6,7.5,6000,2200,Low
+468,Kochia,Ornamental,120,15,35,Low,6,8,4000,2500,Low
+469,Dusty Miller,Ornamental,365,10,25,Low,6,7.5,5000,3500,Medium
+470,Alyssum,Ornamental,75,10,25,Medium,6,7.5,4000,3000,Low
+471,Lobelia,Ornamental,90,10,25,Medium,6,7,5000,3500,Medium
+472,Gazania,Ornamental,365,15,35,Low,6,7.5,6000,3000,Low
+473,Torenia,Ornamental,90,20,30,High,5.5,7,8000,3500,Medium
+474,Catharanthus,Ornamental,365,20,35,Medium,5.5,7.5,8000,2500,Low
+475,Lantana,Ornamental,730,20,38,Low,6,8,5000,2800,Low
+476,Mexican Sunflower,Ornamental,120,20,35,Low,5.5,7.5,6000,2200,Low
+477,Four O'Clock,Ornamental,365,20,35,Low,6,7.5,5000,2000,Low
+478,Blue Pea,Ornamental,365,20,35,Medium,6,7.5,4000,3500,Low
+479,Morning Glory,Ornamental,120,18,35,Low,6,7.5,3000,2500,Low
+480,Moonflower,Ornamental,120,20,35,Medium,6,7.5,4000,3000,Low
+481,Nasturtium,Ornamental,60,15,30,Low,6,8,5000,2800,Low
+482,Sweet Pea,Ornamental,120,10,25,Medium,6,7.5,6000,4000,Medium
+483,Stock,Ornamental,90,10,25,Medium,6,7.5,7000,3500,Medium
+484,Hollyhock,Ornamental,180,15,30,Medium,6,7.5,8000,3000,Medium
+485,Delphinium,Ornamental,120,10,25,Medium,6,7.5,6000,5000,High
+486,Foxglove,Ornamental,180,10,25,Medium,5.5,7,5000,4500,Medium
+487,Lupin,Ornamental,120,10,25,Medium,5.5,7,7000,4000,Medium
+488,Sweet William,Ornamental,90,10,25,Medium,6,7.5,6000,3000,Medium
+489,Statice,Ornamental,120,15,30,Low,6,8,5000,3500,Medium
+490,Gomphrena,Ornamental,90,20,35,Low,6,7.5,6000,2500,Low
+491,Iceland Poppy,Ornamental,120,5,20,Medium,6,7.5,4000,4500,Medium
+492,Ranunculus,Ornamental,120,10,20,Medium,6,7.5,8000,6000,High
+493,Anemone,Ornamental,120,10,20,Medium,6,7.5,7000,5500,High
+494,Freesia,Ornamental,90,10,20,Medium,6,7,10000,5000,High
+495,Lisianthus,Ornamental,120,15,25,Medium,6.5,7.5,12000,7000,High
+496,Calla Lily,Ornamental,120,15,25,High,6,7,15000,8000,High
+497,Alstroemeria,Ornamental,365,10,25,Medium,6,7,20000,6500,High
+498,Gypsophila,Ornamental,90,15,25,Medium,6.5,8,8000,4500,Medium
+499,Larkspur,Ornamental,90,10,25,Medium,6,7.5,5000,4000,Medium
+500,Nigella,Ornamental,90,15,25,Low,6,8,4000,3500,Medium
+501,Scabiosa,Ornamental,120,15,25,Medium,6,7.5,6000,4000,Medium
+502,Cornflower,Ornamental,90,10,25,Low,6,7.5,5000,3000,Low
+503,Poppy,Ornamental,90,15,25,Low,6,7.5,3000,3500,Low
+504,Love in a Mist,Ornamental,75,15,25,Low,6,7.5,4000,3200,Low
+505,Clarkia,Ornamental,90,10,25,Medium,6,7.5,5000,3000,Medium
+506,Godetia,Ornamental,90,10,25,Medium,6,7.5,6000,3500,Medium
+507,Candytuft,Ornamental,75,10,25,Low,6,7.5,4000,3000,Low
+508,Arabis,Ornamental,365,5,20,Low,6,7.5,3000,3500,Low
+509,Aubrieta,Ornamental,365,5,20,Low,6,7.5,4000,3800,Medium
+510,Primrose,Ornamental,365,5,20,Medium,5.5,7,5000,4500,Medium
+511,Polyanthus,Ornamental,365,5,20,Medium,5.5,7,6000,4800,Medium
+512,Viola,Ornamental,365,5,20,Medium,5.5,7,7000,3500,Medium
+513,Forget Me Not,Ornamental,180,10,20,High,6,7,4000,3000,Low
+514,Bellis,Ornamental,365,10,20,Medium,6,7,5000,3200,Medium
+515,Wallflower,Ornamental,180,10,25,Low,6,7.5,6000,3500,Medium
+516,Myosotis,Ornamental,180,10,20,High,6,7,4000,3000,Low
+517,Nemesia,Ornamental,90,10,25,Medium,6,7,7000,4000,Medium
+518,Schizanthus,Ornamental,90,10,25,Medium,6,7,6000,4500,Medium
+519,Salpiglossis,Ornamental,90,15,25,Medium,6,7,5000,4000,Medium
+520,Browallia,Ornamental,120,15,25,Medium,5.5,7,6000,3800,Medium
+521,Mimulus,Ornamental,90,10,25,High,5.5,7,7000,3500,Medium
+522,Exacum,Ornamental,180,18,25,Medium,5.5,7,5000,5000,High
+523,Streptocarpus,Ornamental,365,15,25,Medium,5.5,7,4000,6000,High
+524,Gloxinia,Ornamental,180,18,25,High,5.5,6.5,6000,7000,High
+525,African Violet,Ornamental,365,18,25,Medium,6,7,4000,6500,High
+526,Cyclamen,Ornamental,365,10,20,Medium,6,7,8000,6000,High
+527,Kalanchoe,Ornamental,365,18,35,Low,6,7.5,5000,4000,Low
+528,Jade Plant,Ornamental,1095,15,30,Low,6,7.5,3000,4500,Low
+529,Echeveria,Ornamental,730,15,30,Low,6,7.5,2000,5000,Medium
+530,Sedum,Ornamental,365,10,30,Low,6,7.5,4000,3500,Low
+531,Sempervivum,Ornamental,730,5,30,Low,6,8,3000,4000,Low
+532,Crassula,Ornamental,730,15,30,Low,6,7.5,3000,4500,Low
+533,Haworthia,Ornamental,730,15,30,Low,6,7.5,2000,6000,Medium
+534,Gasteria,Ornamental,730,15,30,Low,6,7.5,2500,5500,Medium
+535,Agave,Ornamental,2555,15,35,Low,6,8,8000,7500,Medium
+536,Yucca,Ornamental,1825,15,35,Low,6,7.5,5000,5000,Medium
+537,Aloe,Ornamental,730,20,40,Low,7,8.5,25000,4000,Low
+538,Sansevieria,Ornamental,1095,18,35,Low,5.5,7.5,3000,4000,Low
+539,Bromeliad,Ornamental,730,18,30,Medium,4.5,7,4000,6000,High
+540,Tillandsia,Ornamental,730,15,30,Low,5.5,7,2000,8000,High
+541,Neoregelia,Ornamental,730,20,30,Medium,4.5,7,3000,7000,High
+542,Guzmania,Ornamental,730,18,28,High,4.5,7,4000,6500,High
+543,Vriesea,Ornamental,730,18,28,Medium,4.5,7,3500,7500,High
+544,Aechmea,Ornamental,730,18,30,Medium,4.5,7,4000,6800,High
+545,Cryptanthus,Ornamental,730,18,30,Medium,5,7,2000,7200,High
+546,Pampas Grass,Ornamental,1095,15,35,Low,5.5,8,8000,3000,Low
+547,Fountain Grass,Ornamental,365,15,35,Low,5.5,7.5,6000,2800,Low
+548,Maiden Grass,Ornamental,1095,10,30,Low,5.5,7.5,5000,3500,Medium
+549,Blue Fescue,Ornamental,730,10,30,Low,6,7.5,3000,4000,Medium
+550,Purple Moor Grass,Ornamental,730,10,25,Medium,5,7,4000,3800,Medium

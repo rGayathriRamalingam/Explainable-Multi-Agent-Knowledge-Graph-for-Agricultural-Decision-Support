@@ -1,0 +1,1268 @@
+edge_id,scheme_id,crop_id,benefit_type,priority_level
+4001,26,551,Insurance,Primary
+4002,8,552,Insurance,Secondary
+4003,19,552,Training,Secondary
+4004,22,552,Credit,Secondary
+4005,33,553,Input Support,Secondary
+4006,6,553,Training,Secondary
+4007,1,554,Input Support,Secondary
+4008,29,555,Price Support,Secondary
+4009,5,555,Credit,Secondary
+4010,21,555,Price Support,Primary
+4011,38,555,Price Support,Primary
+4012,20,556,Credit,Secondary
+4013,26,556,Input Support,Primary
+4014,41,556,Training,Primary
+4015,31,556,Insurance,Secondary
+4016,28,557,Input Support,Primary
+4017,32,557,Price Support,Secondary
+4018,7,558,Insurance,Secondary
+4019,38,558,Price Support,Primary
+4020,24,558,Credit,Primary
+4021,41,558,Credit,Primary
+4022,6,559,Insurance,Primary
+4023,15,559,Credit,Secondary
+4024,18,560,Credit,Secondary
+4025,39,560,Training,Primary
+4026,37,560,Price Support,Primary
+4027,8,560,Input Support,Secondary
+4028,40,561,Price Support,Secondary
+4029,2,561,Insurance,Primary
+4030,24,562,Price Support,Primary
+4031,1,562,Input Support,Primary
+4032,23,562,Input Support,Primary
+4033,8,562,Training,Secondary
+4034,3,563,Insurance,Primary
+4035,20,564,Training,Secondary
+4036,32,564,Insurance,Primary
+4037,18,564,Credit,Primary
+4038,11,565,Input Support,Primary
+4039,2,566,Insurance,Primary
+4040,30,566,Training,Secondary
+4041,8,566,Training,Secondary
+4042,40,567,Price Support,Secondary
+4043,22,567,Insurance,Secondary
+4044,2,567,Credit,Primary
+4045,10,567,Training,Secondary
+4046,38,568,Insurance,Secondary
+4047,14,568,Input Support,Secondary
+4048,30,569,Input Support,Secondary
+4049,24,569,Credit,Primary
+4050,19,569,Credit,Secondary
+4051,8,570,Training,Primary
+4052,41,570,Training,Secondary
+4053,2,571,Price Support,Primary
+4054,27,571,Training,Primary
+4055,20,572,Price Support,Secondary
+4056,6,572,Training,Primary
+4057,39,573,Credit,Secondary
+4058,23,574,Price Support,Secondary
+4059,38,574,Price Support,Primary
+4060,13,575,Credit,Primary
+4061,26,575,Training,Secondary
+4062,22,576,Insurance,Primary
+4063,17,576,Credit,Secondary
+4064,28,576,Insurance,Secondary
+4065,29,577,Training,Primary
+4066,26,577,Credit,Secondary
+4067,15,577,Price Support,Primary
+4068,16,578,Price Support,Secondary
+4069,14,578,Insurance,Primary
+4070,14,579,Insurance,Primary
+4071,37,579,Insurance,Primary
+4072,32,579,Price Support,Primary
+4073,29,579,Training,Secondary
+4074,41,580,Insurance,Secondary
+4075,39,580,Credit,Primary
+4076,1,580,Input Support,Secondary
+4077,42,580,Input Support,Primary
+4078,11,581,Price Support,Primary
+4079,23,581,Price Support,Secondary
+4080,20,582,Training,Secondary
+4081,24,582,Training,Primary
+4082,40,583,Price Support,Secondary
+4083,41,583,Input Support,Secondary
+4084,8,584,Training,Primary
+4085,42,584,Input Support,Primary
+4086,15,584,Price Support,Primary
+4087,26,585,Input Support,Secondary
+4088,12,586,Insurance,Secondary
+4089,14,586,Training,Primary
+4090,31,586,Training,Secondary
+4091,42,586,Price Support,Secondary
+4092,39,587,Credit,Primary
+4093,5,588,Training,Primary
+4094,39,588,Input Support,Primary
+4095,31,589,Price Support,Secondary
+4096,34,589,Training,Secondary
+4097,13,589,Input Support,Secondary
+4098,24,590,Credit,Secondary
+4099,7,591,Insurance,Primary
+4100,41,591,Price Support,Secondary
+4101,9,592,Input Support,Primary
+4102,35,592,Credit,Secondary
+4103,34,592,Insurance,Primary
+4104,7,593,Training,Primary
+4105,41,594,Price Support,Secondary
+4106,16,594,Price Support,Primary
+4107,39,594,Training,Primary
+4108,6,595,Credit,Secondary
+4109,40,595,Training,Secondary
+4110,10,595,Price Support,Primary
+4111,17,596,Input Support,Primary
+4112,19,596,Insurance,Secondary
+4113,27,597,Price Support,Primary
+4114,41,597,Credit,Primary
+4115,17,598,Input Support,Secondary
+4116,16,598,Input Support,Secondary
+4117,40,598,Credit,Secondary
+4118,10,598,Training,Secondary
+4119,16,599,Insurance,Primary
+4120,41,599,Input Support,Secondary
+4121,24,600,Insurance,Secondary
+4122,28,600,Insurance,Primary
+4123,20,600,Price Support,Primary
+4124,19,601,Training,Primary
+4125,2,601,Price Support,Secondary
+4126,38,601,Input Support,Secondary
+4127,12,601,Price Support,Primary
+4128,27,602,Input Support,Secondary
+4129,5,603,Training,Secondary
+4130,11,604,Insurance,Secondary
+4131,21,605,Insurance,Secondary
+4132,29,605,Input Support,Secondary
+4133,20,605,Input Support,Secondary
+4134,33,605,Training,Primary
+4135,37,606,Price Support,Secondary
+4136,41,606,Price Support,Primary
+4137,21,607,Insurance,Primary
+4138,9,607,Credit,Primary
+4139,23,607,Credit,Secondary
+4140,19,608,Training,Secondary
+4141,2,608,Training,Primary
+4142,24,609,Credit,Primary
+4143,7,609,Training,Primary
+4144,8,609,Credit,Primary
+4145,4,610,Training,Primary
+4146,34,610,Price Support,Primary
+4147,22,610,Input Support,Primary
+4148,1,611,Credit,Primary
+4149,3,611,Credit,Secondary
+4150,2,611,Credit,Primary
+4151,9,612,Price Support,Secondary
+4152,40,612,Credit,Primary
+4153,29,612,Training,Primary
+4154,24,612,Price Support,Secondary
+4155,2,613,Input Support,Primary
+4156,10,614,Input Support,Primary
+4157,17,615,Input Support,Secondary
+4158,21,615,Training,Secondary
+4159,16,615,Training,Primary
+4160,2,616,Training,Secondary
+4161,26,616,Input Support,Secondary
+4162,6,617,Training,Secondary
+4163,17,617,Input Support,Primary
+4164,14,618,Insurance,Primary
+4165,24,619,Credit,Primary
+4166,12,619,Price Support,Secondary
+4167,42,619,Training,Primary
+4168,27,619,Credit,Secondary
+4169,10,620,Insurance,Primary
+4170,15,620,Input Support,Primary
+4171,20,621,Insurance,Secondary
+4172,26,621,Price Support,Primary
+4173,13,621,Price Support,Primary
+4174,37,622,Input Support,Secondary
+4175,25,622,Training,Secondary
+4176,42,623,Insurance,Primary
+4177,11,623,Credit,Primary
+4178,21,623,Training,Primary
+4179,27,623,Price Support,Primary
+4180,9,624,Credit,Primary
+4181,36,624,Price Support,Primary
+4182,32,625,Training,Secondary
+4183,10,626,Input Support,Secondary
+4184,16,626,Training,Primary
+4185,17,626,Credit,Secondary
+4186,41,626,Input Support,Primary
+4187,2,627,Credit,Secondary
+4188,24,627,Training,Secondary
+4189,8,627,Insurance,Primary
+4190,41,627,Credit,Primary
+4191,4,628,Input Support,Primary
+4192,31,628,Price Support,Secondary
+4193,28,628,Input Support,Primary
+4194,15,628,Training,Primary
+4195,41,629,Credit,Secondary
+4196,32,630,Insurance,Secondary
+4197,14,630,Credit,Primary
+4198,29,630,Input Support,Secondary
+4199,36,631,Insurance,Primary
+4200,3,631,Credit,Secondary
+4201,26,631,Insurance,Secondary
+4202,32,632,Input Support,Secondary
+4203,13,632,Insurance,Primary
+4204,34,633,Training,Secondary
+4205,3,634,Training,Secondary
+4206,22,634,Input Support,Primary
+4207,9,634,Credit,Secondary
+4208,42,635,Credit,Secondary
+4209,40,635,Credit,Secondary
+4210,38,635,Input Support,Primary
+4211,5,636,Training,Secondary
+4212,1,636,Price Support,Primary
+4213,17,637,Training,Secondary
+4214,16,637,Insurance,Secondary
+4215,24,638,Input Support,Primary
+4216,26,638,Input Support,Primary
+4217,37,638,Training,Primary
+4218,10,639,Training,Primary
+4219,7,639,Insurance,Secondary
+4220,35,639,Price Support,Secondary
+4221,4,640,Training,Secondary
+4222,3,641,Training,Secondary
+4223,9,641,Training,Secondary
+4224,12,641,Training,Primary
+4225,36,641,Price Support,Secondary
+4226,34,642,Insurance,Secondary
+4227,40,643,Price Support,Primary
+4228,20,644,Input Support,Secondary
+4229,21,644,Price Support,Primary
+4230,21,645,Training,Secondary
+4231,33,645,Insurance,Secondary
+4232,12,645,Input Support,Primary
+4233,18,645,Input Support,Secondary
+4234,40,646,Input Support,Secondary
+4235,4,646,Price Support,Primary
+4236,2,646,Price Support,Secondary
+4237,8,647,Credit,Secondary
+4238,27,648,Credit,Primary
+4239,3,648,Training,Secondary
+4240,23,649,Insurance,Primary
+4241,8,649,Credit,Primary
+4242,13,649,Credit,Secondary
+4243,34,649,Input Support,Secondary
+4244,18,650,Credit,Secondary
+4245,26,650,Price Support,Primary
+4246,20,650,Input Support,Secondary
+4247,2,651,Price Support,Primary
+4248,30,651,Input Support,Secondary
+4249,39,651,Input Support,Primary
+4250,3,651,Input Support,Primary
+4251,26,652,Input Support,Primary
+4252,15,652,Insurance,Secondary
+4253,37,653,Price Support,Secondary
+4254,30,654,Insurance,Primary
+4255,23,654,Credit,Secondary
+4256,20,654,Insurance,Secondary
+4257,26,654,Credit,Secondary
+4258,5,655,Training,Secondary
+4259,14,655,Input Support,Primary
+4260,9,656,Credit,Secondary
+4261,26,656,Price Support,Secondary
+4262,37,656,Training,Secondary
+4263,42,657,Credit,Primary
+4264,18,657,Credit,Secondary
+4265,30,658,Price Support,Primary
+4266,14,658,Training,Secondary
+4267,41,658,Input Support,Secondary
+4268,18,659,Insurance,Secondary
+4269,10,659,Insurance,Primary
+4270,8,660,Training,Secondary
+4271,27,660,Credit,Secondary
+4272,17,660,Input Support,Secondary
+4273,11,660,Price Support,Secondary
+4274,12,661,Credit,Primary
+4275,27,661,Credit,Primary
+4276,1,661,Training,Secondary
+4277,7,662,Training,Primary
+4278,19,662,Price Support,Secondary
+4279,34,663,Insurance,Secondary
+4280,22,663,Insurance,Primary
+4281,26,663,Insurance,Secondary
+4282,28,663,Input Support,Secondary
+4283,29,664,Insurance,Secondary
+4284,33,664,Training,Secondary
+4285,32,665,Credit,Secondary
+4286,16,665,Input Support,Secondary
+4287,27,666,Insurance,Primary
+4288,2,666,Insurance,Secondary
+4289,1,666,Input Support,Secondary
+4290,32,666,Insurance,Primary
+4291,35,667,Input Support,Primary
+4292,2,667,Input Support,Secondary
+4293,39,667,Insurance,Secondary
+4294,27,668,Training,Primary
+4295,12,668,Insurance,Primary
+4296,10,668,Training,Secondary
+4297,2,668,Price Support,Primary
+4298,3,669,Training,Primary
+4299,41,669,Price Support,Secondary
+4300,19,670,Price Support,Primary
+4301,28,671,Insurance,Secondary
+4302,9,671,Credit,Secondary
+4303,21,671,Input Support,Primary
+4304,26,672,Training,Secondary
+4305,31,673,Price Support,Secondary
+4306,23,673,Input Support,Primary
+4307,41,674,Insurance,Secondary
+4308,37,674,Price Support,Secondary
+4309,5,675,Price Support,Primary
+4310,15,675,Insurance,Primary
+4311,32,675,Insurance,Primary
+4312,37,675,Training,Primary
+4313,14,676,Insurance,Secondary
+4314,6,676,Credit,Secondary
+4315,8,676,Input Support,Primary
+4316,28,676,Price Support,Secondary
+4317,1,677,Price Support,Primary
+4318,19,677,Training,Primary
+4319,38,677,Input Support,Secondary
+4320,29,678,Input Support,Secondary
+4321,13,678,Price Support,Secondary
+4322,16,678,Price Support,Primary
+4323,30,679,Training,Primary
+4324,40,680,Training,Primary
+4325,42,681,Insurance,Primary
+4326,32,681,Training,Secondary
+4327,27,682,Price Support,Secondary
+4328,26,682,Insurance,Primary
+4329,40,682,Insurance,Secondary
+4330,21,682,Input Support,Secondary
+4331,29,683,Input Support,Secondary
+4332,8,683,Input Support,Primary
+4333,31,683,Training,Secondary
+4334,16,683,Training,Primary
+4335,35,684,Input Support,Primary
+4336,23,685,Insurance,Primary
+4337,4,685,Insurance,Secondary
+4338,1,685,Training,Secondary
+4339,37,685,Credit,Primary
+4340,13,686,Insurance,Secondary
+4341,22,686,Credit,Secondary
+4342,9,686,Credit,Secondary
+4343,32,686,Credit,Secondary
+4344,40,687,Credit,Secondary
+4345,41,687,Credit,Secondary
+4346,11,688,Price Support,Secondary
+4347,5,688,Credit,Primary
+4348,30,688,Price Support,Secondary
+4349,10,689,Training,Secondary
+4350,3,689,Training,Primary
+4351,28,689,Training,Secondary
+4352,33,690,Credit,Secondary
+4353,25,690,Training,Secondary
+4354,23,691,Insurance,Secondary
+4355,35,691,Price Support,Primary
+4356,9,692,Insurance,Primary
+4357,4,693,Input Support,Secondary
+4358,10,693,Price Support,Secondary
+4359,34,693,Insurance,Secondary
+4360,23,694,Credit,Primary
+4361,10,694,Input Support,Secondary
+4362,4,695,Price Support,Secondary
+4363,26,695,Insurance,Primary
+4364,24,695,Insurance,Primary
+4365,13,696,Credit,Primary
+4366,27,696,Input Support,Secondary
+4367,3,696,Credit,Primary
+4368,7,696,Insurance,Secondary
+4369,8,697,Input Support,Secondary
+4370,9,697,Price Support,Secondary
+4371,34,697,Price Support,Secondary
+4372,16,697,Input Support,Secondary
+4373,26,698,Input Support,Secondary
+4374,36,699,Training,Primary
+4375,41,699,Input Support,Secondary
+4376,36,700,Insurance,Secondary
+4377,21,700,Training,Secondary
+4378,38,701,Credit,Secondary
+4379,30,701,Price Support,Primary
+4380,18,701,Price Support,Secondary
+4381,36,702,Credit,Primary
+4382,35,702,Price Support,Primary
+4383,41,702,Input Support,Primary
+4384,19,702,Insurance,Secondary
+4385,9,703,Input Support,Secondary
+4386,36,703,Price Support,Primary
+4387,29,704,Credit,Secondary
+4388,11,705,Insurance,Secondary
+4389,23,705,Training,Secondary
+4390,1,705,Price Support,Primary
+4391,29,706,Input Support,Primary
+4392,31,707,Insurance,Secondary
+4393,3,707,Price Support,Secondary
+4394,28,708,Credit,Primary
+4395,41,708,Insurance,Secondary
+4396,15,708,Credit,Primary
+4397,16,708,Training,Secondary
+4398,42,709,Input Support,Secondary
+4399,33,710,Training,Primary
+4400,24,710,Training,Primary
+4401,22,710,Training,Secondary
+4402,28,711,Input Support,Secondary
+4403,9,711,Training,Primary
+4404,42,711,Training,Primary
+4405,17,711,Insurance,Primary
+4406,11,712,Price Support,Secondary
+4407,27,713,Input Support,Primary
+4408,7,713,Training,Primary
+4409,30,713,Insurance,Secondary
+4410,39,713,Price Support,Primary
+4411,2,714,Input Support,Secondary
+4412,31,715,Price Support,Primary
+4413,28,715,Input Support,Secondary
+4414,17,715,Input Support,Primary
+4415,6,716,Training,Secondary
+4416,10,716,Credit,Primary
+4417,37,716,Training,Primary
+4418,4,716,Input Support,Primary
+4419,35,717,Price Support,Primary
+4420,27,717,Price Support,Secondary
+4421,19,717,Price Support,Secondary
+4422,3,717,Credit,Secondary
+4423,32,718,Training,Primary
+4424,12,719,Input Support,Primary
+4425,1,719,Training,Primary
+4426,13,720,Input Support,Primary
+4427,37,721,Input Support,Primary
+4428,35,721,Input Support,Secondary
+4429,5,722,Credit,Secondary
+4430,11,722,Input Support,Secondary
+4431,7,722,Insurance,Secondary
+4432,12,723,Credit,Secondary
+4433,5,723,Insurance,Primary
+4434,33,723,Price Support,Secondary
+4435,2,723,Insurance,Primary
+4436,9,724,Price Support,Secondary
+4437,39,724,Price Support,Primary
+4438,31,725,Credit,Secondary
+4439,13,725,Price Support,Secondary
+4440,1,725,Insurance,Secondary
+4441,24,725,Insurance,Primary
+4442,24,726,Price Support,Secondary
+4443,39,726,Input Support,Primary
+4444,11,726,Credit,Primary
+4445,14,726,Training,Primary
+4446,16,727,Input Support,Secondary
+4447,11,728,Input Support,Primary
+4448,6,728,Credit,Secondary
+4449,14,729,Credit,Secondary
+4450,8,730,Input Support,Secondary
+4451,39,730,Insurance,Secondary
+4452,1,730,Input Support,Secondary
+4453,26,730,Training,Primary
+4454,19,731,Price Support,Secondary
+4455,34,731,Price Support,Secondary
+4456,11,731,Input Support,Primary
+4457,37,732,Input Support,Primary
+4458,27,733,Price Support,Primary
+4459,7,733,Insurance,Primary
+4460,2,733,Insurance,Secondary
+4461,29,733,Insurance,Secondary
+4462,6,734,Insurance,Secondary
+4463,25,734,Insurance,Secondary
+4464,34,735,Insurance,Secondary
+4465,42,736,Input Support,Secondary
+4466,15,736,Insurance,Secondary
+4467,5,737,Price Support,Primary
+4468,27,737,Price Support,Primary
+4469,26,737,Training,Secondary
+4470,16,737,Price Support,Secondary
+4471,35,738,Price Support,Primary
+4472,18,739,Input Support,Primary
+4473,33,739,Training,Secondary
+4474,31,739,Credit,Primary
+4475,25,739,Training,Primary
+4476,29,740,Input Support,Secondary
+4477,36,741,Price Support,Secondary
+4478,27,741,Price Support,Secondary
+4479,38,741,Input Support,Primary
+4480,32,741,Insurance,Primary
+4481,23,742,Insurance,Primary
+4482,5,742,Insurance,Primary
+4483,35,742,Insurance,Secondary
+4484,39,743,Input Support,Primary
+4485,15,743,Input Support,Secondary
+4486,1,743,Credit,Primary
+4487,35,743,Insurance,Secondary
+4488,33,744,Input Support,Primary
+4489,40,744,Price Support,Primary
+4490,35,745,Insurance,Secondary
+4491,25,745,Price Support,Secondary
+4492,28,745,Training,Secondary
+4493,17,746,Credit,Primary
+4494,38,746,Input Support,Primary
+4495,41,746,Price Support,Secondary
+4496,25,747,Insurance,Primary
+4497,13,747,Insurance,Primary
+4498,16,747,Price Support,Primary
+4499,31,747,Input Support,Secondary
+4500,42,748,Input Support,Secondary
+4501,39,748,Training,Secondary
+4502,16,748,Input Support,Primary
+4503,25,749,Input Support,Primary
+4504,37,749,Price Support,Secondary
+4505,11,749,Input Support,Secondary
+4506,40,749,Training,Primary
+4507,26,750,Input Support,Secondary
+4508,19,750,Credit,Secondary
+4509,30,750,Credit,Secondary
+4510,11,751,Insurance,Primary
+4511,25,751,Insurance,Secondary
+4512,12,752,Price Support,Secondary
+4513,4,752,Training,Primary
+4514,13,752,Input Support,Secondary
+4515,36,753,Insurance,Secondary
+4516,42,753,Training,Primary
+4517,32,753,Input Support,Primary
+4518,24,753,Credit,Secondary
+4519,19,754,Input Support,Primary
+4520,38,755,Input Support,Secondary
+4521,32,755,Training,Primary
+4522,15,756,Insurance,Secondary
+4523,26,757,Input Support,Primary
+4524,24,758,Price Support,Secondary
+4525,30,758,Insurance,Primary
+4526,39,758,Input Support,Primary
+4527,5,759,Input Support,Primary
+4528,8,760,Input Support,Secondary
+4529,34,760,Insurance,Primary
+4530,35,761,Credit,Secondary
+4531,25,761,Insurance,Primary
+4532,19,761,Credit,Secondary
+4533,41,761,Price Support,Primary
+4534,15,762,Price Support,Secondary
+4535,26,763,Input Support,Secondary
+4536,32,763,Training,Primary
+4537,14,763,Price Support,Secondary
+4538,23,764,Insurance,Primary
+4539,15,765,Input Support,Primary
+4540,36,765,Insurance,Primary
+4541,24,765,Input Support,Primary
+4542,31,766,Input Support,Secondary
+4543,15,766,Price Support,Secondary
+4544,40,766,Insurance,Primary
+4545,6,766,Price Support,Primary
+4546,7,767,Price Support,Primary
+4547,32,768,Credit,Secondary
+4548,11,768,Input Support,Secondary
+4549,22,768,Input Support,Secondary
+4550,7,768,Input Support,Secondary
+4551,28,769,Price Support,Primary
+4552,18,769,Credit,Secondary
+4553,2,769,Credit,Secondary
+4554,13,770,Insurance,Primary
+4555,1,770,Credit,Secondary
+4556,9,770,Price Support,Primary
+4557,11,770,Credit,Primary
+4558,10,771,Price Support,Secondary
+4559,2,772,Credit,Secondary
+4560,37,773,Credit,Primary
+4561,4,773,Training,Secondary
+4562,27,773,Credit,Secondary
+4563,40,774,Training,Primary
+4564,19,774,Insurance,Primary
+4565,8,775,Insurance,Primary
+4566,23,775,Training,Secondary
+4567,32,775,Input Support,Primary
+4568,13,776,Price Support,Primary
+4569,29,776,Credit,Primary
+4570,36,776,Credit,Primary
+4571,21,776,Credit,Secondary
+4572,31,777,Price Support,Primary
+4573,7,777,Training,Secondary
+4574,22,777,Insurance,Primary
+4575,11,778,Price Support,Secondary
+4576,36,778,Training,Secondary
+4577,40,778,Price Support,Secondary
+4578,18,779,Insurance,Primary
+4579,5,779,Input Support,Secondary
+4580,37,779,Training,Primary
+4581,24,780,Training,Secondary
+4582,40,780,Training,Secondary
+4583,17,780,Price Support,Primary
+4584,39,780,Insurance,Primary
+4585,17,781,Insurance,Secondary
+4586,35,781,Training,Secondary
+4587,32,781,Input Support,Secondary
+4588,32,782,Credit,Primary
+4589,12,783,Insurance,Secondary
+4590,28,783,Price Support,Primary
+4591,24,784,Input Support,Secondary
+4592,14,784,Price Support,Primary
+4593,15,784,Training,Secondary
+4594,19,784,Price Support,Primary
+4595,22,785,Credit,Primary
+4596,9,786,Price Support,Secondary
+4597,29,786,Input Support,Primary
+4598,3,787,Credit,Primary
+4599,31,787,Credit,Primary
+4600,28,787,Price Support,Primary
+4601,18,787,Credit,Secondary
+4602,34,788,Credit,Primary
+4603,29,788,Credit,Secondary
+4604,27,788,Training,Secondary
+4605,5,788,Training,Secondary
+4606,19,789,Price Support,Primary
+4607,14,790,Price Support,Secondary
+4608,39,790,Insurance,Secondary
+4609,27,790,Insurance,Primary
+4610,19,790,Credit,Primary
+4611,10,791,Input Support,Secondary
+4612,41,791,Credit,Primary
+4613,42,791,Credit,Secondary
+4614,32,791,Insurance,Secondary
+4615,2,792,Training,Secondary
+4616,4,793,Credit,Primary
+4617,17,793,Training,Primary
+4618,23,794,Price Support,Primary
+4619,26,794,Credit,Primary
+4620,37,794,Insurance,Primary
+4621,24,794,Training,Secondary
+4622,24,795,Price Support,Secondary
+4623,19,795,Training,Primary
+4624,8,795,Credit,Primary
+4625,5,796,Credit,Secondary
+4626,1,796,Credit,Secondary
+4627,27,797,Price Support,Secondary
+4628,34,797,Price Support,Primary
+4629,22,797,Input Support,Secondary
+4630,11,798,Training,Secondary
+4631,24,798,Credit,Primary
+4632,38,799,Input Support,Primary
+4633,34,800,Training,Primary
+4634,2,800,Input Support,Primary
+4635,14,800,Credit,Primary
+4636,11,801,Input Support,Primary
+4637,42,801,Training,Primary
+4638,28,802,Input Support,Primary
+4639,34,803,Credit,Secondary
+4640,6,803,Training,Secondary
+4641,13,803,Insurance,Primary
+4642,34,804,Credit,Secondary
+4643,5,804,Credit,Secondary
+4644,22,804,Credit,Primary
+4645,21,804,Input Support,Secondary
+4646,4,805,Training,Primary
+4647,14,805,Input Support,Secondary
+4648,17,805,Insurance,Secondary
+4649,7,806,Input Support,Secondary
+4650,13,806,Price Support,Secondary
+4651,34,806,Training,Secondary
+4652,3,806,Credit,Primary
+4653,39,807,Price Support,Primary
+4654,5,808,Input Support,Secondary
+4655,29,808,Price Support,Secondary
+4656,33,808,Training,Secondary
+4657,7,809,Training,Primary
+4658,10,809,Price Support,Secondary
+4659,23,809,Insurance,Secondary
+4660,24,810,Credit,Primary
+4661,9,810,Input Support,Primary
+4662,19,810,Price Support,Secondary
+4663,21,811,Insurance,Primary
+4664,13,811,Training,Primary
+4665,16,811,Input Support,Primary
+4666,18,812,Training,Primary
+4667,36,812,Credit,Primary
+4668,30,813,Input Support,Primary
+4669,11,814,Credit,Primary
+4670,41,814,Credit,Primary
+4671,33,815,Price Support,Primary
+4672,4,815,Price Support,Secondary
+4673,1,816,Training,Secondary
+4674,27,816,Price Support,Primary
+4675,5,817,Price Support,Secondary
+4676,35,818,Price Support,Primary
+4677,6,818,Insurance,Primary
+4678,38,819,Credit,Secondary
+4679,40,820,Input Support,Primary
+4680,8,820,Credit,Secondary
+4681,19,821,Credit,Primary
+4682,29,821,Credit,Secondary
+4683,32,821,Training,Secondary
+4684,17,822,Credit,Primary
+4685,13,823,Insurance,Primary
+4686,34,823,Credit,Primary
+4687,23,823,Credit,Primary
+4688,36,824,Price Support,Secondary
+4689,34,825,Insurance,Secondary
+4690,26,826,Input Support,Primary
+4691,3,826,Input Support,Secondary
+4692,4,826,Training,Primary
+4693,8,826,Insurance,Primary
+4694,38,827,Price Support,Secondary
+4695,42,827,Credit,Primary
+4696,1,828,Input Support,Primary
+4697,5,828,Price Support,Secondary
+4698,13,829,Insurance,Secondary
+4699,37,829,Price Support,Primary
+4700,27,830,Training,Secondary
+4701,11,831,Input Support,Secondary
+4702,19,831,Insurance,Primary
+4703,37,831,Price Support,Secondary
+4704,24,831,Training,Primary
+4705,30,832,Input Support,Secondary
+4706,18,832,Training,Secondary
+4707,34,832,Training,Secondary
+4708,2,833,Insurance,Primary
+4709,18,833,Insurance,Primary
+4710,1,833,Input Support,Secondary
+4711,6,834,Credit,Secondary
+4712,1,834,Training,Primary
+4713,14,834,Credit,Secondary
+4714,38,835,Training,Primary
+4715,3,835,Training,Primary
+4716,20,835,Price Support,Secondary
+4717,35,835,Training,Secondary
+4718,27,836,Insurance,Secondary
+4719,16,836,Training,Primary
+4720,8,836,Price Support,Primary
+4721,18,837,Credit,Secondary
+4722,16,838,Insurance,Secondary
+4723,12,838,Insurance,Secondary
+4724,8,838,Price Support,Primary
+4725,41,838,Price Support,Primary
+4726,10,839,Price Support,Secondary
+4727,23,840,Credit,Primary
+4728,24,840,Input Support,Primary
+4729,6,840,Training,Secondary
+4730,31,841,Insurance,Primary
+4731,9,842,Training,Primary
+4732,7,842,Credit,Secondary
+4733,2,843,Credit,Primary
+4734,29,843,Price Support,Primary
+4735,22,843,Input Support,Secondary
+4736,19,843,Training,Secondary
+4737,42,844,Input Support,Secondary
+4738,5,844,Input Support,Primary
+4739,39,844,Price Support,Secondary
+4740,18,845,Insurance,Secondary
+4741,16,845,Training,Secondary
+4742,6,846,Input Support,Primary
+4743,11,846,Insurance,Primary
+4744,37,846,Credit,Secondary
+4745,5,847,Training,Primary
+4746,2,847,Insurance,Primary
+4747,9,847,Insurance,Secondary
+4748,6,847,Training,Primary
+4749,26,848,Credit,Secondary
+4750,6,848,Insurance,Secondary
+4751,28,848,Credit,Secondary
+4752,18,848,Training,Secondary
+4753,16,849,Insurance,Secondary
+4754,27,850,Price Support,Primary
+4755,31,850,Price Support,Primary
+4756,36,850,Input Support,Secondary
+4757,35,850,Training,Secondary
+4758,32,851,Credit,Primary
+4759,14,852,Price Support,Primary
+4760,30,853,Insurance,Primary
+4761,20,853,Input Support,Primary
+4762,40,853,Insurance,Secondary
+4763,38,854,Input Support,Primary
+4764,3,854,Credit,Secondary
+4765,16,855,Credit,Primary
+4766,27,855,Price Support,Primary
+4767,40,855,Input Support,Primary
+4768,13,855,Credit,Secondary
+4769,9,856,Training,Primary
+4770,4,856,Insurance,Primary
+4771,7,856,Price Support,Secondary
+4772,39,856,Training,Primary
+4773,8,857,Training,Primary
+4774,31,858,Training,Secondary
+4775,37,859,Credit,Secondary
+4776,28,859,Training,Secondary
+4777,19,859,Credit,Secondary
+4778,17,859,Training,Primary
+4779,9,860,Input Support,Secondary
+4780,14,860,Input Support,Primary
+4781,25,860,Credit,Secondary
+4782,6,860,Input Support,Primary
+4783,41,861,Input Support,Primary
+4784,23,861,Training,Primary
+4785,19,861,Price Support,Secondary
+4786,1,862,Input Support,Secondary
+4787,20,863,Input Support,Secondary
+4788,18,863,Insurance,Primary
+4789,41,863,Input Support,Primary
+4790,28,863,Insurance,Secondary
+4791,17,864,Price Support,Primary
+4792,40,864,Price Support,Primary
+4793,23,865,Credit,Secondary
+4794,4,866,Price Support,Secondary
+4795,6,866,Training,Primary
+4796,31,867,Price Support,Primary
+4797,29,867,Insurance,Primary
+4798,17,868,Input Support,Primary
+4799,14,868,Training,Secondary
+4800,21,868,Input Support,Primary
+4801,40,869,Insurance,Secondary
+4802,30,869,Training,Secondary
+4803,41,869,Input Support,Secondary
+4804,8,869,Credit,Primary
+4805,32,870,Training,Secondary
+4806,18,870,Input Support,Primary
+4807,34,871,Input Support,Secondary
+4808,5,871,Price Support,Primary
+4809,8,871,Training,Secondary
+4810,42,872,Price Support,Primary
+4811,13,872,Insurance,Secondary
+4812,34,872,Price Support,Secondary
+4813,28,872,Insurance,Secondary
+4814,1,873,Insurance,Primary
+4815,4,874,Input Support,Secondary
+4816,29,874,Price Support,Primary
+4817,29,875,Insurance,Secondary
+4818,11,875,Training,Primary
+4819,4,875,Credit,Primary
+4820,8,875,Input Support,Secondary
+4821,37,876,Credit,Secondary
+4822,32,876,Insurance,Primary
+4823,10,876,Input Support,Secondary
+4824,34,877,Price Support,Primary
+4825,41,877,Input Support,Secondary
+4826,7,877,Input Support,Secondary
+4827,20,878,Training,Secondary
+4828,41,878,Price Support,Primary
+4829,27,878,Training,Primary
+4830,21,878,Credit,Primary
+4831,32,879,Training,Secondary
+4832,14,879,Insurance,Primary
+4833,19,879,Insurance,Primary
+4834,32,880,Input Support,Primary
+4835,41,880,Insurance,Secondary
+4836,39,880,Training,Secondary
+4837,19,881,Price Support,Secondary
+4838,31,881,Insurance,Primary
+4839,6,881,Credit,Primary
+4840,17,881,Insurance,Secondary
+4841,24,882,Credit,Primary
+4842,17,882,Price Support,Primary
+4843,35,882,Credit,Primary
+4844,31,883,Price Support,Primary
+4845,29,883,Credit,Secondary
+4846,5,883,Credit,Secondary
+4847,12,884,Credit,Secondary
+4848,36,884,Credit,Secondary
+4849,36,885,Training,Primary
+4850,17,885,Price Support,Secondary
+4851,36,886,Input Support,Primary
+4852,30,886,Insurance,Secondary
+4853,19,886,Insurance,Primary
+4854,19,887,Input Support,Secondary
+4855,3,887,Insurance,Secondary
+4856,38,887,Insurance,Primary
+4857,11,888,Credit,Secondary
+4858,12,888,Credit,Secondary
+4859,34,888,Price Support,Primary
+4860,22,888,Insurance,Secondary
+4861,29,889,Input Support,Primary
+4862,9,889,Insurance,Primary
+4863,39,889,Credit,Primary
+4864,31,890,Insurance,Primary
+4865,5,890,Credit,Secondary
+4866,23,890,Training,Secondary
+4867,35,890,Credit,Primary
+4868,30,891,Credit,Primary
+4869,29,891,Credit,Primary
+4870,12,891,Credit,Primary
+4871,33,891,Training,Primary
+4872,42,892,Insurance,Secondary
+4873,3,892,Input Support,Primary
+4874,27,892,Credit,Primary
+4875,33,892,Training,Primary
+4876,42,893,Credit,Primary
+4877,6,893,Price Support,Primary
+4878,23,893,Price Support,Secondary
+4879,11,894,Input Support,Primary
+4880,39,894,Credit,Secondary
+4881,25,894,Training,Primary
+4882,38,895,Input Support,Primary
+4883,21,895,Training,Secondary
+4884,7,895,Input Support,Primary
+4885,4,895,Price Support,Primary
+4886,8,896,Insurance,Secondary
+4887,20,896,Price Support,Primary
+4888,13,896,Input Support,Secondary
+4889,22,897,Insurance,Secondary
+4890,9,898,Input Support,Secondary
+4891,39,899,Credit,Primary
+4892,32,899,Insurance,Primary
+4893,8,899,Credit,Secondary
+4894,31,899,Credit,Primary
+4895,10,900,Credit,Primary
+4896,36,900,Input Support,Secondary
+4897,38,900,Insurance,Secondary
+4898,31,901,Credit,Primary
+4899,16,901,Credit,Secondary
+4900,27,901,Input Support,Primary
+4901,18,901,Insurance,Primary
+4902,31,902,Price Support,Secondary
+4903,20,902,Input Support,Primary
+4904,27,903,Insurance,Primary
+4905,24,904,Input Support,Primary
+4906,22,904,Insurance,Primary
+4907,36,905,Input Support,Primary
+4908,11,905,Price Support,Secondary
+4909,20,906,Insurance,Primary
+4910,30,906,Insurance,Secondary
+4911,29,906,Input Support,Primary
+4912,29,907,Insurance,Primary
+4913,28,907,Input Support,Secondary
+4914,21,907,Insurance,Primary
+4915,5,908,Insurance,Secondary
+4916,7,908,Training,Secondary
+4917,36,908,Insurance,Primary
+4918,18,909,Insurance,Primary
+4919,34,909,Training,Secondary
+4920,19,909,Training,Primary
+4921,12,909,Credit,Primary
+4922,13,910,Input Support,Secondary
+4923,34,910,Insurance,Secondary
+4924,30,911,Price Support,Secondary
+4925,28,911,Input Support,Primary
+4926,32,911,Training,Primary
+4927,33,911,Training,Primary
+4928,4,912,Credit,Primary
+4929,32,912,Price Support,Primary
+4930,5,912,Input Support,Secondary
+4931,21,912,Price Support,Secondary
+4932,35,913,Credit,Secondary
+4933,13,914,Input Support,Secondary
+4934,14,915,Training,Secondary
+4935,24,915,Price Support,Secondary
+4936,40,915,Insurance,Primary
+4937,18,915,Input Support,Secondary
+4938,14,916,Credit,Secondary
+4939,16,916,Input Support,Primary
+4940,11,916,Price Support,Primary
+4941,22,917,Credit,Secondary
+4942,19,917,Price Support,Secondary
+4943,33,917,Price Support,Secondary
+4944,32,918,Credit,Secondary
+4945,38,918,Credit,Primary
+4946,8,919,Credit,Primary
+4947,22,919,Input Support,Secondary
+4948,3,919,Credit,Secondary
+4949,23,919,Training,Secondary
+4950,19,920,Insurance,Secondary
+4951,12,921,Training,Secondary
+4952,33,921,Credit,Primary
+4953,8,922,Training,Primary
+4954,13,922,Training,Secondary
+4955,38,922,Insurance,Secondary
+4956,6,923,Training,Primary
+4957,1,924,Input Support,Secondary
+4958,12,924,Input Support,Primary
+4959,11,924,Training,Primary
+4960,29,925,Input Support,Primary
+4961,15,925,Price Support,Secondary
+4962,35,925,Training,Secondary
+4963,3,925,Input Support,Secondary
+4964,5,926,Training,Primary
+4965,6,926,Input Support,Primary
+4966,7,927,Training,Primary
+4967,23,928,Insurance,Primary
+4968,41,928,Price Support,Primary
+4969,28,928,Training,Secondary
+4970,2,929,Input Support,Primary
+4971,22,929,Price Support,Secondary
+4972,37,929,Price Support,Secondary
+4973,37,930,Price Support,Secondary
+4974,5,930,Insurance,Primary
+4975,38,930,Insurance,Secondary
+4976,12,930,Insurance,Secondary
+4977,35,931,Input Support,Primary
+4978,28,931,Insurance,Primary
+4979,12,931,Insurance,Secondary
+4980,22,931,Price Support,Primary
+4981,37,932,Training,Primary
+4982,22,932,Training,Secondary
+4983,16,932,Training,Secondary
+4984,12,933,Price Support,Primary
+4985,6,933,Insurance,Secondary
+4986,9,933,Input Support,Secondary
+4987,31,934,Insurance,Primary
+4988,15,935,Price Support,Secondary
+4989,28,935,Training,Secondary
+4990,39,935,Insurance,Primary
+4991,6,935,Input Support,Primary
+4992,38,936,Credit,Secondary
+4993,6,936,Price Support,Secondary
+4994,24,936,Price Support,Primary
+4995,8,937,Price Support,Secondary
+4996,15,938,Price Support,Primary
+4997,28,938,Price Support,Secondary
+4998,38,938,Input Support,Secondary
+4999,8,939,Training,Primary
+5000,23,939,Price Support,Secondary
+5001,19,939,Input Support,Secondary
+5002,25,940,Credit,Primary
+5003,11,940,Training,Primary
+5004,17,940,Insurance,Primary
+5005,19,940,Price Support,Primary
+5006,36,941,Credit,Primary
+5007,42,942,Training,Secondary
+5008,12,943,Credit,Primary
+5009,14,943,Credit,Primary
+5010,19,943,Credit,Primary
+5011,7,943,Input Support,Primary
+5012,41,944,Input Support,Primary
+5013,10,945,Insurance,Secondary
+5014,11,945,Price Support,Secondary
+5015,27,945,Input Support,Primary
+5016,37,946,Input Support,Primary
+5017,3,946,Training,Secondary
+5018,32,946,Insurance,Primary
+5019,15,946,Credit,Primary
+5020,13,947,Training,Secondary
+5021,41,947,Insurance,Primary
+5022,18,948,Price Support,Primary
+5023,26,948,Insurance,Secondary
+5024,1,948,Credit,Primary
+5025,34,949,Input Support,Secondary
+5026,37,950,Insurance,Primary
+5027,20,950,Insurance,Primary
+5028,29,950,Price Support,Primary
+5029,14,951,Credit,Secondary
+5030,9,951,Input Support,Secondary
+5031,13,951,Price Support,Secondary
+5032,24,951,Training,Secondary
+5033,35,952,Training,Primary
+5034,3,952,Price Support,Secondary
+5035,34,952,Input Support,Primary
+5036,27,952,Insurance,Primary
+5037,27,953,Price Support,Primary
+5038,5,953,Input Support,Primary
+5039,36,954,Price Support,Secondary
+5040,17,954,Price Support,Primary
+5041,2,954,Input Support,Primary
+5042,10,954,Insurance,Secondary
+5043,17,955,Insurance,Secondary
+5044,20,955,Price Support,Secondary
+5045,40,955,Training,Primary
+5046,31,955,Price Support,Secondary
+5047,26,956,Insurance,Secondary
+5048,15,956,Price Support,Secondary
+5049,12,957,Insurance,Primary
+5050,37,957,Credit,Secondary
+5051,21,957,Training,Secondary
+5052,37,958,Training,Primary
+5053,24,958,Insurance,Primary
+5054,26,959,Input Support,Secondary
+5055,11,960,Credit,Secondary
+5056,13,960,Insurance,Primary
+5057,30,960,Credit,Primary
+5058,5,961,Credit,Primary
+5059,28,961,Price Support,Primary
+5060,7,962,Price Support,Secondary
+5061,12,963,Price Support,Primary
+5062,22,963,Training,Primary
+5063,24,964,Input Support,Primary
+5064,30,964,Training,Primary
+5065,10,964,Credit,Secondary
+5066,27,965,Training,Primary
+5067,31,966,Price Support,Secondary
+5068,11,967,Credit,Primary
+5069,31,967,Input Support,Primary
+5070,29,968,Price Support,Secondary
+5071,27,968,Training,Secondary
+5072,33,969,Input Support,Primary
+5073,24,969,Insurance,Secondary
+5074,11,970,Training,Secondary
+5075,13,970,Input Support,Primary
+5076,29,970,Input Support,Secondary
+5077,15,970,Credit,Primary
+5078,16,971,Insurance,Secondary
+5079,7,971,Credit,Primary
+5080,17,971,Price Support,Secondary
+5081,13,972,Insurance,Primary
+5082,28,972,Input Support,Secondary
+5083,9,972,Input Support,Primary
+5084,21,973,Training,Primary
+5085,42,973,Input Support,Primary
+5086,20,973,Price Support,Secondary
+5087,34,973,Insurance,Secondary
+5088,37,974,Input Support,Secondary
+5089,41,975,Input Support,Primary
+5090,13,975,Price Support,Secondary
+5091,10,976,Insurance,Primary
+5092,35,976,Price Support,Secondary
+5093,9,976,Insurance,Primary
+5094,39,977,Insurance,Secondary
+5095,8,977,Training,Primary
+5096,30,977,Input Support,Primary
+5097,11,978,Price Support,Secondary
+5098,42,978,Training,Primary
+5099,24,978,Price Support,Primary
+5100,17,978,Training,Primary
+5101,8,979,Input Support,Primary
+5102,35,980,Price Support,Secondary
+5103,25,981,Insurance,Primary
+5104,11,981,Price Support,Primary
+5105,38,981,Credit,Secondary
+5106,34,981,Price Support,Secondary
+5107,42,982,Credit,Secondary
+5108,34,983,Insurance,Secondary
+5109,25,983,Credit,Primary
+5110,14,984,Input Support,Secondary
+5111,4,984,Training,Primary
+5112,20,985,Training,Primary
+5113,15,985,Price Support,Primary
+5114,3,986,Price Support,Secondary
+5115,14,986,Training,Primary
+5116,11,986,Insurance,Primary
+5117,9,987,Training,Primary
+5118,23,987,Input Support,Primary
+5119,42,988,Input Support,Primary
+5120,31,989,Training,Secondary
+5121,34,990,Input Support,Secondary
+5122,33,991,Credit,Primary
+5123,17,991,Price Support,Primary
+5124,20,991,Training,Primary
+5125,8,991,Credit,Primary
+5126,31,992,Price Support,Primary
+5127,22,992,Credit,Secondary
+5128,40,992,Price Support,Primary
+5129,15,993,Training,Secondary
+5130,17,993,Insurance,Primary
+5131,4,993,Input Support,Secondary
+5132,15,994,Credit,Primary
+5133,11,995,Price Support,Secondary
+5134,12,995,Training,Primary
+5135,5,996,Insurance,Primary
+5136,20,996,Credit,Primary
+5137,21,996,Input Support,Secondary
+5138,25,996,Credit,Secondary
+5139,38,997,Price Support,Secondary
+5140,2,997,Training,Secondary
+5141,34,997,Insurance,Primary
+5142,16,997,Price Support,Secondary
+5143,33,998,Insurance,Primary
+5144,35,998,Training,Secondary
+5145,31,998,Insurance,Secondary
+5146,11,998,Training,Primary
+5147,1,999,Training,Primary
+5148,33,999,Training,Primary
+5149,15,999,Credit,Secondary
+5150,4,999,Price Support,Secondary
+5151,35,1000,Input Support,Secondary
+5152,4,1000,Training,Primary
+5153,9,1000,Insurance,Secondary
+5154,26,1000,Training,Primary
+5155,31,1001,Credit,Primary
+5156,29,1002,Input Support,Secondary
+5157,35,1002,Training,Primary
+5158,25,1002,Input Support,Primary
+5159,11,1003,Credit,Primary
+5160,5,1003,Training,Primary
+5161,40,1003,Credit,Secondary
+5162,25,1003,Training,Primary
+5163,19,1004,Training,Secondary
+5164,33,1004,Input Support,Primary
+5165,34,1004,Training,Primary
+5166,13,1004,Price Support,Primary
+5167,27,1005,Insurance,Primary
+5168,15,1006,Price Support,Secondary
+5169,20,1006,Input Support,Secondary
+5170,22,1006,Price Support,Primary
+5171,38,1007,Price Support,Primary
+5172,2,1008,Training,Secondary
+5173,41,1008,Price Support,Primary
+5174,18,1008,Credit,Primary
+5175,35,1008,Training,Secondary
+5176,7,1009,Training,Secondary
+5177,37,1010,Insurance,Primary
+5178,1,1010,Price Support,Primary
+5179,27,1010,Price Support,Primary
+5180,30,1010,Credit,Secondary
+5181,24,1011,Insurance,Secondary
+5182,39,1012,Price Support,Primary
+5183,2,1013,Insurance,Secondary
+5184,19,1013,Input Support,Primary
+5185,40,1013,Insurance,Primary
+5186,24,1013,Price Support,Primary
+5187,10,1014,Training,Secondary
+5188,4,1015,Insurance,Secondary
+5189,8,1015,Insurance,Primary
+5190,42,1015,Input Support,Primary
+5191,15,1015,Price Support,Primary
+5192,33,1016,Insurance,Primary
+5193,41,1017,Insurance,Primary
+5194,33,1017,Credit,Secondary
+5195,22,1017,Input Support,Primary
+5196,10,1017,Price Support,Secondary
+5197,28,1018,Input Support,Primary
+5198,40,1018,Training,Secondary
+5199,41,1018,Training,Secondary
+5200,15,1019,Input Support,Secondary
+5201,29,1020,Insurance,Primary
+5202,14,1020,Price Support,Secondary
+5203,12,1020,Price Support,Primary
+5204,34,1020,Insurance,Primary
+5205,40,1021,Price Support,Secondary
+5206,12,1022,Insurance,Secondary
+5207,29,1023,Credit,Secondary
+5208,17,1024,Input Support,Primary
+5209,16,1024,Input Support,Secondary
+5210,25,1024,Insurance,Secondary
+5211,29,1024,Price Support,Secondary
+5212,39,1025,Price Support,Secondary
+5213,41,1026,Input Support,Primary
+5214,6,1026,Credit,Primary
+5215,29,1027,Insurance,Primary
+5216,33,1027,Training,Secondary
+5217,11,1028,Price Support,Primary
+5218,27,1028,Training,Primary
+5219,8,1028,Credit,Secondary
+5220,5,1029,Credit,Secondary
+5221,7,1029,Input Support,Primary
+5222,6,1030,Price Support,Secondary
+5223,35,1030,Credit,Secondary
+5224,29,1031,Training,Secondary
+5225,34,1031,Credit,Primary
+5226,3,1031,Price Support,Primary
+5227,42,1032,Training,Secondary
+5228,19,1033,Input Support,Primary
+5229,29,1034,Input Support,Secondary
+5230,26,1034,Input Support,Primary
+5231,39,1035,Credit,Secondary
+5232,3,1035,Price Support,Secondary
+5233,23,1035,Credit,Secondary
+5234,38,1036,Training,Secondary
+5235,32,1036,Price Support,Secondary
+5236,20,1037,Insurance,Primary
+5237,8,1038,Input Support,Secondary
+5238,42,1039,Input Support,Secondary
+5239,15,1039,Training,Primary
+5240,5,1039,Insurance,Primary
+5241,31,1039,Price Support,Secondary
+5242,1,1040,Price Support,Primary
+5243,25,1040,Credit,Secondary
+5244,29,1040,Insurance,Secondary
+5245,34,1040,Input Support,Primary
+5246,33,1041,Insurance,Primary
+5247,27,1041,Insurance,Primary
+5248,33,1042,Insurance,Primary
+5249,25,1043,Credit,Primary
+5250,10,1044,Training,Secondary
+5251,24,1044,Insurance,Primary
+5252,22,1044,Insurance,Secondary
+5253,38,1045,Credit,Primary
+5254,41,1045,Input Support,Secondary
+5255,15,1045,Insurance,Secondary
+5256,5,1045,Credit,Primary
+5257,24,1046,Training,Primary
+5258,32,1047,Training,Secondary
+5259,4,1047,Price Support,Primary
+5260,25,1047,Price Support,Secondary
+5261,10,1047,Credit,Secondary
+5262,3,1048,Input Support,Secondary
+5263,19,1048,Training,Primary
+5264,15,1048,Insurance,Secondary
+5265,33,1049,Insurance,Primary
+5266,21,1050,Insurance,Secondary
+5267,38,1050,Credit,Secondary

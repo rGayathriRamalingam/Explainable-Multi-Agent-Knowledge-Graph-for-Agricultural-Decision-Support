@@ -1,0 +1,5045 @@
+edge_id,crop_id,location_id,suitability_level,suitability_score,climate_zone,soil_id
+1,8,1,Low,0.45,Tropical,1
+2,12,1,High,0.85,Tropical,1
+3,21,1,Medium,0.65,Tropical,1
+4,1,1,Medium,0.65,Tropical,1
+5,35,1,Medium,0.65,Tropical,1
+6,18,1,Medium,0.65,Tropical,1
+7,28,1,High,0.85,Tropical,1
+8,22,1,Low,0.45,Tropical,1
+9,33,1,Low,0.45,Tropical,1
+10,10,1,High,0.85,Tropical,1
+11,25,1,High,0.85,Tropical,1
+12,4,1,Medium,0.65,Tropical,1
+13,7,1,Medium,0.65,Tropical,1
+14,30,1,Low,0.45,Tropical,1
+15,61,1,Medium,0.65,Tropical,1
+16,68,1,High,0.85,Tropical,1
+17,65,1,High,0.85,Tropical,1
+18,62,1,High,0.85,Tropical,1
+19,69,1,Medium,0.65,Tropical,1
+20,60,1,Medium,0.65,Tropical,1
+21,59,1,Medium,0.65,Tropical,1
+22,71,1,Medium,0.65,Tropical,1
+23,67,1,Medium,0.65,Tropical,1
+24,74,1,High,0.85,Tropical,1
+25,84,1,Low,0.45,Tropical,1
+26,72,1,Medium,0.65,Tropical,1
+27,76,1,Medium,0.65,Tropical,1
+28,80,1,Low,0.45,Tropical,1
+29,83,1,Medium,0.65,Tropical,1
+30,73,1,Low,0.45,Tropical,1
+31,78,1,High,0.85,Tropical,1
+32,86,1,High,0.85,Tropical,1
+33,81,1,High,0.85,Tropical,1
+34,79,1,Low,0.45,Tropical,1
+35,85,1,Medium,0.65,Tropical,1
+36,82,1,High,0.85,Tropical,1
+37,77,1,High,0.85,Tropical,1
+38,75,1,Medium,0.65,Tropical,1
+39,302,1,Medium,0.65,Tropical,1
+40,305,1,Medium,0.65,Tropical,1
+41,306,1,Medium,0.65,Tropical,1
+42,285,1,Medium,0.65,Tropical,1
+43,314,1,High,0.85,Tropical,1
+44,321,1,High,0.85,Tropical,1
+45,135,1,Medium,0.65,Tropical,1
+46,280,1,Medium,0.65,Tropical,1
+47,300,1,High,0.85,Tropical,1
+48,328,1,High,0.85,Tropical,1
+49,120,1,Medium,0.65,Tropical,1
+50,195,1,Medium,0.65,Tropical,1
+51,123,1,Medium,0.65,Tropical,1
+52,173,1,High,0.85,Tropical,1
+53,111,1,Medium,0.65,Tropical,1
+54,161,1,High,0.85,Tropical,1
+55,121,1,High,0.85,Tropical,1
+56,176,1,Low,0.45,Tropical,1
+57,180,1,High,0.85,Tropical,1
+58,165,1,High,0.85,Tropical,1
+59,34,2,Medium,0.65,Subtropical,5
+60,8,2,Medium,0.65,Subtropical,5
+61,26,2,Low,0.45,Subtropical,5
+62,13,2,Low,0.45,Subtropical,5
+63,16,2,Medium,0.65,Subtropical,5
+64,7,2,Medium,0.65,Subtropical,5
+65,30,2,Medium,0.65,Subtropical,5
+66,3,2,High,0.85,Subtropical,5
+67,28,2,Medium,0.65,Subtropical,5
+68,49,2,Medium,0.65,Subtropical,5
+69,53,2,Medium,0.65,Subtropical,5
+70,55,2,Low,0.45,Subtropical,5
+71,40,2,Low,0.45,Subtropical,5
+72,37,2,Low,0.45,Subtropical,5
+73,56,2,High,0.85,Subtropical,5
+74,54,2,High,0.85,Subtropical,5
+75,50,2,High,0.85,Subtropical,5
+76,57,2,Medium,0.65,Subtropical,5
+77,52,2,Medium,0.65,Subtropical,5
+78,58,2,High,0.85,Subtropical,5
+79,48,2,Medium,0.65,Subtropical,5
+80,46,2,Low,0.45,Subtropical,5
+81,41,2,High,0.85,Subtropical,5
+82,44,2,Medium,0.65,Subtropical,5
+83,148,2,High,0.85,Subtropical,5
+84,193,2,Medium,0.65,Subtropical,5
+85,161,2,High,0.85,Subtropical,5
+86,191,2,High,0.85,Subtropical,5
+87,139,2,High,0.85,Subtropical,5
+88,178,2,High,0.85,Subtropical,5
+89,153,2,High,0.85,Subtropical,5
+90,141,2,High,0.85,Subtropical,5
+91,140,2,Low,0.45,Subtropical,5
+92,138,2,High,0.85,Subtropical,5
+93,189,2,Medium,0.65,Subtropical,5
+94,271,2,Low,0.45,Subtropical,5
+95,97,2,Medium,0.65,Subtropical,5
+96,183,2,High,0.85,Subtropical,5
+97,173,2,High,0.85,Subtropical,5
+98,170,2,Medium,0.65,Subtropical,5
+99,270,2,Low,0.45,Subtropical,5
+100,165,2,Low,0.45,Subtropical,5
+101,69,2,Medium,0.65,Subtropical,5
+102,60,2,High,0.85,Subtropical,5
+103,61,2,Medium,0.65,Subtropical,5
+104,62,2,Low,0.45,Subtropical,5
+105,68,2,High,0.85,Subtropical,5
+106,63,2,High,0.85,Subtropical,5
+107,71,2,Medium,0.65,Subtropical,5
+108,59,2,High,0.85,Subtropical,5
+109,70,2,Medium,0.65,Subtropical,5
+110,67,2,High,0.85,Subtropical,5
+111,66,2,High,0.85,Subtropical,5
+112,65,2,Medium,0.65,Subtropical,5
+113,64,2,Medium,0.65,Subtropical,5
+114,345,3,High,0.85,Subtropical,8
+115,335,3,High,0.85,Subtropical,8
+116,336,3,High,0.85,Subtropical,8
+117,339,3,High,0.85,Subtropical,8
+118,350,3,Low,0.45,Subtropical,8
+119,331,3,High,0.85,Subtropical,8
+120,329,3,High,0.85,Subtropical,8
+121,341,3,Low,0.45,Subtropical,8
+122,344,3,Low,0.45,Subtropical,8
+123,332,3,High,0.85,Subtropical,8
+124,337,3,High,0.85,Subtropical,8
+125,348,3,Medium,0.65,Subtropical,8
+126,330,3,Medium,0.65,Subtropical,8
+127,334,3,High,0.85,Subtropical,8
+128,342,3,High,0.85,Subtropical,8
+129,4,3,Low,0.45,Subtropical,8
+130,34,3,Medium,0.65,Subtropical,8
+131,25,3,Medium,0.65,Subtropical,8
+132,2,3,Medium,0.65,Subtropical,8
+133,3,3,Medium,0.65,Subtropical,8
+134,17,3,Low,0.45,Subtropical,8
+135,31,3,Low,0.45,Subtropical,8
+136,14,3,Low,0.45,Subtropical,8
+137,35,3,Medium,0.65,Subtropical,8
+138,21,3,High,0.85,Subtropical,8
+139,5,3,High,0.85,Subtropical,8
+140,27,3,Low,0.45,Subtropical,8
+141,75,3,Low,0.45,Subtropical,8
+142,80,3,Medium,0.65,Subtropical,8
+143,74,3,Low,0.45,Subtropical,8
+144,77,3,Medium,0.65,Subtropical,8
+145,72,3,Medium,0.65,Subtropical,8
+146,84,3,Low,0.45,Subtropical,8
+147,86,3,High,0.85,Subtropical,8
+148,73,3,Medium,0.65,Subtropical,8
+149,76,3,Medium,0.65,Subtropical,8
+150,79,3,High,0.85,Subtropical,8
+151,82,3,High,0.85,Subtropical,8
+152,85,3,High,0.85,Subtropical,8
+153,81,3,High,0.85,Subtropical,8
+154,83,3,Medium,0.65,Subtropical,8
+155,78,3,Medium,0.65,Subtropical,8
+156,313,3,Medium,0.65,Subtropical,8
+157,297,3,Low,0.45,Subtropical,8
+158,304,3,High,0.85,Subtropical,8
+159,294,3,High,0.85,Subtropical,8
+160,305,3,Low,0.45,Subtropical,8
+161,275,3,High,0.85,Subtropical,8
+162,295,3,High,0.85,Subtropical,8
+163,287,3,Low,0.45,Subtropical,8
+164,309,3,Medium,0.65,Subtropical,8
+165,323,3,High,0.85,Subtropical,8
+166,300,3,Low,0.45,Subtropical,8
+167,308,3,Medium,0.65,Subtropical,8
+168,293,3,High,0.85,Subtropical,8
+169,298,3,High,0.85,Subtropical,8
+170,284,3,High,0.85,Subtropical,8
+171,286,3,Medium,0.65,Subtropical,8
+172,2,4,High,0.85,Sub-tropical,1
+173,19,4,Medium,0.65,Sub-tropical,1
+174,26,4,High,0.85,Sub-tropical,1
+175,33,4,Medium,0.65,Sub-tropical,1
+176,8,4,Medium,0.65,Sub-tropical,1
+177,34,4,High,0.85,Sub-tropical,1
+178,29,4,Low,0.45,Sub-tropical,1
+179,4,4,Medium,0.65,Sub-tropical,1
+180,27,4,Medium,0.65,Sub-tropical,1
+181,14,4,Medium,0.65,Sub-tropical,1
+182,24,4,Low,0.45,Sub-tropical,1
+183,12,4,Medium,0.65,Sub-tropical,1
+184,20,4,High,0.85,Sub-tropical,1
+185,30,4,High,0.85,Sub-tropical,1
+186,111,4,Medium,0.65,Sub-tropical,1
+187,130,4,Medium,0.65,Sub-tropical,1
+188,142,4,Medium,0.65,Sub-tropical,1
+189,195,4,High,0.85,Sub-tropical,1
+190,160,4,High,0.85,Sub-tropical,1
+191,274,4,Medium,0.65,Sub-tropical,1
+192,270,4,Medium,0.65,Sub-tropical,1
+193,137,4,Medium,0.65,Sub-tropical,1
+194,119,4,High,0.85,Sub-tropical,1
+195,182,4,High,0.85,Sub-tropical,1
+196,227,4,High,0.85,Sub-tropical,1
+197,198,4,Medium,0.65,Sub-tropical,1
+198,221,4,Low,0.45,Sub-tropical,1
+199,237,4,Low,0.45,Sub-tropical,1
+200,197,4,Medium,0.65,Sub-tropical,1
+201,201,4,Low,0.45,Sub-tropical,1
+202,252,4,Low,0.45,Sub-tropical,1
+203,214,4,Medium,0.65,Sub-tropical,1
+204,229,4,Low,0.45,Sub-tropical,1
+205,245,4,Medium,0.65,Sub-tropical,1
+206,251,4,Low,0.45,Sub-tropical,1
+207,262,4,Medium,0.65,Sub-tropical,1
+208,232,4,High,0.85,Sub-tropical,1
+209,199,4,High,0.85,Sub-tropical,1
+210,261,4,Low,0.45,Sub-tropical,1
+211,236,4,Low,0.45,Sub-tropical,1
+212,215,4,Medium,0.65,Sub-tropical,1
+213,216,4,High,0.85,Sub-tropical,1
+214,23,5,Medium,0.65,Tropical,3
+215,35,5,High,0.85,Tropical,3
+216,34,5,Medium,0.65,Tropical,3
+217,19,5,Medium,0.65,Tropical,3
+218,17,5,Medium,0.65,Tropical,3
+219,15,5,Medium,0.65,Tropical,3
+220,14,5,Low,0.45,Tropical,3
+221,24,5,Medium,0.65,Tropical,3
+222,28,5,Medium,0.65,Tropical,3
+223,20,5,High,0.85,Tropical,3
+224,27,5,High,0.85,Tropical,3
+225,4,5,High,0.85,Tropical,3
+226,3,5,High,0.85,Tropical,3
+227,1,5,Medium,0.65,Tropical,3
+228,54,5,Medium,0.65,Tropical,3
+229,50,5,Medium,0.65,Tropical,3
+230,52,5,High,0.85,Tropical,3
+231,40,5,Medium,0.65,Tropical,3
+232,36,5,High,0.85,Tropical,3
+233,53,5,High,0.85,Tropical,3
+234,41,5,Medium,0.65,Tropical,3
+235,51,5,High,0.85,Tropical,3
+236,38,5,Low,0.45,Tropical,3
+237,37,5,Medium,0.65,Tropical,3
+238,65,5,High,0.85,Tropical,3
+239,59,5,Medium,0.65,Tropical,3
+240,63,5,Medium,0.65,Tropical,3
+241,68,5,Low,0.45,Tropical,3
+242,66,5,High,0.85,Tropical,3
+243,61,5,High,0.85,Tropical,3
+244,64,5,High,0.85,Tropical,3
+245,69,5,Medium,0.65,Tropical,3
+246,70,5,High,0.85,Tropical,3
+247,71,5,High,0.85,Tropical,3
+248,67,5,Medium,0.65,Tropical,3
+249,60,5,High,0.85,Tropical,3
+250,339,6,Medium,0.65,Tropical,6
+251,350,6,High,0.85,Tropical,6
+252,333,6,High,0.85,Tropical,6
+253,332,6,High,0.85,Tropical,6
+254,329,6,Medium,0.65,Tropical,6
+255,341,6,Medium,0.65,Tropical,6
+256,340,6,Medium,0.65,Tropical,6
+257,331,6,Low,0.45,Tropical,6
+258,346,6,Medium,0.65,Tropical,6
+259,348,6,Low,0.45,Tropical,6
+260,342,6,High,0.85,Tropical,6
+261,338,6,High,0.85,Tropical,6
+262,234,6,Medium,0.65,Tropical,6
+263,209,6,Medium,0.65,Tropical,6
+264,226,6,Medium,0.65,Tropical,6
+265,212,6,Medium,0.65,Tropical,6
+266,202,6,Medium,0.65,Tropical,6
+267,203,6,High,0.85,Tropical,6
+268,232,6,High,0.85,Tropical,6
+269,251,6,Medium,0.65,Tropical,6
+270,236,6,Low,0.45,Tropical,6
+271,266,6,High,0.85,Tropical,6
+272,265,6,High,0.85,Tropical,6
+273,237,6,Medium,0.65,Tropical,6
+274,250,6,Low,0.45,Tropical,6
+275,253,6,High,0.85,Tropical,6
+276,261,6,High,0.85,Tropical,6
+277,218,6,Low,0.45,Tropical,6
+278,242,6,Medium,0.65,Tropical,6
+279,239,6,Medium,0.65,Tropical,6
+280,318,6,Medium,0.65,Tropical,6
+281,277,6,Medium,0.65,Tropical,6
+282,314,6,Medium,0.65,Tropical,6
+283,312,6,Medium,0.65,Tropical,6
+284,278,6,Low,0.45,Tropical,6
+285,285,6,Medium,0.65,Tropical,6
+286,301,6,Medium,0.65,Tropical,6
+287,295,6,Low,0.45,Tropical,6
+288,322,6,Medium,0.65,Tropical,6
+289,290,6,Low,0.45,Tropical,6
+290,288,6,Medium,0.65,Tropical,6
+291,292,6,Medium,0.65,Tropical,6
+292,298,6,High,0.85,Tropical,6
+293,83,7,High,0.85,Semi-arid,14
+294,81,7,Medium,0.65,Semi-arid,14
+295,79,7,High,0.85,Semi-arid,14
+296,77,7,Medium,0.65,Semi-arid,14
+297,76,7,Low,0.45,Semi-arid,14
+298,84,7,High,0.85,Semi-arid,14
+299,85,7,High,0.85,Semi-arid,14
+300,86,7,Medium,0.65,Semi-arid,14
+301,73,7,Medium,0.65,Semi-arid,14
+302,75,7,Low,0.45,Semi-arid,14
+303,80,7,High,0.85,Semi-arid,14
+304,72,7,Low,0.45,Semi-arid,14
+305,82,7,Medium,0.65,Semi-arid,14
+306,74,7,Medium,0.65,Semi-arid,14
+307,78,7,High,0.85,Semi-arid,14
+308,60,7,High,0.85,Semi-arid,14
+309,65,7,Medium,0.65,Semi-arid,14
+310,71,7,High,0.85,Semi-arid,14
+311,64,7,High,0.85,Semi-arid,14
+312,63,7,High,0.85,Semi-arid,14
+313,62,7,High,0.85,Semi-arid,14
+314,68,7,High,0.85,Semi-arid,14
+315,69,7,High,0.85,Semi-arid,14
+316,59,7,Medium,0.65,Semi-arid,14
+317,70,7,Medium,0.65,Semi-arid,14
+318,67,7,Low,0.45,Semi-arid,14
+319,66,7,High,0.85,Semi-arid,14
+320,61,7,High,0.85,Semi-arid,14
+321,1,7,Low,0.45,Semi-arid,14
+322,30,7,Medium,0.65,Semi-arid,14
+323,20,7,High,0.85,Semi-arid,14
+324,18,7,High,0.85,Semi-arid,14
+325,13,7,Low,0.45,Semi-arid,14
+326,7,7,Medium,0.65,Semi-arid,14
+327,33,7,Medium,0.65,Semi-arid,14
+328,17,7,Medium,0.65,Semi-arid,14
+329,3,7,Low,0.45,Semi-arid,14
+330,12,7,Medium,0.65,Semi-arid,14
+331,312,7,Low,0.45,Semi-arid,14
+332,302,7,Low,0.45,Semi-arid,14
+333,278,7,High,0.85,Semi-arid,14
+334,321,7,High,0.85,Semi-arid,14
+335,286,7,Medium,0.65,Semi-arid,14
+336,316,7,Medium,0.65,Semi-arid,14
+337,325,7,Medium,0.65,Semi-arid,14
+338,275,7,High,0.85,Semi-arid,14
+339,297,7,Medium,0.65,Semi-arid,14
+340,324,7,High,0.85,Semi-arid,14
+341,289,7,Medium,0.65,Semi-arid,14
+342,327,7,Medium,0.65,Semi-arid,14
+343,306,7,High,0.85,Semi-arid,14
+344,296,7,Low,0.45,Semi-arid,14
+345,283,7,High,0.85,Semi-arid,14
+346,7,8,Low,0.45,Semi-arid,1
+347,17,8,Low,0.45,Semi-arid,1
+348,15,8,Medium,0.65,Semi-arid,1
+349,18,8,Medium,0.65,Semi-arid,1
+350,32,8,Low,0.45,Semi-arid,1
+351,3,8,Medium,0.65,Semi-arid,1
+352,14,8,Medium,0.65,Semi-arid,1
+353,19,8,Medium,0.65,Semi-arid,1
+354,93,8,Medium,0.65,Semi-arid,1
+355,89,8,High,0.85,Semi-arid,1
+356,90,8,Medium,0.65,Semi-arid,1
+357,94,8,High,0.85,Semi-arid,1
+358,91,8,Medium,0.65,Semi-arid,1
+359,88,8,Medium,0.65,Semi-arid,1
+360,92,8,High,0.85,Semi-arid,1
+361,87,8,Medium,0.65,Semi-arid,1
+362,82,8,Medium,0.65,Semi-arid,1
+363,78,8,Medium,0.65,Semi-arid,1
+364,74,8,High,0.85,Semi-arid,1
+365,72,8,Medium,0.65,Semi-arid,1
+366,80,8,Medium,0.65,Semi-arid,1
+367,79,8,Low,0.45,Semi-arid,1
+368,73,8,High,0.85,Semi-arid,1
+369,75,8,High,0.85,Semi-arid,1
+370,77,8,Low,0.45,Semi-arid,1
+371,85,8,Low,0.45,Semi-arid,1
+372,76,8,Medium,0.65,Semi-arid,1
+373,237,9,Low,0.45,Temperate,15
+374,225,9,Medium,0.65,Temperate,15
+375,204,9,Medium,0.65,Temperate,15
+376,245,9,High,0.85,Temperate,15
+377,252,9,Low,0.45,Temperate,15
+378,231,9,High,0.85,Temperate,15
+379,213,9,Medium,0.65,Temperate,15
+380,220,9,Medium,0.65,Temperate,15
+381,230,9,Low,0.45,Temperate,15
+382,33,9,High,0.85,Temperate,15
+383,32,9,High,0.85,Temperate,15
+384,5,9,Low,0.45,Temperate,15
+385,15,9,Medium,0.65,Temperate,15
+386,26,9,High,0.85,Temperate,15
+387,22,9,High,0.85,Temperate,15
+388,31,9,Medium,0.65,Temperate,15
+389,14,9,High,0.85,Temperate,15
+390,29,9,Low,0.45,Temperate,15
+391,28,9,Medium,0.65,Temperate,15
+392,20,9,High,0.85,Temperate,15
+393,16,9,Low,0.45,Temperate,15
+394,30,9,High,0.85,Temperate,15
+395,270,9,High,0.85,Temperate,15
+396,104,9,High,0.85,Temperate,15
+397,149,9,High,0.85,Temperate,15
+398,133,9,Low,0.45,Temperate,15
+399,190,9,High,0.85,Temperate,15
+400,143,9,Low,0.45,Temperate,15
+401,177,9,Low,0.45,Temperate,15
+402,173,9,High,0.85,Temperate,15
+403,12,10,Medium,0.65,Tropical,3
+404,5,10,Medium,0.65,Tropical,3
+405,34,10,Medium,0.65,Tropical,3
+406,26,10,Medium,0.65,Tropical,3
+407,18,10,High,0.85,Tropical,3
+408,24,10,High,0.85,Tropical,3
+409,14,10,High,0.85,Tropical,3
+410,7,10,Medium,0.65,Tropical,3
+411,4,10,Medium,0.65,Tropical,3
+412,3,10,Medium,0.65,Tropical,3
+413,6,10,Medium,0.65,Tropical,3
+414,47,10,Low,0.45,Tropical,3
+415,42,10,High,0.85,Tropical,3
+416,50,10,Medium,0.65,Tropical,3
+417,45,10,Medium,0.65,Tropical,3
+418,58,10,High,0.85,Tropical,3
+419,52,10,Medium,0.65,Tropical,3
+420,40,10,Medium,0.65,Tropical,3
+421,51,10,High,0.85,Tropical,3
+422,38,10,Medium,0.65,Tropical,3
+423,46,10,Medium,0.65,Tropical,3
+424,44,10,Low,0.45,Tropical,3
+425,137,10,High,0.85,Tropical,3
+426,123,10,Low,0.45,Tropical,3
+427,148,10,High,0.85,Tropical,3
+428,110,10,Low,0.45,Tropical,3
+429,186,10,Medium,0.65,Tropical,3
+430,112,10,Medium,0.65,Tropical,3
+431,191,10,Medium,0.65,Tropical,3
+432,138,10,Low,0.45,Tropical,3
+433,141,10,Medium,0.65,Tropical,3
+434,145,10,High,0.85,Tropical,3
+435,127,10,Medium,0.65,Tropical,3
+436,185,10,Low,0.45,Tropical,3
+437,117,10,High,0.85,Tropical,3
+438,166,10,Low,0.45,Tropical,3
+439,136,10,High,0.85,Tropical,3
+440,122,10,Low,0.45,Tropical,3
+441,66,10,High,0.85,Tropical,3
+442,71,10,High,0.85,Tropical,3
+443,69,10,Medium,0.65,Tropical,3
+444,65,10,Low,0.45,Tropical,3
+445,68,10,Low,0.45,Tropical,3
+446,70,10,High,0.85,Tropical,3
+447,64,10,Low,0.45,Tropical,3
+448,61,10,High,0.85,Tropical,3
+449,60,10,High,0.85,Tropical,3
+450,67,10,Medium,0.65,Tropical,3
+451,62,10,High,0.85,Tropical,3
+452,59,10,High,0.85,Tropical,3
+453,63,10,Medium,0.65,Tropical,3
+454,332,11,Medium,0.65,Tropical,6
+455,338,11,Low,0.45,Tropical,6
+456,334,11,Low,0.45,Tropical,6
+457,349,11,High,0.85,Tropical,6
+458,339,11,Medium,0.65,Tropical,6
+459,345,11,Low,0.45,Tropical,6
+460,340,11,Low,0.45,Tropical,6
+461,344,11,Low,0.45,Tropical,6
+462,341,11,Medium,0.65,Tropical,6
+463,335,11,Low,0.45,Tropical,6
+464,92,11,High,0.85,Tropical,6
+465,93,11,Medium,0.65,Tropical,6
+466,91,11,High,0.85,Tropical,6
+467,87,11,High,0.85,Tropical,6
+468,89,11,Low,0.45,Tropical,6
+469,94,11,High,0.85,Tropical,6
+470,88,11,Low,0.45,Tropical,6
+471,90,11,High,0.85,Tropical,6
+472,86,11,Medium,0.65,Tropical,6
+473,78,11,High,0.85,Tropical,6
+474,74,11,High,0.85,Tropical,6
+475,81,11,High,0.85,Tropical,6
+476,75,11,Medium,0.65,Tropical,6
+477,84,11,Medium,0.65,Tropical,6
+478,82,11,Medium,0.65,Tropical,6
+479,73,11,High,0.85,Tropical,6
+480,30,11,Medium,0.65,Tropical,6
+481,23,11,Medium,0.65,Tropical,6
+482,4,11,High,0.85,Tropical,6
+483,21,11,High,0.85,Tropical,6
+484,35,11,Low,0.45,Tropical,6
+485,5,11,Medium,0.65,Tropical,6
+486,8,11,Medium,0.65,Tropical,6
+487,26,11,High,0.85,Tropical,6
+488,11,11,Low,0.45,Tropical,6
+489,331,12,High,0.85,Tropical,6
+490,333,12,High,0.85,Tropical,6
+491,341,12,Medium,0.65,Tropical,6
+492,336,12,Medium,0.65,Tropical,6
+493,349,12,High,0.85,Tropical,6
+494,343,12,Medium,0.65,Tropical,6
+495,334,12,Low,0.45,Tropical,6
+496,348,12,Medium,0.65,Tropical,6
+497,346,12,High,0.85,Tropical,6
+498,344,12,High,0.85,Tropical,6
+499,338,12,High,0.85,Tropical,6
+500,332,12,Low,0.45,Tropical,6
+501,345,12,High,0.85,Tropical,6
+502,335,12,High,0.85,Tropical,6
+503,339,12,Medium,0.65,Tropical,6
+504,329,12,High,0.85,Tropical,6
+505,330,12,Medium,0.65,Tropical,6
+506,306,12,Low,0.45,Tropical,6
+507,300,12,Low,0.45,Tropical,6
+508,303,12,High,0.85,Tropical,6
+509,321,12,Medium,0.65,Tropical,6
+510,323,12,Medium,0.65,Tropical,6
+511,290,12,Medium,0.65,Tropical,6
+512,309,12,High,0.85,Tropical,6
+513,135,12,Low,0.45,Tropical,6
+514,325,12,Medium,0.65,Tropical,6
+515,289,12,High,0.85,Tropical,6
+516,299,12,High,0.85,Tropical,6
+517,256,12,Medium,0.65,Tropical,6
+518,228,12,Medium,0.65,Tropical,6
+519,211,12,Medium,0.65,Tropical,6
+520,230,12,Medium,0.65,Tropical,6
+521,202,12,Medium,0.65,Tropical,6
+522,267,12,Medium,0.65,Tropical,6
+523,255,12,High,0.85,Tropical,6
+524,253,12,High,0.85,Tropical,6
+525,243,12,High,0.85,Tropical,6
+526,246,12,High,0.85,Tropical,6
+527,207,12,Medium,0.65,Tropical,6
+528,221,12,High,0.85,Tropical,6
+529,249,12,Medium,0.65,Tropical,6
+530,259,12,Medium,0.65,Tropical,6
+531,252,12,High,0.85,Tropical,6
+532,236,12,Medium,0.65,Tropical,6
+533,16,13,Medium,0.65,Tropical,2
+534,28,13,High,0.85,Tropical,2
+535,13,13,Medium,0.65,Tropical,2
+536,27,13,Medium,0.65,Tropical,2
+537,34,13,Low,0.45,Tropical,2
+538,20,13,Medium,0.65,Tropical,2
+539,1,13,Low,0.45,Tropical,2
+540,31,13,High,0.85,Tropical,2
+541,21,13,Low,0.45,Tropical,2
+542,25,13,Medium,0.65,Tropical,2
+543,6,13,Low,0.45,Tropical,2
+544,32,13,High,0.85,Tropical,2
+545,14,13,Medium,0.65,Tropical,2
+546,24,13,Medium,0.65,Tropical,2
+547,18,13,High,0.85,Tropical,2
+548,3,13,Medium,0.65,Tropical,2
+549,30,13,Low,0.45,Tropical,2
+550,35,13,High,0.85,Tropical,2
+551,68,13,Low,0.45,Tropical,2
+552,59,13,Medium,0.65,Tropical,2
+553,69,13,High,0.85,Tropical,2
+554,71,13,High,0.85,Tropical,2
+555,66,13,High,0.85,Tropical,2
+556,60,13,Low,0.45,Tropical,2
+557,70,13,Low,0.45,Tropical,2
+558,61,13,Low,0.45,Tropical,2
+559,67,13,High,0.85,Tropical,2
+560,64,13,Medium,0.65,Tropical,2
+561,65,13,Low,0.45,Tropical,2
+562,63,13,Low,0.45,Tropical,2
+563,49,13,High,0.85,Tropical,2
+564,36,13,High,0.85,Tropical,2
+565,47,13,Medium,0.65,Tropical,2
+566,57,13,High,0.85,Tropical,2
+567,41,13,Medium,0.65,Tropical,2
+568,39,13,Low,0.45,Tropical,2
+569,44,13,Medium,0.65,Tropical,2
+570,53,13,Medium,0.65,Tropical,2
+571,40,13,High,0.85,Tropical,2
+572,58,13,High,0.85,Tropical,2
+573,48,13,High,0.85,Tropical,2
+574,76,14,Low,0.45,Tropical,2
+575,77,14,Low,0.45,Tropical,2
+576,80,14,Low,0.45,Tropical,2
+577,72,14,Medium,0.65,Tropical,2
+578,83,14,High,0.85,Tropical,2
+579,73,14,High,0.85,Tropical,2
+580,81,14,Medium,0.65,Tropical,2
+581,79,14,Medium,0.65,Tropical,2
+582,85,14,High,0.85,Tropical,2
+583,86,14,Medium,0.65,Tropical,2
+584,74,14,High,0.85,Tropical,2
+585,90,14,Low,0.45,Tropical,2
+586,87,14,High,0.85,Tropical,2
+587,88,14,Low,0.45,Tropical,2
+588,89,14,Medium,0.65,Tropical,2
+589,92,14,Medium,0.65,Tropical,2
+590,93,14,High,0.85,Tropical,2
+591,94,14,Low,0.45,Tropical,2
+592,91,14,High,0.85,Tropical,2
+593,1,14,Medium,0.65,Tropical,2
+594,14,14,High,0.85,Tropical,2
+595,17,14,Medium,0.65,Tropical,2
+596,22,14,Medium,0.65,Tropical,2
+597,18,14,High,0.85,Tropical,2
+598,13,14,High,0.85,Tropical,2
+599,3,14,High,0.85,Tropical,2
+600,7,14,Medium,0.65,Tropical,2
+601,25,14,High,0.85,Tropical,2
+602,30,14,Medium,0.65,Tropical,2
+603,15,14,Medium,0.65,Tropical,2
+604,26,14,High,0.85,Tropical,2
+605,2,14,High,0.85,Tropical,2
+606,19,14,Medium,0.65,Tropical,2
+607,21,14,Low,0.45,Tropical,2
+608,20,14,Medium,0.65,Tropical,2
+609,8,14,High,0.85,Tropical,2
+610,60,14,Medium,0.65,Tropical,2
+611,69,14,Medium,0.65,Tropical,2
+612,67,14,High,0.85,Tropical,2
+613,59,14,High,0.85,Tropical,2
+614,65,14,High,0.85,Tropical,2
+615,68,14,Medium,0.65,Tropical,2
+616,64,14,High,0.85,Tropical,2
+617,71,14,Medium,0.65,Tropical,2
+618,63,14,High,0.85,Tropical,2
+619,66,14,Medium,0.65,Tropical,2
+620,62,14,Medium,0.65,Tropical,2
+621,61,14,High,0.85,Tropical,2
+622,70,14,Medium,0.65,Tropical,2
+623,22,15,Medium,0.65,Subtropical,5
+624,23,15,High,0.85,Subtropical,5
+625,13,15,Medium,0.65,Subtropical,5
+626,6,15,High,0.85,Subtropical,5
+627,33,15,High,0.85,Subtropical,5
+628,29,15,Medium,0.65,Subtropical,5
+629,10,15,Low,0.45,Subtropical,5
+630,26,15,Medium,0.65,Subtropical,5
+631,4,15,High,0.85,Subtropical,5
+632,2,15,Low,0.45,Subtropical,5
+633,19,15,Medium,0.65,Subtropical,5
+634,21,15,High,0.85,Subtropical,5
+635,28,15,High,0.85,Subtropical,5
+636,16,15,High,0.85,Subtropical,5
+637,31,15,High,0.85,Subtropical,5
+638,15,15,High,0.85,Subtropical,5
+639,17,15,Medium,0.65,Subtropical,5
+640,51,15,High,0.85,Subtropical,5
+641,41,15,High,0.85,Subtropical,5
+642,47,15,Low,0.45,Subtropical,5
+643,40,15,Medium,0.65,Subtropical,5
+644,44,15,High,0.85,Subtropical,5
+645,58,15,High,0.85,Subtropical,5
+646,55,15,Low,0.45,Subtropical,5
+647,36,15,Medium,0.65,Subtropical,5
+648,52,15,High,0.85,Subtropical,5
+649,57,15,High,0.85,Subtropical,5
+650,37,15,High,0.85,Subtropical,5
+651,50,15,Medium,0.65,Subtropical,5
+652,46,15,Medium,0.65,Subtropical,5
+653,48,15,Medium,0.65,Subtropical,5
+654,53,15,Medium,0.65,Subtropical,5
+655,49,15,Low,0.45,Subtropical,5
+656,42,15,Medium,0.65,Subtropical,5
+657,39,15,High,0.85,Subtropical,5
+658,132,15,Medium,0.65,Subtropical,5
+659,96,15,High,0.85,Subtropical,5
+660,271,15,Medium,0.65,Subtropical,5
+661,150,15,Medium,0.65,Subtropical,5
+662,191,15,High,0.85,Subtropical,5
+663,143,15,High,0.85,Subtropical,5
+664,137,15,High,0.85,Subtropical,5
+665,141,15,High,0.85,Subtropical,5
+666,155,15,High,0.85,Subtropical,5
+667,127,15,Medium,0.65,Subtropical,5
+668,101,15,High,0.85,Subtropical,5
+669,187,15,Medium,0.65,Subtropical,5
+670,62,15,Low,0.45,Subtropical,5
+671,59,15,High,0.85,Subtropical,5
+672,66,15,Medium,0.65,Subtropical,5
+673,60,15,Low,0.45,Subtropical,5
+674,65,15,High,0.85,Subtropical,5
+675,67,15,High,0.85,Subtropical,5
+676,70,15,High,0.85,Subtropical,5
+677,64,15,Medium,0.65,Subtropical,5
+678,68,15,High,0.85,Subtropical,5
+679,63,15,Medium,0.65,Subtropical,5
+680,71,15,Medium,0.65,Subtropical,5
+681,69,15,Low,0.45,Subtropical,5
+682,61,15,High,0.85,Subtropical,5
+683,14,16,High,0.85,Subtropical,9
+684,22,16,High,0.85,Subtropical,9
+685,10,16,High,0.85,Subtropical,9
+686,33,16,High,0.85,Subtropical,9
+687,12,16,High,0.85,Subtropical,9
+688,25,16,Low,0.45,Subtropical,9
+689,15,16,High,0.85,Subtropical,9
+690,24,16,High,0.85,Subtropical,9
+691,54,16,Low,0.45,Subtropical,9
+692,43,16,Low,0.45,Subtropical,9
+693,58,16,High,0.85,Subtropical,9
+694,48,16,Medium,0.65,Subtropical,9
+695,36,16,High,0.85,Subtropical,9
+696,51,16,Medium,0.65,Subtropical,9
+697,55,16,High,0.85,Subtropical,9
+698,52,16,Low,0.45,Subtropical,9
+699,53,16,High,0.85,Subtropical,9
+700,42,16,High,0.85,Subtropical,9
+701,194,16,Medium,0.65,Subtropical,9
+702,110,16,Low,0.45,Subtropical,9
+703,272,16,Low,0.45,Subtropical,9
+704,146,16,Low,0.45,Subtropical,9
+705,148,16,Low,0.45,Subtropical,9
+706,153,16,Low,0.45,Subtropical,9
+707,137,16,High,0.85,Subtropical,9
+708,188,16,High,0.85,Subtropical,9
+709,269,16,Low,0.45,Subtropical,9
+710,155,16,Medium,0.65,Subtropical,9
+711,124,16,High,0.85,Subtropical,9
+712,128,16,High,0.85,Subtropical,9
+713,129,16,High,0.85,Subtropical,9
+714,59,16,Medium,0.65,Subtropical,9
+715,60,16,Medium,0.65,Subtropical,9
+716,70,16,Low,0.45,Subtropical,9
+717,67,16,Medium,0.65,Subtropical,9
+718,64,16,Medium,0.65,Subtropical,9
+719,68,16,Low,0.45,Subtropical,9
+720,63,16,High,0.85,Subtropical,9
+721,66,16,High,0.85,Subtropical,9
+722,65,16,High,0.85,Subtropical,9
+723,61,16,Medium,0.65,Subtropical,9
+724,62,16,High,0.85,Subtropical,9
+725,71,16,High,0.85,Subtropical,9
+726,69,16,Medium,0.65,Subtropical,9
+727,3,17,Low,0.45,Subtropical,9
+728,14,17,High,0.85,Subtropical,9
+729,9,17,High,0.85,Subtropical,9
+730,17,17,Medium,0.65,Subtropical,9
+731,18,17,Medium,0.65,Subtropical,9
+732,29,17,High,0.85,Subtropical,9
+733,30,17,Medium,0.65,Subtropical,9
+734,23,17,Medium,0.65,Subtropical,9
+735,7,17,Medium,0.65,Subtropical,9
+736,10,17,Medium,0.65,Subtropical,9
+737,35,17,Medium,0.65,Subtropical,9
+738,2,17,Medium,0.65,Subtropical,9
+739,31,17,High,0.85,Subtropical,9
+740,4,17,High,0.85,Subtropical,9
+741,27,17,Medium,0.65,Subtropical,9
+742,11,17,Medium,0.65,Subtropical,9
+743,19,17,Medium,0.65,Subtropical,9
+744,50,17,Medium,0.65,Subtropical,9
+745,41,17,Medium,0.65,Subtropical,9
+746,42,17,Medium,0.65,Subtropical,9
+747,39,17,Medium,0.65,Subtropical,9
+748,38,17,High,0.85,Subtropical,9
+749,40,17,Low,0.45,Subtropical,9
+750,55,17,Medium,0.65,Subtropical,9
+751,53,17,High,0.85,Subtropical,9
+752,54,17,High,0.85,Subtropical,9
+753,46,17,Medium,0.65,Subtropical,9
+754,43,17,High,0.85,Subtropical,9
+755,58,17,High,0.85,Subtropical,9
+756,192,17,High,0.85,Subtropical,9
+757,270,17,High,0.85,Subtropical,9
+758,272,17,Medium,0.65,Subtropical,9
+759,174,17,High,0.85,Subtropical,9
+760,176,17,Medium,0.65,Subtropical,9
+761,191,17,High,0.85,Subtropical,9
+762,186,17,High,0.85,Subtropical,9
+763,138,17,Medium,0.65,Subtropical,9
+764,142,17,High,0.85,Subtropical,9
+765,145,17,Medium,0.65,Subtropical,9
+766,164,17,Medium,0.65,Subtropical,9
+767,194,17,High,0.85,Subtropical,9
+768,182,17,Medium,0.65,Subtropical,9
+769,62,17,High,0.85,Subtropical,9
+770,61,17,High,0.85,Subtropical,9
+771,68,17,High,0.85,Subtropical,9
+772,65,17,Medium,0.65,Subtropical,9
+773,69,17,High,0.85,Subtropical,9
+774,66,17,High,0.85,Subtropical,9
+775,59,17,Low,0.45,Subtropical,9
+776,71,17,Medium,0.65,Subtropical,9
+777,60,17,Medium,0.65,Subtropical,9
+778,67,17,Medium,0.65,Subtropical,9
+779,63,17,Low,0.45,Subtropical,9
+780,70,17,High,0.85,Subtropical,9
+781,19,18,High,0.85,Subtropical,5
+782,11,18,Medium,0.65,Subtropical,5
+783,32,18,High,0.85,Subtropical,5
+784,17,18,Medium,0.65,Subtropical,5
+785,16,18,High,0.85,Subtropical,5
+786,22,18,Medium,0.65,Subtropical,5
+787,2,18,Medium,0.65,Subtropical,5
+788,30,18,Low,0.45,Subtropical,5
+789,29,18,High,0.85,Subtropical,5
+790,52,18,Low,0.45,Subtropical,5
+791,57,18,Low,0.45,Subtropical,5
+792,39,18,Medium,0.65,Subtropical,5
+793,54,18,Medium,0.65,Subtropical,5
+794,49,18,Low,0.45,Subtropical,5
+795,56,18,High,0.85,Subtropical,5
+796,55,18,High,0.85,Subtropical,5
+797,51,18,Low,0.45,Subtropical,5
+798,53,18,Medium,0.65,Subtropical,5
+799,46,18,Medium,0.65,Subtropical,5
+800,50,18,Medium,0.65,Subtropical,5
+801,47,18,Medium,0.65,Subtropical,5
+802,36,18,Medium,0.65,Subtropical,5
+803,40,18,Medium,0.65,Subtropical,5
+804,42,18,Medium,0.65,Subtropical,5
+805,43,18,Medium,0.65,Subtropical,5
+806,58,18,High,0.85,Subtropical,5
+807,97,18,High,0.85,Subtropical,5
+808,118,18,Medium,0.65,Subtropical,5
+809,180,18,High,0.85,Subtropical,5
+810,130,18,High,0.85,Subtropical,5
+811,192,18,Medium,0.65,Subtropical,5
+812,142,18,Medium,0.65,Subtropical,5
+813,272,18,Medium,0.65,Subtropical,5
+814,141,18,Low,0.45,Subtropical,5
+815,165,18,High,0.85,Subtropical,5
+816,172,18,High,0.85,Subtropical,5
+817,269,18,Low,0.45,Subtropical,5
+818,138,18,Medium,0.65,Subtropical,5
+819,167,18,Low,0.45,Subtropical,5
+820,122,18,Medium,0.65,Subtropical,5
+821,63,18,Medium,0.65,Subtropical,5
+822,67,18,Medium,0.65,Subtropical,5
+823,66,18,High,0.85,Subtropical,5
+824,69,18,Medium,0.65,Subtropical,5
+825,60,18,High,0.85,Subtropical,5
+826,68,18,Low,0.45,Subtropical,5
+827,65,18,High,0.85,Subtropical,5
+828,71,18,Low,0.45,Subtropical,5
+829,62,18,Low,0.45,Subtropical,5
+830,64,18,High,0.85,Subtropical,5
+831,59,18,Medium,0.65,Subtropical,5
+832,61,18,Medium,0.65,Subtropical,5
+833,70,18,Medium,0.65,Subtropical,5
+834,28,19,High,0.85,Tropical,1
+835,29,19,Medium,0.65,Tropical,1
+836,8,19,Medium,0.65,Tropical,1
+837,20,19,High,0.85,Tropical,1
+838,17,19,High,0.85,Tropical,1
+839,6,19,Low,0.45,Tropical,1
+840,1,19,Low,0.45,Tropical,1
+841,26,19,Medium,0.65,Tropical,1
+842,33,19,Medium,0.65,Tropical,1
+843,15,19,Low,0.45,Tropical,1
+844,7,19,Medium,0.65,Tropical,1
+845,23,19,High,0.85,Tropical,1
+846,13,19,High,0.85,Tropical,1
+847,3,19,Low,0.45,Tropical,1
+848,5,19,High,0.85,Tropical,1
+849,22,19,High,0.85,Tropical,1
+850,41,19,High,0.85,Tropical,1
+851,42,19,Medium,0.65,Tropical,1
+852,43,19,Medium,0.65,Tropical,1
+853,45,19,Low,0.45,Tropical,1
+854,40,19,High,0.85,Tropical,1
+855,36,19,High,0.85,Tropical,1
+856,50,19,Medium,0.65,Tropical,1
+857,49,19,High,0.85,Tropical,1
+858,57,19,Medium,0.65,Tropical,1
+859,37,19,Medium,0.65,Tropical,1
+860,53,19,High,0.85,Tropical,1
+861,58,19,High,0.85,Tropical,1
+862,56,19,Low,0.45,Tropical,1
+863,38,19,High,0.85,Tropical,1
+864,54,19,High,0.85,Tropical,1
+865,67,19,Medium,0.65,Tropical,1
+866,70,19,Medium,0.65,Tropical,1
+867,69,19,High,0.85,Tropical,1
+868,59,19,High,0.85,Tropical,1
+869,60,19,High,0.85,Tropical,1
+870,66,19,Low,0.45,Tropical,1
+871,63,19,High,0.85,Tropical,1
+872,61,19,Low,0.45,Tropical,1
+873,64,19,High,0.85,Tropical,1
+874,71,19,Medium,0.65,Tropical,1
+875,62,19,Medium,0.65,Tropical,1
+876,68,19,High,0.85,Tropical,1
+877,65,19,Low,0.45,Tropical,1
+878,2,20,High,0.85,Semi-arid,1
+879,7,20,High,0.85,Semi-arid,1
+880,27,20,Medium,0.65,Semi-arid,1
+881,29,20,Medium,0.65,Semi-arid,1
+882,25,20,Medium,0.65,Semi-arid,1
+883,28,20,Medium,0.65,Semi-arid,1
+884,12,20,Low,0.45,Semi-arid,1
+885,32,20,Medium,0.65,Semi-arid,1
+886,26,20,Medium,0.65,Semi-arid,1
+887,8,20,Medium,0.65,Semi-arid,1
+888,9,20,High,0.85,Semi-arid,1
+889,92,20,Low,0.45,Semi-arid,1
+890,89,20,Medium,0.65,Semi-arid,1
+891,91,20,Low,0.45,Semi-arid,1
+892,90,20,Medium,0.65,Semi-arid,1
+893,88,20,High,0.85,Semi-arid,1
+894,94,20,High,0.85,Semi-arid,1
+895,87,20,Medium,0.65,Semi-arid,1
+896,93,20,Medium,0.65,Semi-arid,1
+897,79,20,Medium,0.65,Semi-arid,1
+898,86,20,Medium,0.65,Semi-arid,1
+899,83,20,High,0.85,Semi-arid,1
+900,78,20,Low,0.45,Semi-arid,1
+901,82,20,Medium,0.65,Semi-arid,1
+902,85,20,Medium,0.65,Semi-arid,1
+903,77,20,Medium,0.65,Semi-arid,1
+904,74,20,High,0.85,Semi-arid,1
+905,73,20,Medium,0.65,Semi-arid,1
+906,81,20,Low,0.45,Semi-arid,1
+907,80,20,High,0.85,Semi-arid,1
+908,75,20,High,0.85,Semi-arid,1
+909,84,20,Low,0.45,Semi-arid,1
+910,72,20,Medium,0.65,Semi-arid,1
+911,76,20,Medium,0.65,Semi-arid,1
+912,1,21,High,0.85,Arid,4
+913,21,21,Medium,0.65,Arid,4
+914,9,21,High,0.85,Arid,4
+915,7,21,Low,0.45,Arid,4
+916,29,21,High,0.85,Arid,4
+917,26,21,Low,0.45,Arid,4
+918,8,21,High,0.85,Arid,4
+919,25,21,Medium,0.65,Arid,4
+920,15,21,High,0.85,Arid,4
+921,13,21,Low,0.45,Arid,4
+922,3,21,Medium,0.65,Arid,4
+923,19,21,Medium,0.65,Arid,4
+924,24,21,High,0.85,Arid,4
+925,23,21,Medium,0.65,Arid,4
+926,16,21,Low,0.45,Arid,4
+927,32,21,Medium,0.65,Arid,4
+928,6,21,Low,0.45,Arid,4
+929,17,21,High,0.85,Arid,4
+930,49,21,Medium,0.65,Arid,4
+931,38,21,Medium,0.65,Arid,4
+932,46,21,Medium,0.65,Arid,4
+933,53,21,High,0.85,Arid,4
+934,41,21,High,0.85,Arid,4
+935,43,21,High,0.85,Arid,4
+936,56,21,High,0.85,Arid,4
+937,54,21,Medium,0.65,Arid,4
+938,55,21,Medium,0.65,Arid,4
+939,67,21,High,0.85,Arid,4
+940,60,21,Medium,0.65,Arid,4
+941,61,21,Low,0.45,Arid,4
+942,59,21,High,0.85,Arid,4
+943,65,21,High,0.85,Arid,4
+944,71,21,High,0.85,Arid,4
+945,63,21,Low,0.45,Arid,4
+946,66,21,High,0.85,Arid,4
+947,64,21,Medium,0.65,Arid,4
+948,70,21,Medium,0.65,Arid,4
+949,68,21,High,0.85,Arid,4
+950,62,21,Medium,0.65,Arid,4
+951,69,21,High,0.85,Arid,4
+952,324,21,High,0.85,Arid,4
+953,286,21,Low,0.45,Arid,4
+954,291,21,Low,0.45,Arid,4
+955,285,21,High,0.85,Arid,4
+956,328,21,High,0.85,Arid,4
+957,292,21,High,0.85,Arid,4
+958,277,21,High,0.85,Arid,4
+959,283,21,Medium,0.65,Arid,4
+960,296,21,High,0.85,Arid,4
+961,323,21,High,0.85,Arid,4
+962,301,21,Medium,0.65,Arid,4
+963,303,21,Medium,0.65,Arid,4
+964,295,21,High,0.85,Arid,4
+965,317,21,High,0.85,Arid,4
+966,326,21,High,0.85,Arid,4
+967,32,22,Low,0.45,Temperate,5
+968,31,22,Medium,0.65,Temperate,5
+969,7,22,Medium,0.65,Temperate,5
+970,1,22,High,0.85,Temperate,5
+971,24,22,Medium,0.65,Temperate,5
+972,21,22,Medium,0.65,Temperate,5
+973,19,22,Medium,0.65,Temperate,5
+974,13,22,Medium,0.65,Temperate,5
+975,58,22,High,0.85,Temperate,5
+976,53,22,High,0.85,Temperate,5
+977,47,22,High,0.85,Temperate,5
+978,51,22,High,0.85,Temperate,5
+979,40,22,Medium,0.65,Temperate,5
+980,49,22,Medium,0.65,Temperate,5
+981,44,22,Low,0.45,Temperate,5
+982,56,22,High,0.85,Temperate,5
+983,55,22,High,0.85,Temperate,5
+984,114,22,High,0.85,Temperate,5
+985,127,22,High,0.85,Temperate,5
+986,145,22,High,0.85,Temperate,5
+987,169,22,Low,0.45,Temperate,5
+988,107,22,Medium,0.65,Temperate,5
+989,108,22,High,0.85,Temperate,5
+990,138,22,Low,0.45,Temperate,5
+991,113,22,High,0.85,Temperate,5
+992,191,22,Low,0.45,Temperate,5
+993,59,22,High,0.85,Temperate,5
+994,64,22,High,0.85,Temperate,5
+995,66,22,Medium,0.65,Temperate,5
+996,62,22,High,0.85,Temperate,5
+997,61,22,High,0.85,Temperate,5
+998,67,22,Medium,0.65,Temperate,5
+999,65,22,High,0.85,Temperate,5
+1000,70,22,High,0.85,Temperate,5
+1001,60,22,Medium,0.65,Temperate,5
+1002,68,22,Low,0.45,Temperate,5
+1003,63,22,High,0.85,Temperate,5
+1004,71,22,High,0.85,Temperate,5
+1005,69,22,High,0.85,Temperate,5
+1006,2,23,High,0.85,Tropical,3
+1007,30,23,Medium,0.65,Tropical,3
+1008,26,23,High,0.85,Tropical,3
+1009,11,23,High,0.85,Tropical,3
+1010,3,23,High,0.85,Tropical,3
+1011,8,23,Medium,0.65,Tropical,3
+1012,7,23,High,0.85,Tropical,3
+1013,18,23,Medium,0.65,Tropical,3
+1014,20,23,High,0.85,Tropical,3
+1015,34,23,Low,0.45,Tropical,3
+1016,92,23,High,0.85,Tropical,3
+1017,90,23,Medium,0.65,Tropical,3
+1018,88,23,Low,0.45,Tropical,3
+1019,91,23,High,0.85,Tropical,3
+1020,93,23,Medium,0.65,Tropical,3
+1021,89,23,Low,0.45,Tropical,3
+1022,87,23,Low,0.45,Tropical,3
+1023,94,23,High,0.85,Tropical,3
+1024,242,23,Medium,0.65,Tropical,3
+1025,247,23,Low,0.45,Tropical,3
+1026,202,23,Medium,0.65,Tropical,3
+1027,238,23,Medium,0.65,Tropical,3
+1028,204,23,Low,0.45,Tropical,3
+1029,268,23,Medium,0.65,Tropical,3
+1030,257,23,High,0.85,Tropical,3
+1031,267,23,Medium,0.65,Tropical,3
+1032,243,23,Low,0.45,Tropical,3
+1033,445,23,Low,0.45,Tropical,3
+1034,485,23,Medium,0.65,Tropical,3
+1035,533,23,High,0.85,Tropical,3
+1036,450,23,High,0.85,Tropical,3
+1037,546,23,Low,0.45,Tropical,3
+1038,550,23,Medium,0.65,Tropical,3
+1039,488,23,Medium,0.65,Tropical,3
+1040,440,23,Medium,0.65,Tropical,3
+1041,484,23,Medium,0.65,Tropical,3
+1042,511,23,Medium,0.65,Tropical,3
+1043,531,23,High,0.85,Tropical,3
+1044,537,23,High,0.85,Tropical,3
+1045,524,23,Medium,0.65,Tropical,3
+1046,327,23,High,0.85,Tropical,3
+1047,275,23,Medium,0.65,Tropical,3
+1048,314,23,Medium,0.65,Tropical,3
+1049,304,23,Medium,0.65,Tropical,3
+1050,281,23,High,0.85,Tropical,3
+1051,135,23,High,0.85,Tropical,3
+1052,276,23,High,0.85,Tropical,3
+1053,301,23,High,0.85,Tropical,3
+1054,278,23,High,0.85,Tropical,3
+1055,7,24,High,0.85,Tropical,2
+1056,4,24,Medium,0.65,Tropical,2
+1057,6,24,Low,0.45,Tropical,2
+1058,21,24,Medium,0.65,Tropical,2
+1059,29,24,Low,0.45,Tropical,2
+1060,30,24,High,0.85,Tropical,2
+1061,10,24,High,0.85,Tropical,2
+1062,12,24,Medium,0.65,Tropical,2
+1063,73,24,Medium,0.65,Tropical,2
+1064,80,24,Low,0.45,Tropical,2
+1065,78,24,Medium,0.65,Tropical,2
+1066,81,24,High,0.85,Tropical,2
+1067,86,24,High,0.85,Tropical,2
+1068,72,24,Low,0.45,Tropical,2
+1069,82,24,High,0.85,Tropical,2
+1070,84,24,High,0.85,Tropical,2
+1071,51,24,High,0.85,Tropical,2
+1072,45,24,Low,0.45,Tropical,2
+1073,36,24,Low,0.45,Tropical,2
+1074,44,24,Low,0.45,Tropical,2
+1075,53,24,Medium,0.65,Tropical,2
+1076,48,24,High,0.85,Tropical,2
+1077,37,24,Low,0.45,Tropical,2
+1078,49,24,Medium,0.65,Tropical,2
+1079,41,24,High,0.85,Tropical,2
+1080,38,24,Medium,0.65,Tropical,2
+1081,47,24,High,0.85,Tropical,2
+1082,56,24,Medium,0.65,Tropical,2
+1083,39,24,Low,0.45,Tropical,2
+1084,40,24,High,0.85,Tropical,2
+1085,54,24,Low,0.45,Tropical,2
+1086,52,24,Low,0.45,Tropical,2
+1087,29,25,High,0.85,Subtropical,1
+1088,9,25,Medium,0.65,Subtropical,1
+1089,18,25,Low,0.45,Subtropical,1
+1090,11,25,Low,0.45,Subtropical,1
+1091,17,25,High,0.85,Subtropical,1
+1092,22,25,High,0.85,Subtropical,1
+1093,35,25,Medium,0.65,Subtropical,1
+1094,24,25,High,0.85,Subtropical,1
+1095,28,25,Medium,0.65,Subtropical,1
+1096,3,25,High,0.85,Subtropical,1
+1097,42,25,Medium,0.65,Subtropical,1
+1098,46,25,High,0.85,Subtropical,1
+1099,41,25,Medium,0.65,Subtropical,1
+1100,49,25,Low,0.45,Subtropical,1
+1101,58,25,High,0.85,Subtropical,1
+1102,51,25,Low,0.45,Subtropical,1
+1103,44,25,Medium,0.65,Subtropical,1
+1104,48,25,Low,0.45,Subtropical,1
+1105,47,25,High,0.85,Subtropical,1
+1106,37,25,High,0.85,Subtropical,1
+1107,121,25,Medium,0.65,Subtropical,1
+1108,147,25,Medium,0.65,Subtropical,1
+1109,118,25,Medium,0.65,Subtropical,1
+1110,115,25,Medium,0.65,Subtropical,1
+1111,130,25,Low,0.45,Subtropical,1
+1112,182,25,Medium,0.65,Subtropical,1
+1113,174,25,High,0.85,Subtropical,1
+1114,177,25,High,0.85,Subtropical,1
+1115,157,25,Low,0.45,Subtropical,1
+1116,111,25,Medium,0.65,Subtropical,1
+1117,97,25,Low,0.45,Subtropical,1
+1118,110,25,Medium,0.65,Subtropical,1
+1119,117,25,High,0.85,Subtropical,1
+1120,152,25,Medium,0.65,Subtropical,1
+1121,180,25,High,0.85,Subtropical,1
+1122,71,25,High,0.85,Subtropical,1
+1123,61,25,High,0.85,Subtropical,1
+1124,62,25,Medium,0.65,Subtropical,1
+1125,69,25,Medium,0.65,Subtropical,1
+1126,68,25,High,0.85,Subtropical,1
+1127,64,25,Medium,0.65,Subtropical,1
+1128,59,25,High,0.85,Subtropical,1
+1129,63,25,Low,0.45,Subtropical,1
+1130,67,25,High,0.85,Subtropical,1
+1131,66,25,Low,0.45,Subtropical,1
+1132,65,25,Medium,0.65,Subtropical,1
+1133,60,25,High,0.85,Subtropical,1
+1134,70,25,Medium,0.65,Subtropical,1
+1135,16,26,Low,0.45,Sub-tropical,1
+1136,11,26,Low,0.45,Sub-tropical,1
+1137,35,26,High,0.85,Sub-tropical,1
+1138,19,26,Medium,0.65,Sub-tropical,1
+1139,22,26,Medium,0.65,Sub-tropical,1
+1140,2,26,Medium,0.65,Sub-tropical,1
+1141,12,26,Medium,0.65,Sub-tropical,1
+1142,7,26,High,0.85,Sub-tropical,1
+1143,3,26,Low,0.45,Sub-tropical,1
+1144,32,26,High,0.85,Sub-tropical,1
+1145,24,26,Medium,0.65,Sub-tropical,1
+1146,31,26,High,0.85,Sub-tropical,1
+1147,6,26,Medium,0.65,Sub-tropical,1
+1148,17,26,High,0.85,Sub-tropical,1
+1149,87,26,Medium,0.65,Sub-tropical,1
+1150,88,26,Medium,0.65,Sub-tropical,1
+1151,90,26,Medium,0.65,Sub-tropical,1
+1152,94,26,Medium,0.65,Sub-tropical,1
+1153,91,26,Medium,0.65,Sub-tropical,1
+1154,89,26,Low,0.45,Sub-tropical,1
+1155,92,26,Medium,0.65,Sub-tropical,1
+1156,93,26,High,0.85,Sub-tropical,1
+1157,111,26,Low,0.45,Sub-tropical,1
+1158,170,26,High,0.85,Sub-tropical,1
+1159,95,26,Medium,0.65,Sub-tropical,1
+1160,157,26,High,0.85,Sub-tropical,1
+1161,175,26,Medium,0.65,Sub-tropical,1
+1162,99,26,High,0.85,Sub-tropical,1
+1163,185,26,Medium,0.65,Sub-tropical,1
+1164,146,26,Low,0.45,Sub-tropical,1
+1165,21,27,High,0.85,Temperate,15
+1166,17,27,Medium,0.65,Temperate,15
+1167,6,27,Low,0.45,Temperate,15
+1168,28,27,Low,0.45,Temperate,15
+1169,32,27,High,0.85,Temperate,15
+1170,3,27,Medium,0.65,Temperate,15
+1171,2,27,Medium,0.65,Temperate,15
+1172,8,27,Low,0.45,Temperate,15
+1173,27,27,High,0.85,Temperate,15
+1174,35,27,Medium,0.65,Temperate,15
+1175,48,27,Medium,0.65,Temperate,15
+1176,55,27,High,0.85,Temperate,15
+1177,52,27,Medium,0.65,Temperate,15
+1178,49,27,Low,0.45,Temperate,15
+1179,56,27,High,0.85,Temperate,15
+1180,46,27,High,0.85,Temperate,15
+1181,38,27,Low,0.45,Temperate,15
+1182,54,27,Medium,0.65,Temperate,15
+1183,53,27,High,0.85,Temperate,15
+1184,136,27,Medium,0.65,Temperate,15
+1185,127,27,Medium,0.65,Temperate,15
+1186,165,27,Low,0.45,Temperate,15
+1187,146,27,Low,0.45,Temperate,15
+1188,108,27,High,0.85,Temperate,15
+1189,272,27,Medium,0.65,Temperate,15
+1190,130,27,Medium,0.65,Temperate,15
+1191,121,27,Low,0.45,Temperate,15
+1192,115,27,High,0.85,Temperate,15
+1193,139,27,High,0.85,Temperate,15
+1194,147,27,Medium,0.65,Temperate,15
+1195,269,27,Medium,0.65,Temperate,15
+1196,61,27,Low,0.45,Temperate,15
+1197,71,27,Low,0.45,Temperate,15
+1198,59,27,High,0.85,Temperate,15
+1199,69,27,High,0.85,Temperate,15
+1200,67,27,Medium,0.65,Temperate,15
+1201,64,27,Medium,0.65,Temperate,15
+1202,63,27,Medium,0.65,Temperate,15
+1203,60,27,Medium,0.65,Temperate,15
+1204,10,28,High,0.85,Tropical,8
+1205,20,28,High,0.85,Tropical,8
+1206,23,28,High,0.85,Tropical,8
+1207,30,28,Medium,0.65,Tropical,8
+1208,35,28,Medium,0.65,Tropical,8
+1209,26,28,High,0.85,Tropical,8
+1210,24,28,Medium,0.65,Tropical,8
+1211,15,28,High,0.85,Tropical,8
+1212,14,28,High,0.85,Tropical,8
+1213,9,28,Medium,0.65,Tropical,8
+1214,80,28,High,0.85,Tropical,8
+1215,76,28,Low,0.45,Tropical,8
+1216,79,28,Medium,0.65,Tropical,8
+1217,81,28,Medium,0.65,Tropical,8
+1218,82,28,Medium,0.65,Tropical,8
+1219,84,28,Low,0.45,Tropical,8
+1220,73,28,High,0.85,Tropical,8
+1221,86,28,High,0.85,Tropical,8
+1222,78,28,High,0.85,Tropical,8
+1223,85,28,High,0.85,Tropical,8
+1224,75,28,High,0.85,Tropical,8
+1225,131,28,High,0.85,Tropical,8
+1226,132,28,Medium,0.65,Tropical,8
+1227,111,28,Medium,0.65,Tropical,8
+1228,103,28,High,0.85,Tropical,8
+1229,112,28,High,0.85,Tropical,8
+1230,121,28,Low,0.45,Tropical,8
+1231,107,28,Medium,0.65,Tropical,8
+1232,273,28,Medium,0.65,Tropical,8
+1233,136,28,High,0.85,Tropical,8
+1234,120,28,High,0.85,Tropical,8
+1235,163,28,Medium,0.65,Tropical,8
+1236,162,28,High,0.85,Tropical,8
+1237,102,28,Medium,0.65,Tropical,8
+1238,119,28,Low,0.45,Tropical,8
+1239,274,28,High,0.85,Tropical,8
+1240,97,28,Medium,0.65,Tropical,8
+1241,195,28,Medium,0.65,Tropical,8
+1242,211,28,Medium,0.65,Tropical,8
+1243,212,28,High,0.85,Tropical,8
+1244,236,28,Low,0.45,Tropical,8
+1245,198,28,Low,0.45,Tropical,8
+1246,202,28,Low,0.45,Tropical,8
+1247,239,28,Low,0.45,Tropical,8
+1248,256,28,Medium,0.65,Tropical,8
+1249,223,28,High,0.85,Tropical,8
+1250,196,28,High,0.85,Tropical,8
+1251,154,28,High,0.85,Tropical,8
+1252,250,28,High,0.85,Tropical,8
+1253,234,28,High,0.85,Tropical,8
+1254,268,28,Medium,0.65,Tropical,8
+1255,262,28,Medium,0.65,Tropical,8
+1256,210,28,Medium,0.65,Tropical,8
+1257,244,28,Low,0.45,Tropical,8
+1258,217,28,High,0.85,Tropical,8
+1259,16,29,High,0.85,Semi-arid,1
+1260,33,29,Medium,0.65,Semi-arid,1
+1261,30,29,Low,0.45,Semi-arid,1
+1262,15,29,Medium,0.65,Semi-arid,1
+1263,11,29,High,0.85,Semi-arid,1
+1264,10,29,Medium,0.65,Semi-arid,1
+1265,3,29,Medium,0.65,Semi-arid,1
+1266,34,29,Low,0.45,Semi-arid,1
+1267,17,29,Medium,0.65,Semi-arid,1
+1268,29,29,Medium,0.65,Semi-arid,1
+1269,28,29,High,0.85,Semi-arid,1
+1270,13,29,Medium,0.65,Semi-arid,1
+1271,26,29,Low,0.45,Semi-arid,1
+1272,4,29,High,0.85,Semi-arid,1
+1273,32,29,Medium,0.65,Semi-arid,1
+1274,22,29,Low,0.45,Semi-arid,1
+1275,24,29,Low,0.45,Semi-arid,1
+1276,41,29,Medium,0.65,Semi-arid,1
+1277,57,29,High,0.85,Semi-arid,1
+1278,45,29,Medium,0.65,Semi-arid,1
+1279,54,29,Medium,0.65,Semi-arid,1
+1280,36,29,Medium,0.65,Semi-arid,1
+1281,40,29,High,0.85,Semi-arid,1
+1282,39,29,Low,0.45,Semi-arid,1
+1283,47,29,Low,0.45,Semi-arid,1
+1284,48,29,Medium,0.65,Semi-arid,1
+1285,46,29,Medium,0.65,Semi-arid,1
+1286,38,29,Medium,0.65,Semi-arid,1
+1287,50,29,High,0.85,Semi-arid,1
+1288,37,29,High,0.85,Semi-arid,1
+1289,146,29,High,0.85,Semi-arid,1
+1290,144,29,High,0.85,Semi-arid,1
+1291,177,29,Medium,0.65,Semi-arid,1
+1292,130,29,Medium,0.65,Semi-arid,1
+1293,185,29,Low,0.45,Semi-arid,1
+1294,149,29,Medium,0.65,Semi-arid,1
+1295,141,29,High,0.85,Semi-arid,1
+1296,270,29,Medium,0.65,Semi-arid,1
+1297,153,29,High,0.85,Semi-arid,1
+1298,129,29,Medium,0.65,Semi-arid,1
+1299,116,29,Medium,0.65,Semi-arid,1
+1300,121,29,Low,0.45,Semi-arid,1
+1301,148,29,High,0.85,Semi-arid,1
+1302,186,29,Medium,0.65,Semi-arid,1
+1303,110,29,High,0.85,Semi-arid,1
+1304,138,29,Medium,0.65,Semi-arid,1
+1305,157,29,High,0.85,Semi-arid,1
+1306,62,29,High,0.85,Semi-arid,1
+1307,61,29,Low,0.45,Semi-arid,1
+1308,60,29,Medium,0.65,Semi-arid,1
+1309,70,29,High,0.85,Semi-arid,1
+1310,69,29,Low,0.45,Semi-arid,1
+1311,67,29,High,0.85,Semi-arid,1
+1312,66,29,Low,0.45,Semi-arid,1
+1313,71,29,High,0.85,Semi-arid,1
+1314,63,29,High,0.85,Semi-arid,1
+1315,68,29,High,0.85,Semi-arid,1
+1316,65,29,Medium,0.65,Semi-arid,1
+1317,15,30,Medium,0.65,Temperate,15
+1318,35,30,Low,0.45,Temperate,15
+1319,31,30,High,0.85,Temperate,15
+1320,3,30,High,0.85,Temperate,15
+1321,2,30,Medium,0.65,Temperate,15
+1322,23,30,Medium,0.65,Temperate,15
+1323,33,30,High,0.85,Temperate,15
+1324,7,30,Medium,0.65,Temperate,15
+1325,13,30,Low,0.45,Temperate,15
+1326,18,30,Low,0.45,Temperate,15
+1327,34,30,Medium,0.65,Temperate,15
+1328,24,30,Medium,0.65,Temperate,15
+1329,16,30,Medium,0.65,Temperate,15
+1330,9,30,High,0.85,Temperate,15
+1331,26,30,Medium,0.65,Temperate,15
+1332,22,30,Medium,0.65,Temperate,15
+1333,25,30,High,0.85,Temperate,15
+1334,10,30,Medium,0.65,Temperate,15
+1335,39,30,Low,0.45,Temperate,15
+1336,46,30,Medium,0.65,Temperate,15
+1337,57,30,High,0.85,Temperate,15
+1338,37,30,High,0.85,Temperate,15
+1339,41,30,High,0.85,Temperate,15
+1340,44,30,High,0.85,Temperate,15
+1341,45,30,High,0.85,Temperate,15
+1342,50,30,Medium,0.65,Temperate,15
+1343,43,30,High,0.85,Temperate,15
+1344,49,30,Low,0.45,Temperate,15
+1345,47,30,Medium,0.65,Temperate,15
+1346,51,30,High,0.85,Temperate,15
+1347,56,30,High,0.85,Temperate,15
+1348,48,30,High,0.85,Temperate,15
+1349,38,30,Medium,0.65,Temperate,15
+1350,54,30,High,0.85,Temperate,15
+1351,165,30,Medium,0.65,Temperate,15
+1352,158,30,Low,0.45,Temperate,15
+1353,112,30,Low,0.45,Temperate,15
+1354,110,30,High,0.85,Temperate,15
+1355,160,30,High,0.85,Temperate,15
+1356,102,30,Medium,0.65,Temperate,15
+1357,115,30,Medium,0.65,Temperate,15
+1358,161,30,Medium,0.65,Temperate,15
+1359,127,30,Medium,0.65,Temperate,15
+1360,171,30,High,0.85,Temperate,15
+1361,132,30,High,0.85,Temperate,15
+1362,137,30,Medium,0.65,Temperate,15
+1363,180,30,Medium,0.65,Temperate,15
+1364,129,30,High,0.85,Temperate,15
+1365,144,30,Low,0.45,Temperate,15
+1366,101,30,Low,0.45,Temperate,15
+1367,272,30,Medium,0.65,Temperate,15
+1368,59,30,High,0.85,Temperate,15
+1369,64,30,High,0.85,Temperate,15
+1370,60,30,Medium,0.65,Temperate,15
+1371,67,30,Low,0.45,Temperate,15
+1372,70,30,Low,0.45,Temperate,15
+1373,65,30,High,0.85,Temperate,15
+1374,62,30,High,0.85,Temperate,15
+1375,61,30,Medium,0.65,Temperate,15
+1376,71,30,Medium,0.65,Temperate,15
+1377,63,30,High,0.85,Temperate,15
+1378,68,30,Low,0.45,Temperate,15
+1379,66,30,Medium,0.65,Temperate,15
+1380,69,30,Medium,0.65,Temperate,15
+1381,33,31,Medium,0.65,Cold Arid,4
+1382,27,31,Medium,0.65,Cold Arid,4
+1383,10,31,High,0.85,Cold Arid,4
+1384,17,31,Low,0.45,Cold Arid,4
+1385,1,31,High,0.85,Cold Arid,4
+1386,16,31,Low,0.45,Cold Arid,4
+1387,20,31,High,0.85,Cold Arid,4
+1388,13,31,Medium,0.65,Cold Arid,4
+1389,8,31,Low,0.45,Cold Arid,4
+1390,29,31,Medium,0.65,Cold Arid,4
+1391,31,31,High,0.85,Cold Arid,4
+1392,52,31,Low,0.45,Cold Arid,4
+1393,47,31,Medium,0.65,Cold Arid,4
+1394,58,31,High,0.85,Cold Arid,4
+1395,43,31,Low,0.45,Cold Arid,4
+1396,57,31,Low,0.45,Cold Arid,4
+1397,56,31,High,0.85,Cold Arid,4
+1398,42,31,High,0.85,Cold Arid,4
+1399,45,31,High,0.85,Cold Arid,4
+1400,39,31,Medium,0.65,Cold Arid,4
+1401,51,31,Medium,0.65,Cold Arid,4
+1402,152,31,Medium,0.65,Cold Arid,4
+1403,153,31,High,0.85,Cold Arid,4
+1404,96,31,Medium,0.65,Cold Arid,4
+1405,164,31,High,0.85,Cold Arid,4
+1406,124,31,Medium,0.65,Cold Arid,4
+1407,127,31,High,0.85,Cold Arid,4
+1408,171,31,Low,0.45,Cold Arid,4
+1409,111,31,High,0.85,Cold Arid,4
+1410,112,31,High,0.85,Cold Arid,4
+1411,188,31,Medium,0.65,Cold Arid,4
+1412,134,31,Medium,0.65,Cold Arid,4
+1413,100,31,Low,0.45,Cold Arid,4
+1414,140,31,Low,0.45,Cold Arid,4
+1415,63,31,Medium,0.65,Cold Arid,4
+1416,62,31,High,0.85,Cold Arid,4
+1417,66,31,High,0.85,Cold Arid,4
+1418,60,31,Medium,0.65,Cold Arid,4
+1419,64,31,High,0.85,Cold Arid,4
+1420,70,31,High,0.85,Cold Arid,4
+1421,71,31,High,0.85,Cold Arid,4
+1422,67,31,Medium,0.65,Cold Arid,4
+1423,69,31,Medium,0.65,Cold Arid,4
+1424,61,31,High,0.85,Cold Arid,4
+1425,65,31,Medium,0.65,Cold Arid,4
+1426,68,31,Medium,0.65,Cold Arid,4
+1427,8,32,Medium,0.65,Semi-arid,1
+1428,35,32,Low,0.45,Semi-arid,1
+1429,18,32,High,0.85,Semi-arid,1
+1430,6,32,Low,0.45,Semi-arid,1
+1431,11,32,Medium,0.65,Semi-arid,1
+1432,9,32,High,0.85,Semi-arid,1
+1433,22,32,High,0.85,Semi-arid,1
+1434,32,32,High,0.85,Semi-arid,1
+1435,10,32,Medium,0.65,Semi-arid,1
+1436,31,32,Low,0.45,Semi-arid,1
+1437,5,32,High,0.85,Semi-arid,1
+1438,20,32,Medium,0.65,Semi-arid,1
+1439,17,32,High,0.85,Semi-arid,1
+1440,13,32,Medium,0.65,Semi-arid,1
+1441,25,32,High,0.85,Semi-arid,1
+1442,14,32,Medium,0.65,Semi-arid,1
+1443,33,32,High,0.85,Semi-arid,1
+1444,28,32,High,0.85,Semi-arid,1
+1445,54,32,Medium,0.65,Semi-arid,1
+1446,57,32,Medium,0.65,Semi-arid,1
+1447,48,32,Low,0.45,Semi-arid,1
+1448,56,32,Medium,0.65,Semi-arid,1
+1449,45,32,High,0.85,Semi-arid,1
+1450,44,32,Medium,0.65,Semi-arid,1
+1451,39,32,Medium,0.65,Semi-arid,1
+1452,55,32,Medium,0.65,Semi-arid,1
+1453,53,32,Medium,0.65,Semi-arid,1
+1454,43,32,Low,0.45,Semi-arid,1
+1455,46,32,Medium,0.65,Semi-arid,1
+1456,38,32,High,0.85,Semi-arid,1
+1457,51,32,Medium,0.65,Semi-arid,1
+1458,50,32,High,0.85,Semi-arid,1
+1459,184,32,High,0.85,Semi-arid,1
+1460,156,32,High,0.85,Semi-arid,1
+1461,160,32,Medium,0.65,Semi-arid,1
+1462,161,32,Low,0.45,Semi-arid,1
+1463,145,32,High,0.85,Semi-arid,1
+1464,180,32,Medium,0.65,Semi-arid,1
+1465,127,32,Low,0.45,Semi-arid,1
+1466,114,32,Medium,0.65,Semi-arid,1
+1467,116,32,Medium,0.65,Semi-arid,1
+1468,68,32,Medium,0.65,Semi-arid,1
+1469,71,32,High,0.85,Semi-arid,1
+1470,70,32,Medium,0.65,Semi-arid,1
+1471,59,32,Medium,0.65,Semi-arid,1
+1472,64,32,Medium,0.65,Semi-arid,1
+1473,69,32,Medium,0.65,Semi-arid,1
+1474,67,32,High,0.85,Semi-arid,1
+1475,63,32,High,0.85,Semi-arid,1
+1476,61,32,Low,0.45,Semi-arid,1
+1477,27,33,High,0.85,Tropical,3
+1478,34,33,Low,0.45,Tropical,3
+1479,32,33,High,0.85,Tropical,3
+1480,13,33,Medium,0.65,Tropical,3
+1481,4,33,Medium,0.65,Tropical,3
+1482,33,33,Low,0.45,Tropical,3
+1483,1,33,Medium,0.65,Tropical,3
+1484,7,33,Medium,0.65,Tropical,3
+1485,3,33,Medium,0.65,Tropical,3
+1486,24,33,Medium,0.65,Tropical,3
+1487,15,33,Medium,0.65,Tropical,3
+1488,6,33,High,0.85,Tropical,3
+1489,12,33,Medium,0.65,Tropical,3
+1490,23,33,Low,0.45,Tropical,3
+1491,10,33,Low,0.45,Tropical,3
+1492,19,33,High,0.85,Tropical,3
+1493,57,33,Medium,0.65,Tropical,3
+1494,53,33,High,0.85,Tropical,3
+1495,37,33,Medium,0.65,Tropical,3
+1496,49,33,High,0.85,Tropical,3
+1497,44,33,High,0.85,Tropical,3
+1498,43,33,Medium,0.65,Tropical,3
+1499,38,33,Medium,0.65,Tropical,3
+1500,51,33,High,0.85,Tropical,3
+1501,42,33,High,0.85,Tropical,3
+1502,39,33,Medium,0.65,Tropical,3
+1503,47,33,High,0.85,Tropical,3
+1504,40,33,High,0.85,Tropical,3
+1505,48,33,High,0.85,Tropical,3
+1506,54,33,Low,0.45,Tropical,3
+1507,50,33,High,0.85,Tropical,3
+1508,46,33,Low,0.45,Tropical,3
+1509,55,33,Medium,0.65,Tropical,3
+1510,108,33,High,0.85,Tropical,3
+1511,270,33,Low,0.45,Tropical,3
+1512,185,33,Medium,0.65,Tropical,3
+1513,149,33,Medium,0.65,Tropical,3
+1514,184,33,Medium,0.65,Tropical,3
+1515,146,33,Medium,0.65,Tropical,3
+1516,116,33,Medium,0.65,Tropical,3
+1517,177,33,Medium,0.65,Tropical,3
+1518,176,33,Medium,0.65,Tropical,3
+1519,160,33,Low,0.45,Tropical,3
+1520,181,33,High,0.85,Tropical,3
+1521,71,33,Medium,0.65,Tropical,3
+1522,66,33,Medium,0.65,Tropical,3
+1523,69,33,Medium,0.65,Tropical,3
+1524,68,33,High,0.85,Tropical,3
+1525,62,33,High,0.85,Tropical,3
+1526,67,33,High,0.85,Tropical,3
+1527,61,33,Low,0.45,Tropical,3
+1528,63,33,High,0.85,Tropical,3
+1529,60,33,High,0.85,Tropical,3
+1530,59,33,Medium,0.65,Tropical,3
+1531,70,33,Medium,0.65,Tropical,3
+1532,64,33,High,0.85,Tropical,3
+1533,65,33,Medium,0.65,Tropical,3
+1534,5,34,High,0.85,Tropical,12
+1535,14,34,High,0.85,Tropical,12
+1536,18,34,High,0.85,Tropical,12
+1537,29,34,Low,0.45,Tropical,12
+1538,27,34,Medium,0.65,Tropical,12
+1539,3,34,High,0.85,Tropical,12
+1540,6,34,High,0.85,Tropical,12
+1541,21,34,Medium,0.65,Tropical,12
+1542,33,34,Medium,0.65,Tropical,12
+1543,16,34,Medium,0.65,Tropical,12
+1544,13,34,High,0.85,Tropical,12
+1545,22,34,Medium,0.65,Tropical,12
+1546,12,34,Low,0.45,Tropical,12
+1547,34,34,Medium,0.65,Tropical,12
+1548,43,34,Medium,0.65,Tropical,12
+1549,40,34,Medium,0.65,Tropical,12
+1550,44,34,Medium,0.65,Tropical,12
+1551,38,34,Medium,0.65,Tropical,12
+1552,42,34,High,0.85,Tropical,12
+1553,50,34,Low,0.45,Tropical,12
+1554,55,34,High,0.85,Tropical,12
+1555,45,34,Medium,0.65,Tropical,12
+1556,54,34,High,0.85,Tropical,12
+1557,51,34,Low,0.45,Tropical,12
+1558,48,34,High,0.85,Tropical,12
+1559,131,34,High,0.85,Tropical,12
+1560,136,34,High,0.85,Tropical,12
+1561,100,34,Medium,0.65,Tropical,12
+1562,162,34,High,0.85,Tropical,12
+1563,130,34,Medium,0.65,Tropical,12
+1564,126,34,High,0.85,Tropical,12
+1565,139,34,High,0.85,Tropical,12
+1566,175,34,High,0.85,Tropical,12
+1567,98,34,Low,0.45,Tropical,12
+1568,172,34,High,0.85,Tropical,12
+1569,156,34,High,0.85,Tropical,12
+1570,166,34,High,0.85,Tropical,12
+1571,63,34,High,0.85,Tropical,12
+1572,64,34,High,0.85,Tropical,12
+1573,60,34,Low,0.45,Tropical,12
+1574,66,34,High,0.85,Tropical,12
+1575,70,34,Medium,0.65,Tropical,12
+1576,61,34,High,0.85,Tropical,12
+1577,65,34,Low,0.45,Tropical,12
+1578,67,34,Medium,0.65,Tropical,12
+1579,69,34,Medium,0.65,Tropical,12
+1580,71,34,Medium,0.65,Tropical,12
+1581,68,34,Low,0.45,Tropical,12
+1582,19,35,High,0.85,Tropical,9
+1583,10,35,High,0.85,Tropical,9
+1584,11,35,High,0.85,Tropical,9
+1585,13,35,High,0.85,Tropical,9
+1586,22,35,Medium,0.65,Tropical,9
+1587,27,35,High,0.85,Tropical,9
+1588,28,35,Low,0.45,Tropical,9
+1589,7,35,Medium,0.65,Tropical,9
+1590,17,35,Medium,0.65,Tropical,9
+1591,33,35,Medium,0.65,Tropical,9
+1592,35,35,Low,0.45,Tropical,9
+1593,14,35,Medium,0.65,Tropical,9
+1594,15,35,Medium,0.65,Tropical,9
+1595,31,35,High,0.85,Tropical,9
+1596,34,35,Medium,0.65,Tropical,9
+1597,12,35,Medium,0.65,Tropical,9
+1598,36,35,High,0.85,Tropical,9
+1599,55,35,High,0.85,Tropical,9
+1600,54,35,Medium,0.65,Tropical,9
+1601,49,35,High,0.85,Tropical,9
+1602,51,35,Medium,0.65,Tropical,9
+1603,44,35,Low,0.45,Tropical,9
+1604,50,35,Medium,0.65,Tropical,9
+1605,37,35,High,0.85,Tropical,9
+1606,43,35,Medium,0.65,Tropical,9
+1607,42,35,Medium,0.65,Tropical,9
+1608,39,35,High,0.85,Tropical,9
+1609,40,35,Low,0.45,Tropical,9
+1610,47,35,Medium,0.65,Tropical,9
+1611,53,35,Medium,0.65,Tropical,9
+1612,46,35,High,0.85,Tropical,9
+1613,38,35,Medium,0.65,Tropical,9
+1614,58,35,Low,0.45,Tropical,9
+1615,45,35,Low,0.45,Tropical,9
+1616,183,35,High,0.85,Tropical,9
+1617,181,35,Low,0.45,Tropical,9
+1618,118,35,Low,0.45,Tropical,9
+1619,156,35,Medium,0.65,Tropical,9
+1620,113,35,High,0.85,Tropical,9
+1621,117,35,High,0.85,Tropical,9
+1622,115,35,High,0.85,Tropical,9
+1623,110,35,Medium,0.65,Tropical,9
+1624,272,35,Low,0.45,Tropical,9
+1625,124,35,High,0.85,Tropical,9
+1626,145,35,High,0.85,Tropical,9
+1627,69,35,Medium,0.65,Tropical,9
+1628,64,35,Medium,0.65,Tropical,9
+1629,66,35,Low,0.45,Tropical,9
+1630,67,35,Low,0.45,Tropical,9
+1631,59,35,Medium,0.65,Tropical,9
+1632,68,35,Medium,0.65,Tropical,9
+1633,61,35,Medium,0.65,Tropical,9
+1634,60,35,Medium,0.65,Tropical,9
+1635,62,35,Medium,0.65,Tropical,9
+1636,65,35,Low,0.45,Tropical,9
+1637,70,35,Low,0.45,Tropical,9
+1638,71,35,Medium,0.65,Tropical,9
+1639,13,36,High,0.85,Tropical,6
+1640,34,36,High,0.85,Tropical,6
+1641,22,36,Low,0.45,Tropical,6
+1642,1,36,High,0.85,Tropical,6
+1643,12,36,Medium,0.65,Tropical,6
+1644,26,36,Medium,0.65,Tropical,6
+1645,29,36,High,0.85,Tropical,6
+1646,32,36,Low,0.45,Tropical,6
+1647,24,36,Medium,0.65,Tropical,6
+1648,15,36,Low,0.45,Tropical,6
+1649,35,36,Low,0.45,Tropical,6
+1650,25,36,Low,0.45,Tropical,6
+1651,17,36,Medium,0.65,Tropical,6
+1652,9,36,High,0.85,Tropical,6
+1653,39,36,Low,0.45,Tropical,6
+1654,55,36,Medium,0.65,Tropical,6
+1655,47,36,Low,0.45,Tropical,6
+1656,56,36,Medium,0.65,Tropical,6
+1657,53,36,High,0.85,Tropical,6
+1658,44,36,High,0.85,Tropical,6
+1659,49,36,Low,0.45,Tropical,6
+1660,57,36,Medium,0.65,Tropical,6
+1661,48,36,Low,0.45,Tropical,6
+1662,46,36,Medium,0.65,Tropical,6
+1663,40,36,High,0.85,Tropical,6
+1664,52,36,High,0.85,Tropical,6
+1665,50,36,High,0.85,Tropical,6
+1666,42,36,Low,0.45,Tropical,6
+1667,45,36,High,0.85,Tropical,6
+1668,191,36,Low,0.45,Tropical,6
+1669,183,36,Low,0.45,Tropical,6
+1670,98,36,High,0.85,Tropical,6
+1671,128,36,Medium,0.65,Tropical,6
+1672,112,36,High,0.85,Tropical,6
+1673,193,36,High,0.85,Tropical,6
+1674,143,36,Medium,0.65,Tropical,6
+1675,123,36,High,0.85,Tropical,6
+1676,187,36,Low,0.45,Tropical,6
+1677,106,36,Low,0.45,Tropical,6
+1678,131,36,Low,0.45,Tropical,6
+1679,161,36,Medium,0.65,Tropical,6
+1680,118,36,Low,0.45,Tropical,6
+1681,184,36,Low,0.45,Tropical,6
+1682,102,36,Low,0.45,Tropical,6
+1683,119,36,Low,0.45,Tropical,6
+1684,62,36,High,0.85,Tropical,6
+1685,66,36,Medium,0.65,Tropical,6
+1686,61,36,High,0.85,Tropical,6
+1687,68,36,High,0.85,Tropical,6
+1688,65,36,High,0.85,Tropical,6
+1689,59,36,Low,0.45,Tropical,6
+1690,69,36,High,0.85,Tropical,6
+1691,64,36,High,0.85,Tropical,6
+1692,3,37,Medium,0.65,Tropical,6
+1693,7,37,High,0.85,Tropical,6
+1694,22,37,Medium,0.65,Tropical,6
+1695,18,37,Low,0.45,Tropical,6
+1696,1,37,Medium,0.65,Tropical,6
+1697,33,37,Low,0.45,Tropical,6
+1698,2,37,High,0.85,Tropical,6
+1699,31,37,Medium,0.65,Tropical,6
+1700,35,37,High,0.85,Tropical,6
+1701,42,37,High,0.85,Tropical,6
+1702,40,37,High,0.85,Tropical,6
+1703,47,37,Medium,0.65,Tropical,6
+1704,45,37,High,0.85,Tropical,6
+1705,38,37,Low,0.45,Tropical,6
+1706,51,37,High,0.85,Tropical,6
+1707,36,37,Medium,0.65,Tropical,6
+1708,46,37,Low,0.45,Tropical,6
+1709,54,37,High,0.85,Tropical,6
+1710,53,37,High,0.85,Tropical,6
+1711,57,37,Medium,0.65,Tropical,6
+1712,56,37,High,0.85,Tropical,6
+1713,48,37,Low,0.45,Tropical,6
+1714,58,37,High,0.85,Tropical,6
+1715,50,37,High,0.85,Tropical,6
+1716,149,37,High,0.85,Tropical,6
+1717,123,37,Medium,0.65,Tropical,6
+1718,160,37,High,0.85,Tropical,6
+1719,269,37,High,0.85,Tropical,6
+1720,190,37,Medium,0.65,Tropical,6
+1721,187,37,Low,0.45,Tropical,6
+1722,103,37,Low,0.45,Tropical,6
+1723,100,37,Low,0.45,Tropical,6
+1724,63,37,Medium,0.65,Tropical,6
+1725,62,37,Medium,0.65,Tropical,6
+1726,68,37,Medium,0.65,Tropical,6
+1727,67,37,Medium,0.65,Tropical,6
+1728,60,37,High,0.85,Tropical,6
+1729,59,37,Medium,0.65,Tropical,6
+1730,71,37,Low,0.45,Tropical,6
+1731,66,37,Medium,0.65,Tropical,6
+1732,65,37,Low,0.45,Tropical,6
+1733,14,38,High,0.85,Subtropical,5
+1734,32,38,Low,0.45,Subtropical,5
+1735,19,38,Medium,0.65,Subtropical,5
+1736,17,38,High,0.85,Subtropical,5
+1737,1,38,High,0.85,Subtropical,5
+1738,12,38,High,0.85,Subtropical,5
+1739,11,38,Medium,0.65,Subtropical,5
+1740,9,38,High,0.85,Subtropical,5
+1741,6,38,Low,0.45,Subtropical,5
+1742,13,38,Medium,0.65,Subtropical,5
+1743,15,38,Medium,0.65,Subtropical,5
+1744,21,38,High,0.85,Subtropical,5
+1745,20,38,Medium,0.65,Subtropical,5
+1746,18,38,High,0.85,Subtropical,5
+1747,44,38,Medium,0.65,Subtropical,5
+1748,46,38,High,0.85,Subtropical,5
+1749,41,38,High,0.85,Subtropical,5
+1750,48,38,Medium,0.65,Subtropical,5
+1751,39,38,High,0.85,Subtropical,5
+1752,54,38,Medium,0.65,Subtropical,5
+1753,52,38,Low,0.45,Subtropical,5
+1754,55,38,Low,0.45,Subtropical,5
+1755,37,38,High,0.85,Subtropical,5
+1756,165,38,High,0.85,Subtropical,5
+1757,181,38,Medium,0.65,Subtropical,5
+1758,122,38,Low,0.45,Subtropical,5
+1759,118,38,Medium,0.65,Subtropical,5
+1760,151,38,Medium,0.65,Subtropical,5
+1761,129,38,High,0.85,Subtropical,5
+1762,108,38,Low,0.45,Subtropical,5
+1763,190,38,Medium,0.65,Subtropical,5
+1764,105,38,Medium,0.65,Subtropical,5
+1765,156,38,High,0.85,Subtropical,5
+1766,158,38,High,0.85,Subtropical,5
+1767,100,38,High,0.85,Subtropical,5
+1768,193,38,Low,0.45,Subtropical,5
+1769,133,38,Low,0.45,Subtropical,5
+1770,71,38,High,0.85,Subtropical,5
+1771,64,38,High,0.85,Subtropical,5
+1772,67,38,Low,0.45,Subtropical,5
+1773,63,38,High,0.85,Subtropical,5
+1774,66,38,Medium,0.65,Subtropical,5
+1775,70,38,Medium,0.65,Subtropical,5
+1776,60,38,Low,0.45,Subtropical,5
+1777,59,38,High,0.85,Subtropical,5
+1778,68,38,Medium,0.65,Subtropical,5
+1779,61,38,High,0.85,Subtropical,5
+1780,65,38,Medium,0.65,Subtropical,5
+1781,62,38,High,0.85,Subtropical,5
+1782,69,38,High,0.85,Subtropical,5
+1783,27,39,High,0.85,Tropical Coastal,3
+1784,20,39,High,0.85,Tropical Coastal,3
+1785,25,39,Medium,0.65,Tropical Coastal,3
+1786,33,39,High,0.85,Tropical Coastal,3
+1787,14,39,High,0.85,Tropical Coastal,3
+1788,22,39,High,0.85,Tropical Coastal,3
+1789,26,39,High,0.85,Tropical Coastal,3
+1790,16,39,Medium,0.65,Tropical Coastal,3
+1791,15,39,High,0.85,Tropical Coastal,3
+1792,31,39,Medium,0.65,Tropical Coastal,3
+1793,11,39,Low,0.45,Tropical Coastal,3
+1794,8,39,High,0.85,Tropical Coastal,3
+1795,30,39,High,0.85,Tropical Coastal,3
+1796,191,39,High,0.85,Tropical Coastal,3
+1797,153,39,High,0.85,Tropical Coastal,3
+1798,148,39,High,0.85,Tropical Coastal,3
+1799,97,39,High,0.85,Tropical Coastal,3
+1800,269,39,Medium,0.65,Tropical Coastal,3
+1801,177,39,Low,0.45,Tropical Coastal,3
+1802,273,39,High,0.85,Tropical Coastal,3
+1803,147,39,Medium,0.65,Tropical Coastal,3
+1804,193,39,High,0.85,Tropical Coastal,3
+1805,168,39,Medium,0.65,Tropical Coastal,3
+1806,109,39,Medium,0.65,Tropical Coastal,3
+1807,103,39,High,0.85,Tropical Coastal,3
+1808,128,39,Medium,0.65,Tropical Coastal,3
+1809,176,39,High,0.85,Tropical Coastal,3
+1810,101,39,High,0.85,Tropical Coastal,3
+1811,242,39,High,0.85,Tropical Coastal,3
+1812,216,39,Medium,0.65,Tropical Coastal,3
+1813,243,39,High,0.85,Tropical Coastal,3
+1814,236,39,Medium,0.65,Tropical Coastal,3
+1815,224,39,Low,0.45,Tropical Coastal,3
+1816,205,39,Medium,0.65,Tropical Coastal,3
+1817,245,39,High,0.85,Tropical Coastal,3
+1818,244,39,Medium,0.65,Tropical Coastal,3
+1819,267,39,Low,0.45,Tropical Coastal,3
+1820,528,39,Low,0.45,Tropical Coastal,3
+1821,506,39,Medium,0.65,Tropical Coastal,3
+1822,548,39,High,0.85,Tropical Coastal,3
+1823,435,39,Medium,0.65,Tropical Coastal,3
+1824,545,39,Medium,0.65,Tropical Coastal,3
+1825,448,39,Medium,0.65,Tropical Coastal,3
+1826,487,39,High,0.85,Tropical Coastal,3
+1827,499,39,High,0.85,Tropical Coastal,3
+1828,534,39,Medium,0.65,Tropical Coastal,3
+1829,91,39,Low,0.45,Tropical Coastal,3
+1830,87,39,Medium,0.65,Tropical Coastal,3
+1831,89,39,Low,0.45,Tropical Coastal,3
+1832,90,39,Medium,0.65,Tropical Coastal,3
+1833,93,39,High,0.85,Tropical Coastal,3
+1834,92,39,High,0.85,Tropical Coastal,3
+1835,88,39,Medium,0.65,Tropical Coastal,3
+1836,94,39,High,0.85,Tropical Coastal,3
+1837,280,39,High,0.85,Tropical Coastal,3
+1838,284,39,Medium,0.65,Tropical Coastal,3
+1839,305,39,Low,0.45,Tropical Coastal,3
+1840,295,39,Medium,0.65,Tropical Coastal,3
+1841,327,39,High,0.85,Tropical Coastal,3
+1842,302,39,Medium,0.65,Tropical Coastal,3
+1843,319,39,Medium,0.65,Tropical Coastal,3
+1844,289,39,High,0.85,Tropical Coastal,3
+1845,314,39,High,0.85,Tropical Coastal,3
+1846,312,39,Medium,0.65,Tropical Coastal,3
+1847,288,39,Medium,0.65,Tropical Coastal,3
+1848,298,39,Medium,0.65,Tropical Coastal,3
+1849,286,39,Medium,0.65,Tropical Coastal,3
+1850,293,39,High,0.85,Tropical Coastal,3
+1851,69,39,Medium,0.65,Tropical Coastal,3
+1852,67,39,Medium,0.65,Tropical Coastal,3
+1853,63,39,High,0.85,Tropical Coastal,3
+1854,66,39,Medium,0.65,Tropical Coastal,3
+1855,60,39,Medium,0.65,Tropical Coastal,3
+1856,64,39,Medium,0.65,Tropical Coastal,3
+1857,68,39,High,0.85,Tropical Coastal,3
+1858,62,39,Medium,0.65,Tropical Coastal,3
+1859,70,39,High,0.85,Tropical Coastal,3
+1860,65,39,High,0.85,Tropical Coastal,3
+1861,71,39,Medium,0.65,Tropical Coastal,3
+1862,59,39,Medium,0.65,Tropical Coastal,3
+1863,61,39,High,0.85,Tropical Coastal,3
+1864,34,40,Medium,0.65,Semi-arid,11
+1865,35,40,Medium,0.65,Semi-arid,11
+1866,32,40,Medium,0.65,Semi-arid,11
+1867,6,40,High,0.85,Semi-arid,11
+1868,2,40,High,0.85,Semi-arid,11
+1869,14,40,Medium,0.65,Semi-arid,11
+1870,19,40,Medium,0.65,Semi-arid,11
+1871,33,40,High,0.85,Semi-arid,11
+1872,27,40,High,0.85,Semi-arid,11
+1873,7,40,High,0.85,Semi-arid,11
+1874,10,40,High,0.85,Semi-arid,11
+1875,20,40,High,0.85,Semi-arid,11
+1876,1,40,Low,0.45,Semi-arid,11
+1877,28,40,Low,0.45,Semi-arid,11
+1878,13,40,High,0.85,Semi-arid,11
+1879,12,40,Medium,0.65,Semi-arid,11
+1880,95,40,Low,0.45,Semi-arid,11
+1881,159,40,Low,0.45,Semi-arid,11
+1882,143,40,High,0.85,Semi-arid,11
+1883,113,40,High,0.85,Semi-arid,11
+1884,181,40,Medium,0.65,Semi-arid,11
+1885,117,40,Medium,0.65,Semi-arid,11
+1886,175,40,Low,0.45,Semi-arid,11
+1887,180,40,High,0.85,Semi-arid,11
+1888,184,40,Low,0.45,Semi-arid,11
+1889,115,40,Low,0.45,Semi-arid,11
+1890,163,40,High,0.85,Semi-arid,11
+1891,100,40,High,0.85,Semi-arid,11
+1892,164,40,Low,0.45,Semi-arid,11
+1893,169,40,High,0.85,Semi-arid,11
+1894,152,40,Low,0.45,Semi-arid,11
+1895,155,40,Medium,0.65,Semi-arid,11
+1896,108,40,High,0.85,Semi-arid,11
+1897,273,40,High,0.85,Semi-arid,11
+1898,206,40,High,0.85,Semi-arid,11
+1899,240,40,Low,0.45,Semi-arid,11
+1900,267,40,Medium,0.65,Semi-arid,11
+1901,258,40,Low,0.45,Semi-arid,11
+1902,236,40,Medium,0.65,Semi-arid,11
+1903,215,40,Medium,0.65,Semi-arid,11
+1904,205,40,High,0.85,Semi-arid,11
+1905,216,40,Medium,0.65,Semi-arid,11
+1906,220,40,High,0.85,Semi-arid,11
+1907,231,40,Medium,0.65,Semi-arid,11
+1908,208,40,Low,0.45,Semi-arid,11
+1909,234,40,Medium,0.65,Semi-arid,11
+1910,497,40,High,0.85,Semi-arid,11
+1911,428,40,Medium,0.65,Semi-arid,11
+1912,549,40,High,0.85,Semi-arid,11
+1913,550,40,High,0.85,Semi-arid,11
+1914,450,40,Medium,0.65,Semi-arid,11
+1915,455,40,Low,0.45,Semi-arid,11
+1916,539,40,High,0.85,Semi-arid,11
+1917,471,40,Medium,0.65,Semi-arid,11
+1918,441,40,Medium,0.65,Semi-arid,11
+1919,500,40,Medium,0.65,Semi-arid,11
+1920,464,40,High,0.85,Semi-arid,11
+1921,543,40,Medium,0.65,Semi-arid,11
+1922,466,40,Medium,0.65,Semi-arid,11
+1923,542,40,Medium,0.65,Semi-arid,11
+1924,479,40,Low,0.45,Semi-arid,11
+1925,432,40,High,0.85,Semi-arid,11
+1926,91,40,Medium,0.65,Semi-arid,11
+1927,88,40,Medium,0.65,Semi-arid,11
+1928,89,40,Medium,0.65,Semi-arid,11
+1929,87,40,High,0.85,Semi-arid,11
+1930,90,40,High,0.85,Semi-arid,11
+1931,92,40,High,0.85,Semi-arid,11
+1932,94,40,High,0.85,Semi-arid,11
+1933,93,40,Medium,0.65,Semi-arid,11
+1934,281,40,High,0.85,Semi-arid,11
+1935,327,40,Medium,0.65,Semi-arid,11
+1936,318,40,Medium,0.65,Semi-arid,11
+1937,317,40,Medium,0.65,Semi-arid,11
+1938,287,40,Medium,0.65,Semi-arid,11
+1939,316,40,Medium,0.65,Semi-arid,11
+1940,310,40,High,0.85,Semi-arid,11
+1941,297,40,Medium,0.65,Semi-arid,11
+1942,276,40,High,0.85,Semi-arid,11
+1943,71,40,High,0.85,Semi-arid,11
+1944,66,40,High,0.85,Semi-arid,11
+1945,59,40,Low,0.45,Semi-arid,11
+1946,63,40,Medium,0.65,Semi-arid,11
+1947,62,40,Medium,0.65,Semi-arid,11
+1948,69,40,High,0.85,Semi-arid,11
+1949,68,40,High,0.85,Semi-arid,11
+1950,67,40,High,0.85,Semi-arid,11
+1951,61,40,High,0.85,Semi-arid,11
+1952,19,41,Medium,0.65,Tropical,11
+1953,8,41,Medium,0.65,Tropical,11
+1954,21,41,High,0.85,Tropical,11
+1955,35,41,Medium,0.65,Tropical,11
+1956,31,41,Medium,0.65,Tropical,11
+1957,27,41,Low,0.45,Tropical,11
+1958,26,41,Low,0.45,Tropical,11
+1959,28,41,High,0.85,Tropical,11
+1960,33,41,High,0.85,Tropical,11
+1961,3,41,Medium,0.65,Tropical,11
+1962,29,41,Low,0.45,Tropical,11
+1963,20,41,Low,0.45,Tropical,11
+1964,17,41,High,0.85,Tropical,11
+1965,11,41,Medium,0.65,Tropical,11
+1966,4,41,High,0.85,Tropical,11
+1967,2,41,Medium,0.65,Tropical,11
+1968,23,41,High,0.85,Tropical,11
+1969,13,41,Medium,0.65,Tropical,11
+1970,150,41,Low,0.45,Tropical,11
+1971,158,41,High,0.85,Tropical,11
+1972,182,41,High,0.85,Tropical,11
+1973,105,41,Medium,0.65,Tropical,11
+1974,178,41,Low,0.45,Tropical,11
+1975,162,41,High,0.85,Tropical,11
+1976,119,41,Low,0.45,Tropical,11
+1977,112,41,High,0.85,Tropical,11
+1978,224,41,High,0.85,Tropical,11
+1979,234,41,High,0.85,Tropical,11
+1980,248,41,High,0.85,Tropical,11
+1981,251,41,Low,0.45,Tropical,11
+1982,200,41,Medium,0.65,Tropical,11
+1983,261,41,Medium,0.65,Tropical,11
+1984,253,41,Medium,0.65,Tropical,11
+1985,215,41,Low,0.45,Tropical,11
+1986,213,41,Medium,0.65,Tropical,11
+1987,209,41,Low,0.45,Tropical,11
+1988,225,41,High,0.85,Tropical,11
+1989,237,41,Low,0.45,Tropical,11
+1990,257,41,High,0.85,Tropical,11
+1991,239,41,High,0.85,Tropical,11
+1992,486,41,High,0.85,Tropical,11
+1993,540,41,Low,0.45,Tropical,11
+1994,448,41,Low,0.45,Tropical,11
+1995,514,41,Low,0.45,Tropical,11
+1996,546,41,Medium,0.65,Tropical,11
+1997,437,41,High,0.85,Tropical,11
+1998,494,41,Medium,0.65,Tropical,11
+1999,487,41,Medium,0.65,Tropical,11
+2000,420,41,Medium,0.65,Tropical,11
+2001,530,41,High,0.85,Tropical,11
+2002,480,41,Medium,0.65,Tropical,11
+2003,430,41,High,0.85,Tropical,11
+2004,495,41,Low,0.45,Tropical,11
+2005,90,41,Low,0.45,Tropical,11
+2006,91,41,High,0.85,Tropical,11
+2007,87,41,Medium,0.65,Tropical,11
+2008,92,41,High,0.85,Tropical,11
+2009,94,41,High,0.85,Tropical,11
+2010,93,41,Low,0.45,Tropical,11
+2011,88,41,Medium,0.65,Tropical,11
+2012,89,41,Medium,0.65,Tropical,11
+2013,286,41,Medium,0.65,Tropical,11
+2014,301,41,High,0.85,Tropical,11
+2015,311,41,High,0.85,Tropical,11
+2016,289,41,Medium,0.65,Tropical,11
+2017,300,41,Medium,0.65,Tropical,11
+2018,281,41,Low,0.45,Tropical,11
+2019,319,41,Low,0.45,Tropical,11
+2020,318,41,High,0.85,Tropical,11
+2021,322,41,Medium,0.65,Tropical,11
+2022,283,41,Medium,0.65,Tropical,11
+2023,63,41,High,0.85,Tropical,11
+2024,65,41,Low,0.45,Tropical,11
+2025,61,41,High,0.85,Tropical,11
+2026,70,41,High,0.85,Tropical,11
+2027,67,41,High,0.85,Tropical,11
+2028,68,41,Medium,0.65,Tropical,11
+2029,64,41,Medium,0.65,Tropical,11
+2030,69,41,Medium,0.65,Tropical,11
+2031,62,41,Medium,0.65,Tropical,11
+2032,66,41,High,0.85,Tropical,11
+2033,2,42,Low,0.45,Tropical,3
+2034,11,42,High,0.85,Tropical,3
+2035,29,42,Medium,0.65,Tropical,3
+2036,6,42,Medium,0.65,Tropical,3
+2037,18,42,Medium,0.65,Tropical,3
+2038,26,42,Medium,0.65,Tropical,3
+2039,28,42,High,0.85,Tropical,3
+2040,33,42,High,0.85,Tropical,3
+2041,20,42,Medium,0.65,Tropical,3
+2042,24,42,Medium,0.65,Tropical,3
+2043,34,42,Medium,0.65,Tropical,3
+2044,32,42,Low,0.45,Tropical,3
+2045,13,42,High,0.85,Tropical,3
+2046,27,42,High,0.85,Tropical,3
+2047,25,42,High,0.85,Tropical,3
+2048,22,42,High,0.85,Tropical,3
+2049,23,42,Low,0.45,Tropical,3
+2050,21,42,High,0.85,Tropical,3
+2051,164,42,Low,0.45,Tropical,3
+2052,187,42,Low,0.45,Tropical,3
+2053,128,42,High,0.85,Tropical,3
+2054,113,42,High,0.85,Tropical,3
+2055,108,42,Low,0.45,Tropical,3
+2056,126,42,Low,0.45,Tropical,3
+2057,119,42,Low,0.45,Tropical,3
+2058,133,42,High,0.85,Tropical,3
+2059,127,42,High,0.85,Tropical,3
+2060,137,42,Low,0.45,Tropical,3
+2061,103,42,Low,0.45,Tropical,3
+2062,159,42,Low,0.45,Tropical,3
+2063,272,42,High,0.85,Tropical,3
+2064,185,42,Low,0.45,Tropical,3
+2065,183,42,High,0.85,Tropical,3
+2066,205,42,High,0.85,Tropical,3
+2067,254,42,Medium,0.65,Tropical,3
+2068,231,42,High,0.85,Tropical,3
+2069,203,42,Medium,0.65,Tropical,3
+2070,212,42,Medium,0.65,Tropical,3
+2071,200,42,Medium,0.65,Tropical,3
+2072,228,42,High,0.85,Tropical,3
+2073,244,42,High,0.85,Tropical,3
+2074,209,42,Medium,0.65,Tropical,3
+2075,233,42,Medium,0.65,Tropical,3
+2076,447,42,Low,0.45,Tropical,3
+2077,499,42,High,0.85,Tropical,3
+2078,443,42,High,0.85,Tropical,3
+2079,534,42,High,0.85,Tropical,3
+2080,542,42,High,0.85,Tropical,3
+2081,435,42,Medium,0.65,Tropical,3
+2082,545,42,Low,0.45,Tropical,3
+2083,486,42,High,0.85,Tropical,3
+2084,517,42,High,0.85,Tropical,3
+2085,476,42,Medium,0.65,Tropical,3
+2086,456,42,Medium,0.65,Tropical,3
+2087,524,42,Medium,0.65,Tropical,3
+2088,509,42,High,0.85,Tropical,3
+2089,508,42,Medium,0.65,Tropical,3
+2090,468,42,High,0.85,Tropical,3
+2091,460,42,Medium,0.65,Tropical,3
+2092,420,42,Medium,0.65,Tropical,3
+2093,93,42,High,0.85,Tropical,3
+2094,89,42,High,0.85,Tropical,3
+2095,90,42,Medium,0.65,Tropical,3
+2096,88,42,Medium,0.65,Tropical,3
+2097,92,42,High,0.85,Tropical,3
+2098,94,42,High,0.85,Tropical,3
+2099,87,42,High,0.85,Tropical,3
+2100,91,42,Medium,0.65,Tropical,3
+2101,307,42,Medium,0.65,Tropical,3
+2102,325,42,Low,0.45,Tropical,3
+2103,282,42,Low,0.45,Tropical,3
+2104,304,42,Medium,0.65,Tropical,3
+2105,308,42,Medium,0.65,Tropical,3
+2106,321,42,Medium,0.65,Tropical,3
+2107,324,42,High,0.85,Tropical,3
+2108,288,42,Low,0.45,Tropical,3
+2109,279,42,Medium,0.65,Tropical,3
+2110,290,42,Low,0.45,Tropical,3
+2111,294,42,High,0.85,Tropical,3
+2112,283,42,High,0.85,Tropical,3
+2113,327,42,Medium,0.65,Tropical,3
+2114,315,42,High,0.85,Tropical,3
+2115,322,42,High,0.85,Tropical,3
+2116,62,42,Medium,0.65,Tropical,3
+2117,64,42,High,0.85,Tropical,3
+2118,69,42,Medium,0.65,Tropical,3
+2119,66,42,Medium,0.65,Tropical,3
+2120,60,42,Medium,0.65,Tropical,3
+2121,65,42,Medium,0.65,Tropical,3
+2122,71,42,High,0.85,Tropical,3
+2123,63,42,High,0.85,Tropical,3
+2124,67,42,High,0.85,Tropical,3
+2125,61,42,Medium,0.65,Tropical,3
+2126,68,42,High,0.85,Tropical,3
+2127,70,42,High,0.85,Tropical,3
+2128,59,42,High,0.85,Tropical,3
+2129,34,43,High,0.85,Semi-arid,11
+2130,17,43,High,0.85,Semi-arid,11
+2131,4,43,Medium,0.65,Semi-arid,11
+2132,35,43,High,0.85,Semi-arid,11
+2133,3,43,Medium,0.65,Semi-arid,11
+2134,15,43,Medium,0.65,Semi-arid,11
+2135,33,43,High,0.85,Semi-arid,11
+2136,23,43,Medium,0.65,Semi-arid,11
+2137,1,43,Medium,0.65,Semi-arid,11
+2138,6,43,High,0.85,Semi-arid,11
+2139,16,43,High,0.85,Semi-arid,11
+2140,25,43,Low,0.45,Semi-arid,11
+2141,29,43,Medium,0.65,Semi-arid,11
+2142,104,43,Low,0.45,Semi-arid,11
+2143,184,43,Medium,0.65,Semi-arid,11
+2144,131,43,High,0.85,Semi-arid,11
+2145,272,43,High,0.85,Semi-arid,11
+2146,152,43,High,0.85,Semi-arid,11
+2147,132,43,Low,0.45,Semi-arid,11
+2148,133,43,Medium,0.65,Semi-arid,11
+2149,116,43,Low,0.45,Semi-arid,11
+2150,156,43,Medium,0.65,Semi-arid,11
+2151,169,43,High,0.85,Semi-arid,11
+2152,97,43,High,0.85,Semi-arid,11
+2153,185,43,High,0.85,Semi-arid,11
+2154,168,43,High,0.85,Semi-arid,11
+2155,163,43,Medium,0.65,Semi-arid,11
+2156,153,43,High,0.85,Semi-arid,11
+2157,175,43,Low,0.45,Semi-arid,11
+2158,157,43,Medium,0.65,Semi-arid,11
+2159,251,43,Low,0.45,Semi-arid,11
+2160,206,43,High,0.85,Semi-arid,11
+2161,248,43,Medium,0.65,Semi-arid,11
+2162,214,43,High,0.85,Semi-arid,11
+2163,255,43,Medium,0.65,Semi-arid,11
+2164,245,43,Low,0.45,Semi-arid,11
+2165,246,43,High,0.85,Semi-arid,11
+2166,236,43,High,0.85,Semi-arid,11
+2167,242,43,Medium,0.65,Semi-arid,11
+2168,233,43,Low,0.45,Semi-arid,11
+2169,258,43,High,0.85,Semi-arid,11
+2170,212,43,Medium,0.65,Semi-arid,11
+2171,238,43,Low,0.45,Semi-arid,11
+2172,241,43,Low,0.45,Semi-arid,11
+2173,209,43,Medium,0.65,Semi-arid,11
+2174,196,43,Medium,0.65,Semi-arid,11
+2175,512,43,Low,0.45,Semi-arid,11
+2176,468,43,Medium,0.65,Semi-arid,11
+2177,424,43,Low,0.45,Semi-arid,11
+2178,444,43,Medium,0.65,Semi-arid,11
+2179,453,43,Medium,0.65,Semi-arid,11
+2180,457,43,Medium,0.65,Semi-arid,11
+2181,440,43,Medium,0.65,Semi-arid,11
+2182,465,43,High,0.85,Semi-arid,11
+2183,549,43,High,0.85,Semi-arid,11
+2184,519,43,Medium,0.65,Semi-arid,11
+2185,90,43,High,0.85,Semi-arid,11
+2186,89,43,Medium,0.65,Semi-arid,11
+2187,88,43,Medium,0.65,Semi-arid,11
+2188,91,43,High,0.85,Semi-arid,11
+2189,94,43,Low,0.45,Semi-arid,11
+2190,92,43,Medium,0.65,Semi-arid,11
+2191,93,43,Low,0.45,Semi-arid,11
+2192,87,43,Medium,0.65,Semi-arid,11
+2193,326,43,High,0.85,Semi-arid,11
+2194,309,43,High,0.85,Semi-arid,11
+2195,303,43,Medium,0.65,Semi-arid,11
+2196,324,43,High,0.85,Semi-arid,11
+2197,313,43,Low,0.45,Semi-arid,11
+2198,310,43,Medium,0.65,Semi-arid,11
+2199,323,43,Low,0.45,Semi-arid,11
+2200,288,43,Medium,0.65,Semi-arid,11
+2201,315,43,Medium,0.65,Semi-arid,11
+2202,320,43,High,0.85,Semi-arid,11
+2203,322,43,High,0.85,Semi-arid,11
+2204,277,43,High,0.85,Semi-arid,11
+2205,314,43,Medium,0.65,Semi-arid,11
+2206,284,43,High,0.85,Semi-arid,11
+2207,281,43,High,0.85,Semi-arid,11
+2208,62,43,High,0.85,Semi-arid,11
+2209,60,43,Medium,0.65,Semi-arid,11
+2210,68,43,High,0.85,Semi-arid,11
+2211,69,43,Low,0.45,Semi-arid,11
+2212,64,43,Medium,0.65,Semi-arid,11
+2213,59,43,High,0.85,Semi-arid,11
+2214,67,43,High,0.85,Semi-arid,11
+2215,63,43,Medium,0.65,Semi-arid,11
+2216,66,43,High,0.85,Semi-arid,11
+2217,65,43,Low,0.45,Semi-arid,11
+2218,70,43,Medium,0.65,Semi-arid,11
+2219,71,43,Low,0.45,Semi-arid,11
+2220,61,43,Low,0.45,Semi-arid,11
+2221,12,44,Medium,0.65,Tropical,3
+2222,33,44,Medium,0.65,Tropical,3
+2223,11,44,Medium,0.65,Tropical,3
+2224,27,44,High,0.85,Tropical,3
+2225,23,44,High,0.85,Tropical,3
+2226,22,44,Medium,0.65,Tropical,3
+2227,8,44,Medium,0.65,Tropical,3
+2228,30,44,Low,0.45,Tropical,3
+2229,13,44,Low,0.45,Tropical,3
+2230,18,44,High,0.85,Tropical,3
+2231,126,44,High,0.85,Tropical,3
+2232,145,44,Medium,0.65,Tropical,3
+2233,101,44,Medium,0.65,Tropical,3
+2234,153,44,Medium,0.65,Tropical,3
+2235,188,44,High,0.85,Tropical,3
+2236,149,44,High,0.85,Tropical,3
+2237,272,44,High,0.85,Tropical,3
+2238,128,44,Medium,0.65,Tropical,3
+2239,121,44,Low,0.45,Tropical,3
+2240,147,44,High,0.85,Tropical,3
+2241,193,44,Low,0.45,Tropical,3
+2242,98,44,Medium,0.65,Tropical,3
+2243,139,44,High,0.85,Tropical,3
+2244,148,44,Medium,0.65,Tropical,3
+2245,162,44,Medium,0.65,Tropical,3
+2246,174,44,Low,0.45,Tropical,3
+2247,274,44,High,0.85,Tropical,3
+2248,132,44,High,0.85,Tropical,3
+2249,241,44,Low,0.45,Tropical,3
+2250,212,44,Low,0.45,Tropical,3
+2251,258,44,Medium,0.65,Tropical,3
+2252,257,44,High,0.85,Tropical,3
+2253,211,44,High,0.85,Tropical,3
+2254,253,44,High,0.85,Tropical,3
+2255,234,44,Low,0.45,Tropical,3
+2256,203,44,Medium,0.65,Tropical,3
+2257,220,44,Medium,0.65,Tropical,3
+2258,549,44,High,0.85,Tropical,3
+2259,447,44,Medium,0.65,Tropical,3
+2260,427,44,Medium,0.65,Tropical,3
+2261,513,44,Low,0.45,Tropical,3
+2262,503,44,High,0.85,Tropical,3
+2263,466,44,High,0.85,Tropical,3
+2264,456,44,Medium,0.65,Tropical,3
+2265,426,44,Low,0.45,Tropical,3
+2266,517,44,Medium,0.65,Tropical,3
+2267,530,44,High,0.85,Tropical,3
+2268,474,44,Low,0.45,Tropical,3
+2269,479,44,Medium,0.65,Tropical,3
+2270,514,44,Low,0.45,Tropical,3
+2271,490,44,High,0.85,Tropical,3
+2272,464,44,High,0.85,Tropical,3
+2273,92,44,Low,0.45,Tropical,3
+2274,91,44,Medium,0.65,Tropical,3
+2275,87,44,High,0.85,Tropical,3
+2276,89,44,Medium,0.65,Tropical,3
+2277,90,44,High,0.85,Tropical,3
+2278,94,44,High,0.85,Tropical,3
+2279,88,44,Medium,0.65,Tropical,3
+2280,93,44,High,0.85,Tropical,3
+2281,298,44,Low,0.45,Tropical,3
+2282,328,44,Medium,0.65,Tropical,3
+2283,324,44,Medium,0.65,Tropical,3
+2284,311,44,High,0.85,Tropical,3
+2285,277,44,Low,0.45,Tropical,3
+2286,317,44,High,0.85,Tropical,3
+2287,283,44,Low,0.45,Tropical,3
+2288,282,44,High,0.85,Tropical,3
+2289,305,44,Medium,0.65,Tropical,3
+2290,276,44,High,0.85,Tropical,3
+2291,278,44,High,0.85,Tropical,3
+2292,325,44,Medium,0.65,Tropical,3
+2293,319,44,Medium,0.65,Tropical,3
+2294,285,44,Medium,0.65,Tropical,3
+2295,279,44,High,0.85,Tropical,3
+2296,61,44,High,0.85,Tropical,3
+2297,65,44,Medium,0.65,Tropical,3
+2298,64,44,High,0.85,Tropical,3
+2299,70,44,High,0.85,Tropical,3
+2300,62,44,Medium,0.65,Tropical,3
+2301,71,44,Medium,0.65,Tropical,3
+2302,68,44,High,0.85,Tropical,3
+2303,60,44,Medium,0.65,Tropical,3
+2304,63,44,Medium,0.65,Tropical,3
+2305,67,44,High,0.85,Tropical,3
+2306,69,44,Low,0.45,Tropical,3
+2307,59,44,Low,0.45,Tropical,3
+2308,66,44,Medium,0.65,Tropical,3
+2309,30,45,High,0.85,Semi-arid,11
+2310,12,45,Low,0.45,Semi-arid,11
+2311,27,45,Low,0.45,Semi-arid,11
+2312,26,45,Medium,0.65,Semi-arid,11
+2313,18,45,High,0.85,Semi-arid,11
+2314,25,45,Medium,0.65,Semi-arid,11
+2315,15,45,Medium,0.65,Semi-arid,11
+2316,28,45,High,0.85,Semi-arid,11
+2317,21,45,Medium,0.65,Semi-arid,11
+2318,22,45,Low,0.45,Semi-arid,11
+2319,4,45,Low,0.45,Semi-arid,11
+2320,19,45,Low,0.45,Semi-arid,11
+2321,6,45,Medium,0.65,Semi-arid,11
+2322,141,45,Low,0.45,Semi-arid,11
+2323,270,45,High,0.85,Semi-arid,11
+2324,129,45,High,0.85,Semi-arid,11
+2325,183,45,Low,0.45,Semi-arid,11
+2326,125,45,Medium,0.65,Semi-arid,11
+2327,118,45,Medium,0.65,Semi-arid,11
+2328,97,45,High,0.85,Semi-arid,11
+2329,181,45,High,0.85,Semi-arid,11
+2330,112,45,High,0.85,Semi-arid,11
+2331,162,45,Low,0.45,Semi-arid,11
+2332,111,45,Low,0.45,Semi-arid,11
+2333,155,45,Medium,0.65,Semi-arid,11
+2334,108,45,High,0.85,Semi-arid,11
+2335,142,45,Low,0.45,Semi-arid,11
+2336,269,45,High,0.85,Semi-arid,11
+2337,148,45,Low,0.45,Semi-arid,11
+2338,177,45,Medium,0.65,Semi-arid,11
+2339,117,45,Low,0.45,Semi-arid,11
+2340,221,45,Medium,0.65,Semi-arid,11
+2341,210,45,Medium,0.65,Semi-arid,11
+2342,244,45,Medium,0.65,Semi-arid,11
+2343,239,45,High,0.85,Semi-arid,11
+2344,217,45,Medium,0.65,Semi-arid,11
+2345,224,45,Medium,0.65,Semi-arid,11
+2346,227,45,Medium,0.65,Semi-arid,11
+2347,258,45,High,0.85,Semi-arid,11
+2348,154,45,High,0.85,Semi-arid,11
+2349,238,45,Medium,0.65,Semi-arid,11
+2350,268,45,High,0.85,Semi-arid,11
+2351,207,45,Medium,0.65,Semi-arid,11
+2352,199,45,Medium,0.65,Semi-arid,11
+2353,209,45,High,0.85,Semi-arid,11
+2354,266,45,Low,0.45,Semi-arid,11
+2355,466,45,Medium,0.65,Semi-arid,11
+2356,536,45,High,0.85,Semi-arid,11
+2357,537,45,Medium,0.65,Semi-arid,11
+2358,424,45,Low,0.45,Semi-arid,11
+2359,550,45,Low,0.45,Semi-arid,11
+2360,532,45,Low,0.45,Semi-arid,11
+2361,514,45,Low,0.45,Semi-arid,11
+2362,446,45,High,0.85,Semi-arid,11
+2363,484,45,Medium,0.65,Semi-arid,11
+2364,438,45,Medium,0.65,Semi-arid,11
+2365,497,45,Medium,0.65,Semi-arid,11
+2366,549,45,Medium,0.65,Semi-arid,11
+2367,480,45,Medium,0.65,Semi-arid,11
+2368,463,45,Low,0.45,Semi-arid,11
+2369,518,45,High,0.85,Semi-arid,11
+2370,544,45,Medium,0.65,Semi-arid,11
+2371,417,45,Medium,0.65,Semi-arid,11
+2372,425,45,High,0.85,Semi-arid,11
+2373,93,45,Low,0.45,Semi-arid,11
+2374,87,45,High,0.85,Semi-arid,11
+2375,88,45,Medium,0.65,Semi-arid,11
+2376,89,45,Medium,0.65,Semi-arid,11
+2377,91,45,High,0.85,Semi-arid,11
+2378,90,45,Low,0.45,Semi-arid,11
+2379,94,45,Low,0.45,Semi-arid,11
+2380,92,45,High,0.85,Semi-arid,11
+2381,305,45,Medium,0.65,Semi-arid,11
+2382,306,45,Low,0.45,Semi-arid,11
+2383,327,45,Medium,0.65,Semi-arid,11
+2384,281,45,Medium,0.65,Semi-arid,11
+2385,285,45,High,0.85,Semi-arid,11
+2386,292,45,High,0.85,Semi-arid,11
+2387,283,45,High,0.85,Semi-arid,11
+2388,316,45,High,0.85,Semi-arid,11
+2389,293,45,Low,0.45,Semi-arid,11
+2390,303,45,High,0.85,Semi-arid,11
+2391,282,45,Low,0.45,Semi-arid,11
+2392,279,45,Medium,0.65,Semi-arid,11
+2393,299,45,Medium,0.65,Semi-arid,11
+2394,289,45,High,0.85,Semi-arid,11
+2395,302,45,Low,0.45,Semi-arid,11
+2396,69,45,High,0.85,Semi-arid,11
+2397,65,45,High,0.85,Semi-arid,11
+2398,70,45,Medium,0.65,Semi-arid,11
+2399,66,45,Low,0.45,Semi-arid,11
+2400,71,45,Medium,0.65,Semi-arid,11
+2401,59,45,Medium,0.65,Semi-arid,11
+2402,62,45,High,0.85,Semi-arid,11
+2403,68,45,High,0.85,Semi-arid,11
+2404,60,45,Medium,0.65,Semi-arid,11
+2405,63,45,Medium,0.65,Semi-arid,11
+2406,67,45,Medium,0.65,Semi-arid,11
+2407,64,45,High,0.85,Semi-arid,11
+2408,61,45,Medium,0.65,Semi-arid,11
+2409,23,46,Low,0.45,Tropical,11
+2410,1,46,Low,0.45,Tropical,11
+2411,25,46,Medium,0.65,Tropical,11
+2412,12,46,High,0.85,Tropical,11
+2413,29,46,Medium,0.65,Tropical,11
+2414,16,46,Low,0.45,Tropical,11
+2415,15,46,High,0.85,Tropical,11
+2416,31,46,Low,0.45,Tropical,11
+2417,32,46,Medium,0.65,Tropical,11
+2418,24,46,Medium,0.65,Tropical,11
+2419,9,46,High,0.85,Tropical,11
+2420,34,46,Low,0.45,Tropical,11
+2421,18,46,Medium,0.65,Tropical,11
+2422,8,46,Medium,0.65,Tropical,11
+2423,191,46,Low,0.45,Tropical,11
+2424,165,46,Medium,0.65,Tropical,11
+2425,103,46,High,0.85,Tropical,11
+2426,97,46,Medium,0.65,Tropical,11
+2427,163,46,Low,0.45,Tropical,11
+2428,193,46,High,0.85,Tropical,11
+2429,183,46,High,0.85,Tropical,11
+2430,189,46,Medium,0.65,Tropical,11
+2431,179,46,Medium,0.65,Tropical,11
+2432,180,46,Medium,0.65,Tropical,11
+2433,167,46,High,0.85,Tropical,11
+2434,171,46,Medium,0.65,Tropical,11
+2435,143,46,Low,0.45,Tropical,11
+2436,111,46,High,0.85,Tropical,11
+2437,197,46,High,0.85,Tropical,11
+2438,251,46,Medium,0.65,Tropical,11
+2439,257,46,Low,0.45,Tropical,11
+2440,259,46,Medium,0.65,Tropical,11
+2441,198,46,Medium,0.65,Tropical,11
+2442,242,46,High,0.85,Tropical,11
+2443,233,46,Medium,0.65,Tropical,11
+2444,222,46,High,0.85,Tropical,11
+2445,224,46,High,0.85,Tropical,11
+2446,263,46,Low,0.45,Tropical,11
+2447,214,46,Medium,0.65,Tropical,11
+2448,260,46,Low,0.45,Tropical,11
+2449,199,46,High,0.85,Tropical,11
+2450,248,46,High,0.85,Tropical,11
+2451,420,46,High,0.85,Tropical,11
+2452,550,46,Low,0.45,Tropical,11
+2453,545,46,Medium,0.65,Tropical,11
+2454,534,46,Medium,0.65,Tropical,11
+2455,422,46,Medium,0.65,Tropical,11
+2456,540,46,High,0.85,Tropical,11
+2457,462,46,Medium,0.65,Tropical,11
+2458,454,46,Medium,0.65,Tropical,11
+2459,87,46,High,0.85,Tropical,11
+2460,91,46,High,0.85,Tropical,11
+2461,90,46,High,0.85,Tropical,11
+2462,89,46,High,0.85,Tropical,11
+2463,92,46,Low,0.45,Tropical,11
+2464,94,46,Low,0.45,Tropical,11
+2465,88,46,High,0.85,Tropical,11
+2466,93,46,High,0.85,Tropical,11
+2467,288,46,Medium,0.65,Tropical,11
+2468,312,46,Medium,0.65,Tropical,11
+2469,313,46,Medium,0.65,Tropical,11
+2470,281,46,High,0.85,Tropical,11
+2471,295,46,Medium,0.65,Tropical,11
+2472,315,46,Low,0.45,Tropical,11
+2473,285,46,Medium,0.65,Tropical,11
+2474,302,46,Medium,0.65,Tropical,11
+2475,68,46,High,0.85,Tropical,11
+2476,63,46,High,0.85,Tropical,11
+2477,62,46,High,0.85,Tropical,11
+2478,64,46,Medium,0.65,Tropical,11
+2479,60,46,Medium,0.65,Tropical,11
+2480,67,46,High,0.85,Tropical,11
+2481,70,46,Low,0.45,Tropical,11
+2482,66,46,Low,0.45,Tropical,11
+2483,61,46,Medium,0.65,Tropical,11
+2484,59,46,Medium,0.65,Tropical,11
+2485,24,47,High,0.85,Tropical Deltaic,1
+2486,13,47,Medium,0.65,Tropical Deltaic,1
+2487,35,47,High,0.85,Tropical Deltaic,1
+2488,23,47,High,0.85,Tropical Deltaic,1
+2489,2,47,Medium,0.65,Tropical Deltaic,1
+2490,28,47,Medium,0.65,Tropical Deltaic,1
+2491,25,47,Medium,0.65,Tropical Deltaic,1
+2492,27,47,Medium,0.65,Tropical Deltaic,1
+2493,8,47,High,0.85,Tropical Deltaic,1
+2494,29,47,High,0.85,Tropical Deltaic,1
+2495,11,47,Low,0.45,Tropical Deltaic,1
+2496,32,47,High,0.85,Tropical Deltaic,1
+2497,6,47,High,0.85,Tropical Deltaic,1
+2498,20,47,High,0.85,Tropical Deltaic,1
+2499,18,47,Medium,0.65,Tropical Deltaic,1
+2500,4,47,High,0.85,Tropical Deltaic,1
+2501,271,47,Medium,0.65,Tropical Deltaic,1
+2502,124,47,Low,0.45,Tropical Deltaic,1
+2503,141,47,High,0.85,Tropical Deltaic,1
+2504,110,47,Medium,0.65,Tropical Deltaic,1
+2505,140,47,High,0.85,Tropical Deltaic,1
+2506,118,47,Medium,0.65,Tropical Deltaic,1
+2507,269,47,Medium,0.65,Tropical Deltaic,1
+2508,95,47,Medium,0.65,Tropical Deltaic,1
+2509,106,47,High,0.85,Tropical Deltaic,1
+2510,168,47,High,0.85,Tropical Deltaic,1
+2511,134,47,High,0.85,Tropical Deltaic,1
+2512,175,47,Medium,0.65,Tropical Deltaic,1
+2513,229,47,Low,0.45,Tropical Deltaic,1
+2514,265,47,High,0.85,Tropical Deltaic,1
+2515,228,47,Medium,0.65,Tropical Deltaic,1
+2516,199,47,Medium,0.65,Tropical Deltaic,1
+2517,198,47,High,0.85,Tropical Deltaic,1
+2518,247,47,High,0.85,Tropical Deltaic,1
+2519,212,47,Medium,0.65,Tropical Deltaic,1
+2520,226,47,Medium,0.65,Tropical Deltaic,1
+2521,225,47,Medium,0.65,Tropical Deltaic,1
+2522,219,47,Medium,0.65,Tropical Deltaic,1
+2523,205,47,High,0.85,Tropical Deltaic,1
+2524,245,47,High,0.85,Tropical Deltaic,1
+2525,455,47,Medium,0.65,Tropical Deltaic,1
+2526,419,47,Medium,0.65,Tropical Deltaic,1
+2527,532,47,Medium,0.65,Tropical Deltaic,1
+2528,447,47,High,0.85,Tropical Deltaic,1
+2529,482,47,Medium,0.65,Tropical Deltaic,1
+2530,506,47,High,0.85,Tropical Deltaic,1
+2531,493,47,High,0.85,Tropical Deltaic,1
+2532,509,47,High,0.85,Tropical Deltaic,1
+2533,435,47,Medium,0.65,Tropical Deltaic,1
+2534,93,47,Medium,0.65,Tropical Deltaic,1
+2535,88,47,Medium,0.65,Tropical Deltaic,1
+2536,90,47,Low,0.45,Tropical Deltaic,1
+2537,92,47,Low,0.45,Tropical Deltaic,1
+2538,87,47,Medium,0.65,Tropical Deltaic,1
+2539,89,47,High,0.85,Tropical Deltaic,1
+2540,91,47,High,0.85,Tropical Deltaic,1
+2541,94,47,Low,0.45,Tropical Deltaic,1
+2542,281,47,Medium,0.65,Tropical Deltaic,1
+2543,288,47,High,0.85,Tropical Deltaic,1
+2544,321,47,High,0.85,Tropical Deltaic,1
+2545,318,47,Medium,0.65,Tropical Deltaic,1
+2546,311,47,High,0.85,Tropical Deltaic,1
+2547,298,47,Medium,0.65,Tropical Deltaic,1
+2548,295,47,High,0.85,Tropical Deltaic,1
+2549,307,47,High,0.85,Tropical Deltaic,1
+2550,319,47,High,0.85,Tropical Deltaic,1
+2551,294,47,High,0.85,Tropical Deltaic,1
+2552,315,47,Medium,0.65,Tropical Deltaic,1
+2553,279,47,Medium,0.65,Tropical Deltaic,1
+2554,135,47,Low,0.45,Tropical Deltaic,1
+2555,282,47,Medium,0.65,Tropical Deltaic,1
+2556,66,47,High,0.85,Tropical Deltaic,1
+2557,69,47,High,0.85,Tropical Deltaic,1
+2558,63,47,High,0.85,Tropical Deltaic,1
+2559,59,47,Medium,0.65,Tropical Deltaic,1
+2560,64,47,Medium,0.65,Tropical Deltaic,1
+2561,68,47,Low,0.45,Tropical Deltaic,1
+2562,67,47,Low,0.45,Tropical Deltaic,1
+2563,70,47,Medium,0.65,Tropical Deltaic,1
+2564,62,47,Medium,0.65,Tropical Deltaic,1
+2565,60,47,Medium,0.65,Tropical Deltaic,1
+2566,65,47,Medium,0.65,Tropical Deltaic,1
+2567,71,47,Medium,0.65,Tropical Deltaic,1
+2568,61,47,Low,0.45,Tropical Deltaic,1
+2569,35,48,High,0.85,Tropical,11
+2570,29,48,Low,0.45,Tropical,11
+2571,1,48,Medium,0.65,Tropical,11
+2572,14,48,Low,0.45,Tropical,11
+2573,20,48,Medium,0.65,Tropical,11
+2574,6,48,High,0.85,Tropical,11
+2575,32,48,High,0.85,Tropical,11
+2576,11,48,High,0.85,Tropical,11
+2577,4,48,High,0.85,Tropical,11
+2578,34,48,Medium,0.65,Tropical,11
+2579,3,48,High,0.85,Tropical,11
+2580,134,48,Medium,0.65,Tropical,11
+2581,143,48,Medium,0.65,Tropical,11
+2582,178,48,High,0.85,Tropical,11
+2583,120,48,Medium,0.65,Tropical,11
+2584,192,48,High,0.85,Tropical,11
+2585,273,48,Low,0.45,Tropical,11
+2586,189,48,High,0.85,Tropical,11
+2587,145,48,Medium,0.65,Tropical,11
+2588,172,48,Medium,0.65,Tropical,11
+2589,166,48,High,0.85,Tropical,11
+2590,95,48,High,0.85,Tropical,11
+2591,168,48,Medium,0.65,Tropical,11
+2592,125,48,Low,0.45,Tropical,11
+2593,107,48,Medium,0.65,Tropical,11
+2594,180,48,High,0.85,Tropical,11
+2595,169,48,High,0.85,Tropical,11
+2596,165,48,High,0.85,Tropical,11
+2597,155,48,High,0.85,Tropical,11
+2598,227,48,Medium,0.65,Tropical,11
+2599,263,48,High,0.85,Tropical,11
+2600,229,48,High,0.85,Tropical,11
+2601,235,48,Low,0.45,Tropical,11
+2602,205,48,Medium,0.65,Tropical,11
+2603,268,48,Medium,0.65,Tropical,11
+2604,249,48,Low,0.45,Tropical,11
+2605,154,48,Low,0.45,Tropical,11
+2606,257,48,Low,0.45,Tropical,11
+2607,237,48,High,0.85,Tropical,11
+2608,246,48,High,0.85,Tropical,11
+2609,226,48,Low,0.45,Tropical,11
+2610,256,48,High,0.85,Tropical,11
+2611,495,48,Low,0.45,Tropical,11
+2612,422,48,Medium,0.65,Tropical,11
+2613,540,48,High,0.85,Tropical,11
+2614,442,48,High,0.85,Tropical,11
+2615,456,48,Medium,0.65,Tropical,11
+2616,485,48,Low,0.45,Tropical,11
+2617,549,48,Low,0.45,Tropical,11
+2618,520,48,Medium,0.65,Tropical,11
+2619,517,48,High,0.85,Tropical,11
+2620,501,48,Medium,0.65,Tropical,11
+2621,479,48,High,0.85,Tropical,11
+2622,545,48,Low,0.45,Tropical,11
+2623,457,48,High,0.85,Tropical,11
+2624,88,48,Low,0.45,Tropical,11
+2625,87,48,High,0.85,Tropical,11
+2626,91,48,High,0.85,Tropical,11
+2627,93,48,Medium,0.65,Tropical,11
+2628,90,48,Low,0.45,Tropical,11
+2629,89,48,High,0.85,Tropical,11
+2630,94,48,High,0.85,Tropical,11
+2631,92,48,High,0.85,Tropical,11
+2632,323,48,High,0.85,Tropical,11
+2633,307,48,High,0.85,Tropical,11
+2634,281,48,High,0.85,Tropical,11
+2635,280,48,Medium,0.65,Tropical,11
+2636,294,48,Low,0.45,Tropical,11
+2637,295,48,Low,0.45,Tropical,11
+2638,301,48,Medium,0.65,Tropical,11
+2639,308,48,Medium,0.65,Tropical,11
+2640,318,48,Medium,0.65,Tropical,11
+2641,279,48,High,0.85,Tropical,11
+2642,289,48,Medium,0.65,Tropical,11
+2643,326,48,Medium,0.65,Tropical,11
+2644,316,48,High,0.85,Tropical,11
+2645,319,48,Medium,0.65,Tropical,11
+2646,276,48,Medium,0.65,Tropical,11
+2647,68,48,High,0.85,Tropical,11
+2648,67,48,High,0.85,Tropical,11
+2649,70,48,High,0.85,Tropical,11
+2650,62,48,Medium,0.65,Tropical,11
+2651,64,48,Low,0.45,Tropical,11
+2652,65,48,Medium,0.65,Tropical,11
+2653,69,48,Medium,0.65,Tropical,11
+2654,63,48,High,0.85,Tropical,11
+2655,59,48,High,0.85,Tropical,11
+2656,27,49,High,0.85,Semi-arid,11
+2657,18,49,High,0.85,Semi-arid,11
+2658,10,49,High,0.85,Semi-arid,11
+2659,21,49,Low,0.45,Semi-arid,11
+2660,33,49,High,0.85,Semi-arid,11
+2661,23,49,High,0.85,Semi-arid,11
+2662,31,49,High,0.85,Semi-arid,11
+2663,3,49,Medium,0.65,Semi-arid,11
+2664,24,49,Medium,0.65,Semi-arid,11
+2665,4,49,Low,0.45,Semi-arid,11
+2666,22,49,Medium,0.65,Semi-arid,11
+2667,32,49,High,0.85,Semi-arid,11
+2668,13,49,Medium,0.65,Semi-arid,11
+2669,25,49,High,0.85,Semi-arid,11
+2670,8,49,Medium,0.65,Semi-arid,11
+2671,273,49,High,0.85,Semi-arid,11
+2672,119,49,High,0.85,Semi-arid,11
+2673,184,49,Low,0.45,Semi-arid,11
+2674,142,49,Low,0.45,Semi-arid,11
+2675,164,49,Medium,0.65,Semi-arid,11
+2676,115,49,Medium,0.65,Semi-arid,11
+2677,165,49,High,0.85,Semi-arid,11
+2678,110,49,High,0.85,Semi-arid,11
+2679,145,49,High,0.85,Semi-arid,11
+2680,125,49,High,0.85,Semi-arid,11
+2681,199,49,Medium,0.65,Semi-arid,11
+2682,206,49,High,0.85,Semi-arid,11
+2683,212,49,Low,0.45,Semi-arid,11
+2684,214,49,Medium,0.65,Semi-arid,11
+2685,210,49,High,0.85,Semi-arid,11
+2686,201,49,Low,0.45,Semi-arid,11
+2687,255,49,High,0.85,Semi-arid,11
+2688,235,49,High,0.85,Semi-arid,11
+2689,233,49,Medium,0.65,Semi-arid,11
+2690,247,49,Medium,0.65,Semi-arid,11
+2691,197,49,High,0.85,Semi-arid,11
+2692,204,49,Low,0.45,Semi-arid,11
+2693,217,49,High,0.85,Semi-arid,11
+2694,215,49,Medium,0.65,Semi-arid,11
+2695,200,49,High,0.85,Semi-arid,11
+2696,254,49,Medium,0.65,Semi-arid,11
+2697,231,49,Medium,0.65,Semi-arid,11
+2698,463,49,Medium,0.65,Semi-arid,11
+2699,528,49,High,0.85,Semi-arid,11
+2700,520,49,High,0.85,Semi-arid,11
+2701,539,49,High,0.85,Semi-arid,11
+2702,548,49,Low,0.45,Semi-arid,11
+2703,443,49,High,0.85,Semi-arid,11
+2704,550,49,High,0.85,Semi-arid,11
+2705,447,49,High,0.85,Semi-arid,11
+2706,94,49,Medium,0.65,Semi-arid,11
+2707,93,49,Medium,0.65,Semi-arid,11
+2708,92,49,Medium,0.65,Semi-arid,11
+2709,87,49,Medium,0.65,Semi-arid,11
+2710,91,49,Medium,0.65,Semi-arid,11
+2711,88,49,Low,0.45,Semi-arid,11
+2712,89,49,High,0.85,Semi-arid,11
+2713,90,49,High,0.85,Semi-arid,11
+2714,326,49,Medium,0.65,Semi-arid,11
+2715,277,49,High,0.85,Semi-arid,11
+2716,287,49,Medium,0.65,Semi-arid,11
+2717,295,49,High,0.85,Semi-arid,11
+2718,318,49,Low,0.45,Semi-arid,11
+2719,301,49,Medium,0.65,Semi-arid,11
+2720,300,49,Medium,0.65,Semi-arid,11
+2721,316,49,High,0.85,Semi-arid,11
+2722,63,49,Medium,0.65,Semi-arid,11
+2723,67,49,Low,0.45,Semi-arid,11
+2724,60,49,High,0.85,Semi-arid,11
+2725,70,49,High,0.85,Semi-arid,11
+2726,69,49,Medium,0.65,Semi-arid,11
+2727,71,49,High,0.85,Semi-arid,11
+2728,68,49,High,0.85,Semi-arid,11
+2729,64,49,Medium,0.65,Semi-arid,11
+2730,59,49,Medium,0.65,Semi-arid,11
+2731,65,49,High,0.85,Semi-arid,11
+2732,62,49,Medium,0.65,Semi-arid,11
+2733,28,50,Medium,0.65,Semi-arid,11
+2734,5,50,High,0.85,Semi-arid,11
+2735,24,50,Low,0.45,Semi-arid,11
+2736,23,50,High,0.85,Semi-arid,11
+2737,19,50,High,0.85,Semi-arid,11
+2738,12,50,High,0.85,Semi-arid,11
+2739,4,50,High,0.85,Semi-arid,11
+2740,14,50,Low,0.45,Semi-arid,11
+2741,27,50,High,0.85,Semi-arid,11
+2742,21,50,High,0.85,Semi-arid,11
+2743,32,50,Medium,0.65,Semi-arid,11
+2744,22,50,High,0.85,Semi-arid,11
+2745,15,50,High,0.85,Semi-arid,11
+2746,25,50,High,0.85,Semi-arid,11
+2747,11,50,High,0.85,Semi-arid,11
+2748,20,50,Medium,0.65,Semi-arid,11
+2749,13,50,Low,0.45,Semi-arid,11
+2750,162,50,High,0.85,Semi-arid,11
+2751,123,50,Medium,0.65,Semi-arid,11
+2752,151,50,High,0.85,Semi-arid,11
+2753,184,50,Low,0.45,Semi-arid,11
+2754,132,50,Medium,0.65,Semi-arid,11
+2755,189,50,High,0.85,Semi-arid,11
+2756,149,50,High,0.85,Semi-arid,11
+2757,144,50,Medium,0.65,Semi-arid,11
+2758,146,50,High,0.85,Semi-arid,11
+2759,114,50,High,0.85,Semi-arid,11
+2760,148,50,Medium,0.65,Semi-arid,11
+2761,168,50,Medium,0.65,Semi-arid,11
+2762,272,50,Medium,0.65,Semi-arid,11
+2763,111,50,High,0.85,Semi-arid,11
+2764,118,50,Low,0.45,Semi-arid,11
+2765,188,50,High,0.85,Semi-arid,11
+2766,194,50,Medium,0.65,Semi-arid,11
+2767,231,50,Low,0.45,Semi-arid,11
+2768,216,50,High,0.85,Semi-arid,11
+2769,202,50,Medium,0.65,Semi-arid,11
+2770,218,50,High,0.85,Semi-arid,11
+2771,204,50,High,0.85,Semi-arid,11
+2772,244,50,High,0.85,Semi-arid,11
+2773,261,50,Medium,0.65,Semi-arid,11
+2774,237,50,Low,0.45,Semi-arid,11
+2775,199,50,Medium,0.65,Semi-arid,11
+2776,222,50,Low,0.45,Semi-arid,11
+2777,201,50,Low,0.45,Semi-arid,11
+2778,257,50,Medium,0.65,Semi-arid,11
+2779,253,50,High,0.85,Semi-arid,11
+2780,492,50,Medium,0.65,Semi-arid,11
+2781,523,50,Medium,0.65,Semi-arid,11
+2782,430,50,High,0.85,Semi-arid,11
+2783,449,50,Medium,0.65,Semi-arid,11
+2784,419,50,High,0.85,Semi-arid,11
+2785,451,50,Low,0.45,Semi-arid,11
+2786,435,50,High,0.85,Semi-arid,11
+2787,438,50,High,0.85,Semi-arid,11
+2788,516,50,Medium,0.65,Semi-arid,11
+2789,546,50,Medium,0.65,Semi-arid,11
+2790,545,50,Medium,0.65,Semi-arid,11
+2791,446,50,High,0.85,Semi-arid,11
+2792,469,50,High,0.85,Semi-arid,11
+2793,462,50,Low,0.45,Semi-arid,11
+2794,417,50,High,0.85,Semi-arid,11
+2795,499,50,High,0.85,Semi-arid,11
+2796,520,50,High,0.85,Semi-arid,11
+2797,485,50,Medium,0.65,Semi-arid,11
+2798,94,50,Low,0.45,Semi-arid,11
+2799,89,50,Medium,0.65,Semi-arid,11
+2800,90,50,Low,0.45,Semi-arid,11
+2801,91,50,Medium,0.65,Semi-arid,11
+2802,92,50,High,0.85,Semi-arid,11
+2803,88,50,Medium,0.65,Semi-arid,11
+2804,87,50,Low,0.45,Semi-arid,11
+2805,93,50,High,0.85,Semi-arid,11
+2806,289,50,Low,0.45,Semi-arid,11
+2807,295,50,High,0.85,Semi-arid,11
+2808,326,50,High,0.85,Semi-arid,11
+2809,278,50,Medium,0.65,Semi-arid,11
+2810,293,50,Medium,0.65,Semi-arid,11
+2811,299,50,Low,0.45,Semi-arid,11
+2812,312,50,High,0.85,Semi-arid,11
+2813,313,50,Medium,0.65,Semi-arid,11
+2814,298,50,Medium,0.65,Semi-arid,11
+2815,311,50,Medium,0.65,Semi-arid,11
+2816,284,50,High,0.85,Semi-arid,11
+2817,318,50,High,0.85,Semi-arid,11
+2818,135,50,High,0.85,Semi-arid,11
+2819,294,50,Low,0.45,Semi-arid,11
+2820,66,50,Medium,0.65,Semi-arid,11
+2821,68,50,High,0.85,Semi-arid,11
+2822,61,50,Low,0.45,Semi-arid,11
+2823,67,50,Medium,0.65,Semi-arid,11
+2824,71,50,Medium,0.65,Semi-arid,11
+2825,70,50,High,0.85,Semi-arid,11
+2826,64,50,High,0.85,Semi-arid,11
+2827,63,50,Medium,0.65,Semi-arid,11
+2828,59,50,High,0.85,Semi-arid,11
+2829,62,50,High,0.85,Semi-arid,11
+2830,27,51,Low,0.45,Semi-arid,11
+2831,1,51,High,0.85,Semi-arid,11
+2832,12,51,Medium,0.65,Semi-arid,11
+2833,33,51,High,0.85,Semi-arid,11
+2834,24,51,High,0.85,Semi-arid,11
+2835,5,51,Low,0.45,Semi-arid,11
+2836,30,51,High,0.85,Semi-arid,11
+2837,4,51,High,0.85,Semi-arid,11
+2838,18,51,Low,0.45,Semi-arid,11
+2839,14,51,Medium,0.65,Semi-arid,11
+2840,31,51,Medium,0.65,Semi-arid,11
+2841,16,51,Low,0.45,Semi-arid,11
+2842,193,51,High,0.85,Semi-arid,11
+2843,270,51,High,0.85,Semi-arid,11
+2844,192,51,High,0.85,Semi-arid,11
+2845,195,51,Low,0.45,Semi-arid,11
+2846,157,51,High,0.85,Semi-arid,11
+2847,108,51,Medium,0.65,Semi-arid,11
+2848,95,51,High,0.85,Semi-arid,11
+2849,149,51,High,0.85,Semi-arid,11
+2850,113,51,Medium,0.65,Semi-arid,11
+2851,115,51,High,0.85,Semi-arid,11
+2852,111,51,Low,0.45,Semi-arid,11
+2853,160,51,Medium,0.65,Semi-arid,11
+2854,120,51,Medium,0.65,Semi-arid,11
+2855,127,51,Low,0.45,Semi-arid,11
+2856,139,51,High,0.85,Semi-arid,11
+2857,165,51,High,0.85,Semi-arid,11
+2858,263,51,Medium,0.65,Semi-arid,11
+2859,238,51,High,0.85,Semi-arid,11
+2860,212,51,Medium,0.65,Semi-arid,11
+2861,241,51,Low,0.45,Semi-arid,11
+2862,259,51,Low,0.45,Semi-arid,11
+2863,215,51,High,0.85,Semi-arid,11
+2864,239,51,Medium,0.65,Semi-arid,11
+2865,203,51,High,0.85,Semi-arid,11
+2866,222,51,Medium,0.65,Semi-arid,11
+2867,247,51,High,0.85,Semi-arid,11
+2868,198,51,High,0.85,Semi-arid,11
+2869,248,51,High,0.85,Semi-arid,11
+2870,544,51,Medium,0.65,Semi-arid,11
+2871,540,51,High,0.85,Semi-arid,11
+2872,496,51,Medium,0.65,Semi-arid,11
+2873,491,51,Low,0.45,Semi-arid,11
+2874,471,51,High,0.85,Semi-arid,11
+2875,519,51,Medium,0.65,Semi-arid,11
+2876,511,51,Medium,0.65,Semi-arid,11
+2877,478,51,Medium,0.65,Semi-arid,11
+2878,416,51,Medium,0.65,Semi-arid,11
+2879,447,51,High,0.85,Semi-arid,11
+2880,465,51,High,0.85,Semi-arid,11
+2881,548,51,Medium,0.65,Semi-arid,11
+2882,439,51,Low,0.45,Semi-arid,11
+2883,433,51,Medium,0.65,Semi-arid,11
+2884,545,51,Low,0.45,Semi-arid,11
+2885,550,51,High,0.85,Semi-arid,11
+2886,531,51,Medium,0.65,Semi-arid,11
+2887,474,51,High,0.85,Semi-arid,11
+2888,87,51,Medium,0.65,Semi-arid,11
+2889,91,51,High,0.85,Semi-arid,11
+2890,88,51,High,0.85,Semi-arid,11
+2891,89,51,Medium,0.65,Semi-arid,11
+2892,92,51,High,0.85,Semi-arid,11
+2893,93,51,Medium,0.65,Semi-arid,11
+2894,94,51,Medium,0.65,Semi-arid,11
+2895,90,51,High,0.85,Semi-arid,11
+2896,283,51,High,0.85,Semi-arid,11
+2897,307,51,Medium,0.65,Semi-arid,11
+2898,319,51,Medium,0.65,Semi-arid,11
+2899,290,51,Medium,0.65,Semi-arid,11
+2900,300,51,Medium,0.65,Semi-arid,11
+2901,279,51,Low,0.45,Semi-arid,11
+2902,276,51,High,0.85,Semi-arid,11
+2903,308,51,High,0.85,Semi-arid,11
+2904,327,51,Low,0.45,Semi-arid,11
+2905,282,51,High,0.85,Semi-arid,11
+2906,296,51,Medium,0.65,Semi-arid,11
+2907,295,51,Low,0.45,Semi-arid,11
+2908,316,51,Medium,0.65,Semi-arid,11
+2909,298,51,Medium,0.65,Semi-arid,11
+2910,67,51,High,0.85,Semi-arid,11
+2911,64,51,Medium,0.65,Semi-arid,11
+2912,59,51,Medium,0.65,Semi-arid,11
+2913,70,51,Medium,0.65,Semi-arid,11
+2914,71,51,Medium,0.65,Semi-arid,11
+2915,65,51,Medium,0.65,Semi-arid,11
+2916,60,51,Medium,0.65,Semi-arid,11
+2917,66,51,Low,0.45,Semi-arid,11
+2918,18,52,High,0.85,Semi-arid,11
+2919,16,52,Medium,0.65,Semi-arid,11
+2920,22,52,Low,0.45,Semi-arid,11
+2921,31,52,High,0.85,Semi-arid,11
+2922,28,52,High,0.85,Semi-arid,11
+2923,12,52,Low,0.45,Semi-arid,11
+2924,1,52,High,0.85,Semi-arid,11
+2925,23,52,Medium,0.65,Semi-arid,11
+2926,25,52,Medium,0.65,Semi-arid,11
+2927,3,52,High,0.85,Semi-arid,11
+2928,168,52,High,0.85,Semi-arid,11
+2929,181,52,Low,0.45,Semi-arid,11
+2930,176,52,Medium,0.65,Semi-arid,11
+2931,188,52,High,0.85,Semi-arid,11
+2932,175,52,High,0.85,Semi-arid,11
+2933,107,52,High,0.85,Semi-arid,11
+2934,103,52,Medium,0.65,Semi-arid,11
+2935,125,52,High,0.85,Semi-arid,11
+2936,238,52,High,0.85,Semi-arid,11
+2937,211,52,Medium,0.65,Semi-arid,11
+2938,250,52,High,0.85,Semi-arid,11
+2939,226,52,High,0.85,Semi-arid,11
+2940,264,52,Low,0.45,Semi-arid,11
+2941,242,52,High,0.85,Semi-arid,11
+2942,223,52,Medium,0.65,Semi-arid,11
+2943,202,52,Medium,0.65,Semi-arid,11
+2944,266,52,Medium,0.65,Semi-arid,11
+2945,425,52,Medium,0.65,Semi-arid,11
+2946,519,52,Medium,0.65,Semi-arid,11
+2947,472,52,High,0.85,Semi-arid,11
+2948,493,52,Low,0.45,Semi-arid,11
+2949,505,52,Medium,0.65,Semi-arid,11
+2950,540,52,High,0.85,Semi-arid,11
+2951,423,52,Medium,0.65,Semi-arid,11
+2952,456,52,Medium,0.65,Semi-arid,11
+2953,500,52,Medium,0.65,Semi-arid,11
+2954,93,52,High,0.85,Semi-arid,11
+2955,87,52,High,0.85,Semi-arid,11
+2956,89,52,Medium,0.65,Semi-arid,11
+2957,94,52,High,0.85,Semi-arid,11
+2958,90,52,High,0.85,Semi-arid,11
+2959,92,52,High,0.85,Semi-arid,11
+2960,91,52,Medium,0.65,Semi-arid,11
+2961,88,52,Medium,0.65,Semi-arid,11
+2962,299,52,High,0.85,Semi-arid,11
+2963,312,52,High,0.85,Semi-arid,11
+2964,287,52,High,0.85,Semi-arid,11
+2965,291,52,High,0.85,Semi-arid,11
+2966,289,52,Medium,0.65,Semi-arid,11
+2967,296,52,High,0.85,Semi-arid,11
+2968,304,52,Medium,0.65,Semi-arid,11
+2969,322,52,Medium,0.65,Semi-arid,11
+2970,315,52,Medium,0.65,Semi-arid,11
+2971,275,52,Low,0.45,Semi-arid,11
+2972,311,52,High,0.85,Semi-arid,11
+2973,314,52,High,0.85,Semi-arid,11
+2974,321,52,Low,0.45,Semi-arid,11
+2975,319,52,Medium,0.65,Semi-arid,11
+2976,65,52,Low,0.45,Semi-arid,11
+2977,59,52,High,0.85,Semi-arid,11
+2978,70,52,Low,0.45,Semi-arid,11
+2979,69,52,Medium,0.65,Semi-arid,11
+2980,60,52,High,0.85,Semi-arid,11
+2981,63,52,Medium,0.65,Semi-arid,11
+2982,67,52,High,0.85,Semi-arid,11
+2983,68,52,High,0.85,Semi-arid,11
+2984,22,53,High,0.85,Tropical Coastal,6
+2985,25,53,Medium,0.65,Tropical Coastal,6
+2986,35,53,Medium,0.65,Tropical Coastal,6
+2987,18,53,Medium,0.65,Tropical Coastal,6
+2988,9,53,Low,0.45,Tropical Coastal,6
+2989,2,53,High,0.85,Tropical Coastal,6
+2990,31,53,Medium,0.65,Tropical Coastal,6
+2991,27,53,Medium,0.65,Tropical Coastal,6
+2992,14,53,Low,0.45,Tropical Coastal,6
+2993,34,53,High,0.85,Tropical Coastal,6
+2994,32,53,Low,0.45,Tropical Coastal,6
+2995,4,53,Medium,0.65,Tropical Coastal,6
+2996,12,53,Low,0.45,Tropical Coastal,6
+2997,15,53,Medium,0.65,Tropical Coastal,6
+2998,19,53,High,0.85,Tropical Coastal,6
+2999,10,53,Medium,0.65,Tropical Coastal,6
+3000,5,53,Medium,0.65,Tropical Coastal,6
+3001,7,53,Medium,0.65,Tropical Coastal,6
+3002,190,53,High,0.85,Tropical Coastal,6
+3003,148,53,High,0.85,Tropical Coastal,6
+3004,109,53,Low,0.45,Tropical Coastal,6
+3005,150,53,High,0.85,Tropical Coastal,6
+3006,102,53,Medium,0.65,Tropical Coastal,6
+3007,164,53,Medium,0.65,Tropical Coastal,6
+3008,171,53,High,0.85,Tropical Coastal,6
+3009,157,53,Low,0.45,Tropical Coastal,6
+3010,175,53,High,0.85,Tropical Coastal,6
+3011,126,53,High,0.85,Tropical Coastal,6
+3012,174,53,High,0.85,Tropical Coastal,6
+3013,163,53,Low,0.45,Tropical Coastal,6
+3014,208,53,High,0.85,Tropical Coastal,6
+3015,210,53,High,0.85,Tropical Coastal,6
+3016,261,53,Medium,0.65,Tropical Coastal,6
+3017,263,53,Low,0.45,Tropical Coastal,6
+3018,231,53,Medium,0.65,Tropical Coastal,6
+3019,213,53,High,0.85,Tropical Coastal,6
+3020,264,53,Low,0.45,Tropical Coastal,6
+3021,225,53,Medium,0.65,Tropical Coastal,6
+3022,250,53,High,0.85,Tropical Coastal,6
+3023,202,53,Low,0.45,Tropical Coastal,6
+3024,219,53,Low,0.45,Tropical Coastal,6
+3025,222,53,High,0.85,Tropical Coastal,6
+3026,214,53,High,0.85,Tropical Coastal,6
+3027,223,53,High,0.85,Tropical Coastal,6
+3028,220,53,Medium,0.65,Tropical Coastal,6
+3029,467,53,Medium,0.65,Tropical Coastal,6
+3030,519,53,Medium,0.65,Tropical Coastal,6
+3031,492,53,Low,0.45,Tropical Coastal,6
+3032,475,53,Low,0.45,Tropical Coastal,6
+3033,480,53,High,0.85,Tropical Coastal,6
+3034,546,53,Medium,0.65,Tropical Coastal,6
+3035,525,53,High,0.85,Tropical Coastal,6
+3036,485,53,Low,0.45,Tropical Coastal,6
+3037,443,53,Medium,0.65,Tropical Coastal,6
+3038,470,53,High,0.85,Tropical Coastal,6
+3039,447,53,High,0.85,Tropical Coastal,6
+3040,538,53,Medium,0.65,Tropical Coastal,6
+3041,510,53,High,0.85,Tropical Coastal,6
+3042,484,53,High,0.85,Tropical Coastal,6
+3043,465,53,High,0.85,Tropical Coastal,6
+3044,94,53,Low,0.45,Tropical Coastal,6
+3045,92,53,High,0.85,Tropical Coastal,6
+3046,93,53,Medium,0.65,Tropical Coastal,6
+3047,87,53,Medium,0.65,Tropical Coastal,6
+3048,88,53,Medium,0.65,Tropical Coastal,6
+3049,90,53,High,0.85,Tropical Coastal,6
+3050,89,53,Low,0.45,Tropical Coastal,6
+3051,91,53,Low,0.45,Tropical Coastal,6
+3052,290,53,Medium,0.65,Tropical Coastal,6
+3053,297,53,Medium,0.65,Tropical Coastal,6
+3054,286,53,Low,0.45,Tropical Coastal,6
+3055,292,53,High,0.85,Tropical Coastal,6
+3056,295,53,Medium,0.65,Tropical Coastal,6
+3057,288,53,Low,0.45,Tropical Coastal,6
+3058,276,53,Medium,0.65,Tropical Coastal,6
+3059,300,53,Medium,0.65,Tropical Coastal,6
+3060,287,53,High,0.85,Tropical Coastal,6
+3061,293,53,High,0.85,Tropical Coastal,6
+3062,324,53,Low,0.45,Tropical Coastal,6
+3063,326,53,Medium,0.65,Tropical Coastal,6
+3064,283,53,High,0.85,Tropical Coastal,6
+3065,71,53,Low,0.45,Tropical Coastal,6
+3066,63,53,Low,0.45,Tropical Coastal,6
+3067,62,53,Medium,0.65,Tropical Coastal,6
+3068,69,53,Medium,0.65,Tropical Coastal,6
+3069,64,53,Low,0.45,Tropical Coastal,6
+3070,61,53,Medium,0.65,Tropical Coastal,6
+3071,60,53,High,0.85,Tropical Coastal,6
+3072,59,53,Medium,0.65,Tropical Coastal,6
+3073,68,53,High,0.85,Tropical Coastal,6
+3074,65,53,Medium,0.65,Tropical Coastal,6
+3075,70,53,High,0.85,Tropical Coastal,6
+3076,67,53,Medium,0.65,Tropical Coastal,6
+3077,66,53,High,0.85,Tropical Coastal,6
+3078,21,54,Low,0.45,Tropical,3
+3079,13,54,High,0.85,Tropical,3
+3080,26,54,Medium,0.65,Tropical,3
+3081,31,54,High,0.85,Tropical,3
+3082,16,54,Low,0.45,Tropical,3
+3083,35,54,Low,0.45,Tropical,3
+3084,3,54,High,0.85,Tropical,3
+3085,2,54,Medium,0.65,Tropical,3
+3086,30,54,Low,0.45,Tropical,3
+3087,22,54,Low,0.45,Tropical,3
+3088,18,54,Medium,0.65,Tropical,3
+3089,32,54,High,0.85,Tropical,3
+3090,181,54,Medium,0.65,Tropical,3
+3091,138,54,Low,0.45,Tropical,3
+3092,102,54,Medium,0.65,Tropical,3
+3093,180,54,Low,0.45,Tropical,3
+3094,104,54,Low,0.45,Tropical,3
+3095,146,54,Medium,0.65,Tropical,3
+3096,178,54,High,0.85,Tropical,3
+3097,121,54,Medium,0.65,Tropical,3
+3098,223,54,High,0.85,Tropical,3
+3099,236,54,Medium,0.65,Tropical,3
+3100,244,54,High,0.85,Tropical,3
+3101,214,54,Medium,0.65,Tropical,3
+3102,208,54,Medium,0.65,Tropical,3
+3103,252,54,Low,0.45,Tropical,3
+3104,250,54,Medium,0.65,Tropical,3
+3105,218,54,Low,0.45,Tropical,3
+3106,243,54,High,0.85,Tropical,3
+3107,256,54,High,0.85,Tropical,3
+3108,207,54,Low,0.45,Tropical,3
+3109,469,54,Medium,0.65,Tropical,3
+3110,499,54,Medium,0.65,Tropical,3
+3111,421,54,High,0.85,Tropical,3
+3112,484,54,Low,0.45,Tropical,3
+3113,488,54,Low,0.45,Tropical,3
+3114,481,54,Medium,0.65,Tropical,3
+3115,539,54,Medium,0.65,Tropical,3
+3116,433,54,High,0.85,Tropical,3
+3117,423,54,Medium,0.65,Tropical,3
+3118,545,54,Low,0.45,Tropical,3
+3119,461,54,High,0.85,Tropical,3
+3120,485,54,High,0.85,Tropical,3
+3121,465,54,High,0.85,Tropical,3
+3122,517,54,Medium,0.65,Tropical,3
+3123,506,54,Medium,0.65,Tropical,3
+3124,505,54,Medium,0.65,Tropical,3
+3125,546,54,High,0.85,Tropical,3
+3126,94,54,High,0.85,Tropical,3
+3127,88,54,High,0.85,Tropical,3
+3128,93,54,Medium,0.65,Tropical,3
+3129,90,54,Low,0.45,Tropical,3
+3130,91,54,Medium,0.65,Tropical,3
+3131,92,54,Low,0.45,Tropical,3
+3132,89,54,Medium,0.65,Tropical,3
+3133,87,54,Medium,0.65,Tropical,3
+3134,313,54,Medium,0.65,Tropical,3
+3135,312,54,High,0.85,Tropical,3
+3136,297,54,High,0.85,Tropical,3
+3137,311,54,High,0.85,Tropical,3
+3138,306,54,Medium,0.65,Tropical,3
+3139,293,54,Medium,0.65,Tropical,3
+3140,276,54,High,0.85,Tropical,3
+3141,320,54,High,0.85,Tropical,3
+3142,310,54,Medium,0.65,Tropical,3
+3143,287,54,Low,0.45,Tropical,3
+3144,278,54,High,0.85,Tropical,3
+3145,285,54,High,0.85,Tropical,3
+3146,301,54,Low,0.45,Tropical,3
+3147,321,54,High,0.85,Tropical,3
+3148,316,54,High,0.85,Tropical,3
+3149,279,54,High,0.85,Tropical,3
+3150,65,54,Medium,0.65,Tropical,3
+3151,71,54,Low,0.45,Tropical,3
+3152,67,54,Medium,0.65,Tropical,3
+3153,66,54,Medium,0.65,Tropical,3
+3154,63,54,Low,0.45,Tropical,3
+3155,61,54,High,0.85,Tropical,3
+3156,69,54,Medium,0.65,Tropical,3
+3157,70,54,Low,0.45,Tropical,3
+3158,59,54,High,0.85,Tropical,3
+3159,60,54,High,0.85,Tropical,3
+3160,62,54,High,0.85,Tropical,3
+3161,64,54,High,0.85,Tropical,3
+3162,68,54,High,0.85,Tropical,3
+3163,27,55,Low,0.45,Tropical Coastal,3
+3164,20,55,Low,0.45,Tropical Coastal,3
+3165,32,55,High,0.85,Tropical Coastal,3
+3166,9,55,High,0.85,Tropical Coastal,3
+3167,23,55,Medium,0.65,Tropical Coastal,3
+3168,21,55,Medium,0.65,Tropical Coastal,3
+3169,11,55,High,0.85,Tropical Coastal,3
+3170,1,55,Low,0.45,Tropical Coastal,3
+3171,25,55,High,0.85,Tropical Coastal,3
+3172,14,55,Medium,0.65,Tropical Coastal,3
+3173,6,55,Low,0.45,Tropical Coastal,3
+3174,29,55,Low,0.45,Tropical Coastal,3
+3175,35,55,Low,0.45,Tropical Coastal,3
+3176,24,55,Medium,0.65,Tropical Coastal,3
+3177,34,55,High,0.85,Tropical Coastal,3
+3178,16,55,High,0.85,Tropical Coastal,3
+3179,3,55,Medium,0.65,Tropical Coastal,3
+3180,12,55,Low,0.45,Tropical Coastal,3
+3181,114,55,Medium,0.65,Tropical Coastal,3
+3182,105,55,High,0.85,Tropical Coastal,3
+3183,129,55,Medium,0.65,Tropical Coastal,3
+3184,115,55,Medium,0.65,Tropical Coastal,3
+3185,96,55,High,0.85,Tropical Coastal,3
+3186,189,55,Low,0.45,Tropical Coastal,3
+3187,271,55,Medium,0.65,Tropical Coastal,3
+3188,167,55,Medium,0.65,Tropical Coastal,3
+3189,194,55,High,0.85,Tropical Coastal,3
+3190,192,55,High,0.85,Tropical Coastal,3
+3191,110,55,High,0.85,Tropical Coastal,3
+3192,218,55,High,0.85,Tropical Coastal,3
+3193,226,55,Medium,0.65,Tropical Coastal,3
+3194,263,55,High,0.85,Tropical Coastal,3
+3195,251,55,High,0.85,Tropical Coastal,3
+3196,196,55,Low,0.45,Tropical Coastal,3
+3197,254,55,High,0.85,Tropical Coastal,3
+3198,219,55,Low,0.45,Tropical Coastal,3
+3199,220,55,Medium,0.65,Tropical Coastal,3
+3200,234,55,Medium,0.65,Tropical Coastal,3
+3201,227,55,Medium,0.65,Tropical Coastal,3
+3202,230,55,High,0.85,Tropical Coastal,3
+3203,228,55,Medium,0.65,Tropical Coastal,3
+3204,203,55,High,0.85,Tropical Coastal,3
+3205,201,55,High,0.85,Tropical Coastal,3
+3206,209,55,High,0.85,Tropical Coastal,3
+3207,223,55,Low,0.45,Tropical Coastal,3
+3208,474,55,High,0.85,Tropical Coastal,3
+3209,437,55,Low,0.45,Tropical Coastal,3
+3210,528,55,High,0.85,Tropical Coastal,3
+3211,501,55,High,0.85,Tropical Coastal,3
+3212,444,55,High,0.85,Tropical Coastal,3
+3213,471,55,Medium,0.65,Tropical Coastal,3
+3214,537,55,High,0.85,Tropical Coastal,3
+3215,465,55,High,0.85,Tropical Coastal,3
+3216,475,55,Medium,0.65,Tropical Coastal,3
+3217,88,55,High,0.85,Tropical Coastal,3
+3218,94,55,High,0.85,Tropical Coastal,3
+3219,87,55,Medium,0.65,Tropical Coastal,3
+3220,89,55,High,0.85,Tropical Coastal,3
+3221,93,55,High,0.85,Tropical Coastal,3
+3222,92,55,Medium,0.65,Tropical Coastal,3
+3223,90,55,Low,0.45,Tropical Coastal,3
+3224,91,55,Low,0.45,Tropical Coastal,3
+3225,276,55,Low,0.45,Tropical Coastal,3
+3226,319,55,Medium,0.65,Tropical Coastal,3
+3227,280,55,Medium,0.65,Tropical Coastal,3
+3228,282,55,High,0.85,Tropical Coastal,3
+3229,303,55,Low,0.45,Tropical Coastal,3
+3230,326,55,Medium,0.65,Tropical Coastal,3
+3231,313,55,Medium,0.65,Tropical Coastal,3
+3232,277,55,Medium,0.65,Tropical Coastal,3
+3233,316,55,Medium,0.65,Tropical Coastal,3
+3234,321,55,High,0.85,Tropical Coastal,3
+3235,302,55,High,0.85,Tropical Coastal,3
+3236,288,55,High,0.85,Tropical Coastal,3
+3237,70,55,High,0.85,Tropical Coastal,3
+3238,71,55,Low,0.45,Tropical Coastal,3
+3239,63,55,Medium,0.65,Tropical Coastal,3
+3240,60,55,Medium,0.65,Tropical Coastal,3
+3241,65,55,Medium,0.65,Tropical Coastal,3
+3242,61,55,Medium,0.65,Tropical Coastal,3
+3243,59,55,High,0.85,Tropical Coastal,3
+3244,67,55,Low,0.45,Tropical Coastal,3
+3245,64,55,Medium,0.65,Tropical Coastal,3
+3246,69,55,Low,0.45,Tropical Coastal,3
+3247,68,55,High,0.85,Tropical Coastal,3
+3248,66,55,Low,0.45,Tropical Coastal,3
+3249,62,55,High,0.85,Tropical Coastal,3
+3250,23,56,Low,0.45,Tropical,3
+3251,21,56,High,0.85,Tropical,3
+3252,33,56,High,0.85,Tropical,3
+3253,5,56,Medium,0.65,Tropical,3
+3254,15,56,High,0.85,Tropical,3
+3255,8,56,High,0.85,Tropical,3
+3256,1,56,Medium,0.65,Tropical,3
+3257,35,56,High,0.85,Tropical,3
+3258,7,56,Medium,0.65,Tropical,3
+3259,16,56,Medium,0.65,Tropical,3
+3260,17,56,Low,0.45,Tropical,3
+3261,34,56,Medium,0.65,Tropical,3
+3262,11,56,High,0.85,Tropical,3
+3263,6,56,Medium,0.65,Tropical,3
+3264,26,56,High,0.85,Tropical,3
+3265,30,56,High,0.85,Tropical,3
+3266,29,56,High,0.85,Tropical,3
+3267,10,56,Medium,0.65,Tropical,3
+3268,165,56,High,0.85,Tropical,3
+3269,194,56,High,0.85,Tropical,3
+3270,162,56,High,0.85,Tropical,3
+3271,102,56,Medium,0.65,Tropical,3
+3272,168,56,Medium,0.65,Tropical,3
+3273,142,56,Medium,0.65,Tropical,3
+3274,130,56,Medium,0.65,Tropical,3
+3275,128,56,High,0.85,Tropical,3
+3276,101,56,Low,0.45,Tropical,3
+3277,167,56,Medium,0.65,Tropical,3
+3278,159,56,Low,0.45,Tropical,3
+3279,176,56,Medium,0.65,Tropical,3
+3280,164,56,High,0.85,Tropical,3
+3281,148,56,Medium,0.65,Tropical,3
+3282,186,56,High,0.85,Tropical,3
+3283,250,56,High,0.85,Tropical,3
+3284,201,56,Medium,0.65,Tropical,3
+3285,239,56,High,0.85,Tropical,3
+3286,217,56,Medium,0.65,Tropical,3
+3287,215,56,High,0.85,Tropical,3
+3288,231,56,High,0.85,Tropical,3
+3289,267,56,High,0.85,Tropical,3
+3290,242,56,Medium,0.65,Tropical,3
+3291,221,56,Low,0.45,Tropical,3
+3292,233,56,Medium,0.65,Tropical,3
+3293,226,56,High,0.85,Tropical,3
+3294,234,56,Medium,0.65,Tropical,3
+3295,268,56,High,0.85,Tropical,3
+3296,197,56,Medium,0.65,Tropical,3
+3297,244,56,High,0.85,Tropical,3
+3298,416,56,High,0.85,Tropical,3
+3299,536,56,Low,0.45,Tropical,3
+3300,534,56,Low,0.45,Tropical,3
+3301,434,56,Medium,0.65,Tropical,3
+3302,470,56,High,0.85,Tropical,3
+3303,421,56,High,0.85,Tropical,3
+3304,435,56,High,0.85,Tropical,3
+3305,453,56,Medium,0.65,Tropical,3
+3306,520,56,High,0.85,Tropical,3
+3307,496,56,High,0.85,Tropical,3
+3308,449,56,High,0.85,Tropical,3
+3309,462,56,Medium,0.65,Tropical,3
+3310,93,56,Medium,0.65,Tropical,3
+3311,89,56,Medium,0.65,Tropical,3
+3312,88,56,Low,0.45,Tropical,3
+3313,90,56,High,0.85,Tropical,3
+3314,92,56,High,0.85,Tropical,3
+3315,87,56,Medium,0.65,Tropical,3
+3316,91,56,High,0.85,Tropical,3
+3317,94,56,Medium,0.65,Tropical,3
+3318,287,56,High,0.85,Tropical,3
+3319,278,56,Low,0.45,Tropical,3
+3320,314,56,High,0.85,Tropical,3
+3321,135,56,High,0.85,Tropical,3
+3322,288,56,High,0.85,Tropical,3
+3323,328,56,High,0.85,Tropical,3
+3324,316,56,High,0.85,Tropical,3
+3325,323,56,Medium,0.65,Tropical,3
+3326,286,56,High,0.85,Tropical,3
+3327,299,56,High,0.85,Tropical,3
+3328,290,56,High,0.85,Tropical,3
+3329,313,56,Medium,0.65,Tropical,3
+3330,281,56,Medium,0.65,Tropical,3
+3331,308,56,Medium,0.65,Tropical,3
+3332,320,56,Medium,0.65,Tropical,3
+3333,322,56,Low,0.45,Tropical,3
+3334,309,56,High,0.85,Tropical,3
+3335,301,56,Medium,0.65,Tropical,3
+3336,70,56,Medium,0.65,Tropical,3
+3337,59,56,High,0.85,Tropical,3
+3338,62,56,Low,0.45,Tropical,3
+3339,63,56,High,0.85,Tropical,3
+3340,67,56,High,0.85,Tropical,3
+3341,68,56,Low,0.45,Tropical,3
+3342,66,56,High,0.85,Tropical,3
+3343,64,56,Medium,0.65,Tropical,3
+3344,65,56,Medium,0.65,Tropical,3
+3345,61,56,Medium,0.65,Tropical,3
+3346,71,56,Medium,0.65,Tropical,3
+3347,69,56,Medium,0.65,Tropical,3
+3348,60,56,Low,0.45,Tropical,3
+3349,25,57,Medium,0.65,Tropical,1
+3350,22,57,Medium,0.65,Tropical,1
+3351,21,57,Medium,0.65,Tropical,1
+3352,27,57,Medium,0.65,Tropical,1
+3353,5,57,High,0.85,Tropical,1
+3354,23,57,High,0.85,Tropical,1
+3355,16,57,Medium,0.65,Tropical,1
+3356,9,57,Low,0.45,Tropical,1
+3357,11,57,High,0.85,Tropical,1
+3358,4,57,Medium,0.65,Tropical,1
+3359,30,57,Low,0.45,Tropical,1
+3360,8,57,High,0.85,Tropical,1
+3361,13,57,High,0.85,Tropical,1
+3362,14,57,Low,0.45,Tropical,1
+3363,19,57,Medium,0.65,Tropical,1
+3364,1,57,Medium,0.65,Tropical,1
+3365,146,57,High,0.85,Tropical,1
+3366,160,57,High,0.85,Tropical,1
+3367,162,57,Medium,0.65,Tropical,1
+3368,131,57,Low,0.45,Tropical,1
+3369,123,57,Medium,0.65,Tropical,1
+3370,140,57,Medium,0.65,Tropical,1
+3371,138,57,Medium,0.65,Tropical,1
+3372,100,57,Medium,0.65,Tropical,1
+3373,104,57,Medium,0.65,Tropical,1
+3374,114,57,Low,0.45,Tropical,1
+3375,164,57,High,0.85,Tropical,1
+3376,103,57,Medium,0.65,Tropical,1
+3377,194,57,Medium,0.65,Tropical,1
+3378,185,57,Medium,0.65,Tropical,1
+3379,218,57,Medium,0.65,Tropical,1
+3380,265,57,Medium,0.65,Tropical,1
+3381,267,57,Medium,0.65,Tropical,1
+3382,244,57,High,0.85,Tropical,1
+3383,224,57,High,0.85,Tropical,1
+3384,223,57,Medium,0.65,Tropical,1
+3385,198,57,Medium,0.65,Tropical,1
+3386,252,57,High,0.85,Tropical,1
+3387,245,57,Medium,0.65,Tropical,1
+3388,243,57,Low,0.45,Tropical,1
+3389,203,57,High,0.85,Tropical,1
+3390,222,57,High,0.85,Tropical,1
+3391,228,57,Medium,0.65,Tropical,1
+3392,258,57,High,0.85,Tropical,1
+3393,207,57,Medium,0.65,Tropical,1
+3394,197,57,Medium,0.65,Tropical,1
+3395,253,57,Medium,0.65,Tropical,1
+3396,454,57,Medium,0.65,Tropical,1
+3397,491,57,High,0.85,Tropical,1
+3398,418,57,High,0.85,Tropical,1
+3399,488,57,Medium,0.65,Tropical,1
+3400,464,57,Medium,0.65,Tropical,1
+3401,463,57,Low,0.45,Tropical,1
+3402,419,57,High,0.85,Tropical,1
+3403,467,57,Low,0.45,Tropical,1
+3404,477,57,Low,0.45,Tropical,1
+3405,541,57,Low,0.45,Tropical,1
+3406,425,57,High,0.85,Tropical,1
+3407,448,57,Medium,0.65,Tropical,1
+3408,497,57,Medium,0.65,Tropical,1
+3409,496,57,Medium,0.65,Tropical,1
+3410,517,57,High,0.85,Tropical,1
+3411,87,57,Medium,0.65,Tropical,1
+3412,94,57,Medium,0.65,Tropical,1
+3413,89,57,Low,0.45,Tropical,1
+3414,90,57,High,0.85,Tropical,1
+3415,91,57,Medium,0.65,Tropical,1
+3416,93,57,High,0.85,Tropical,1
+3417,92,57,Medium,0.65,Tropical,1
+3418,88,57,Medium,0.65,Tropical,1
+3419,316,57,Medium,0.65,Tropical,1
+3420,281,57,Medium,0.65,Tropical,1
+3421,290,57,Medium,0.65,Tropical,1
+3422,294,57,Medium,0.65,Tropical,1
+3423,289,57,Medium,0.65,Tropical,1
+3424,306,57,Medium,0.65,Tropical,1
+3425,309,57,Medium,0.65,Tropical,1
+3426,313,57,Low,0.45,Tropical,1
+3427,283,57,Medium,0.65,Tropical,1
+3428,295,57,High,0.85,Tropical,1
+3429,292,57,High,0.85,Tropical,1
+3430,277,57,Medium,0.65,Tropical,1
+3431,323,57,Medium,0.65,Tropical,1
+3432,328,57,Medium,0.65,Tropical,1
+3433,325,57,High,0.85,Tropical,1
+3434,59,57,Medium,0.65,Tropical,1
+3435,62,57,Medium,0.65,Tropical,1
+3436,68,57,Low,0.45,Tropical,1
+3437,69,57,High,0.85,Tropical,1
+3438,61,57,High,0.85,Tropical,1
+3439,64,57,High,0.85,Tropical,1
+3440,66,57,Medium,0.65,Tropical,1
+3441,63,57,Low,0.45,Tropical,1
+3442,65,57,Medium,0.65,Tropical,1
+3443,71,57,Low,0.45,Tropical,1
+3444,13,58,High,0.85,Tropical,11
+3445,35,58,High,0.85,Tropical,11
+3446,23,58,Medium,0.65,Tropical,11
+3447,34,58,Low,0.45,Tropical,11
+3448,8,58,High,0.85,Tropical,11
+3449,21,58,Low,0.45,Tropical,11
+3450,7,58,Low,0.45,Tropical,11
+3451,20,58,Medium,0.65,Tropical,11
+3452,29,58,Medium,0.65,Tropical,11
+3453,15,58,High,0.85,Tropical,11
+3454,31,58,Low,0.45,Tropical,11
+3455,24,58,High,0.85,Tropical,11
+3456,27,58,High,0.85,Tropical,11
+3457,11,58,High,0.85,Tropical,11
+3458,153,58,High,0.85,Tropical,11
+3459,112,58,Medium,0.65,Tropical,11
+3460,190,58,Low,0.45,Tropical,11
+3461,180,58,High,0.85,Tropical,11
+3462,143,58,Low,0.45,Tropical,11
+3463,161,58,Low,0.45,Tropical,11
+3464,189,58,Medium,0.65,Tropical,11
+3465,186,58,Low,0.45,Tropical,11
+3466,127,58,Medium,0.65,Tropical,11
+3467,147,58,High,0.85,Tropical,11
+3468,125,58,High,0.85,Tropical,11
+3469,188,58,Low,0.45,Tropical,11
+3470,253,58,High,0.85,Tropical,11
+3471,258,58,Low,0.45,Tropical,11
+3472,228,58,Low,0.45,Tropical,11
+3473,208,58,Medium,0.65,Tropical,11
+3474,257,58,Medium,0.65,Tropical,11
+3475,214,58,High,0.85,Tropical,11
+3476,236,58,Low,0.45,Tropical,11
+3477,242,58,High,0.85,Tropical,11
+3478,268,58,High,0.85,Tropical,11
+3479,259,58,Low,0.45,Tropical,11
+3480,447,58,Medium,0.65,Tropical,11
+3481,464,58,Medium,0.65,Tropical,11
+3482,546,58,High,0.85,Tropical,11
+3483,482,58,Medium,0.65,Tropical,11
+3484,485,58,Low,0.45,Tropical,11
+3485,524,58,Medium,0.65,Tropical,11
+3486,477,58,Low,0.45,Tropical,11
+3487,434,58,High,0.85,Tropical,11
+3488,432,58,Low,0.45,Tropical,11
+3489,444,58,Medium,0.65,Tropical,11
+3490,511,58,High,0.85,Tropical,11
+3491,526,58,High,0.85,Tropical,11
+3492,533,58,High,0.85,Tropical,11
+3493,454,58,Medium,0.65,Tropical,11
+3494,547,58,Low,0.45,Tropical,11
+3495,530,58,Low,0.45,Tropical,11
+3496,499,58,Medium,0.65,Tropical,11
+3497,92,58,Medium,0.65,Tropical,11
+3498,90,58,High,0.85,Tropical,11
+3499,93,58,Medium,0.65,Tropical,11
+3500,89,58,High,0.85,Tropical,11
+3501,94,58,Medium,0.65,Tropical,11
+3502,87,58,Medium,0.65,Tropical,11
+3503,88,58,Medium,0.65,Tropical,11
+3504,91,58,Medium,0.65,Tropical,11
+3505,282,58,Low,0.45,Tropical,11
+3506,300,58,High,0.85,Tropical,11
+3507,290,58,High,0.85,Tropical,11
+3508,324,58,Medium,0.65,Tropical,11
+3509,298,58,Medium,0.65,Tropical,11
+3510,319,58,High,0.85,Tropical,11
+3511,326,58,Medium,0.65,Tropical,11
+3512,281,58,Low,0.45,Tropical,11
+3513,313,58,Medium,0.65,Tropical,11
+3514,296,58,Low,0.45,Tropical,11
+3515,301,58,Medium,0.65,Tropical,11
+3516,317,58,High,0.85,Tropical,11
+3517,328,58,Medium,0.65,Tropical,11
+3518,64,58,Medium,0.65,Tropical,11
+3519,60,58,High,0.85,Tropical,11
+3520,68,58,High,0.85,Tropical,11
+3521,71,58,Low,0.45,Tropical,11
+3522,59,58,Medium,0.65,Tropical,11
+3523,70,58,High,0.85,Tropical,11
+3524,63,58,High,0.85,Tropical,11
+3525,69,58,Low,0.45,Tropical,11
+3526,61,58,Low,0.45,Tropical,11
+3527,66,58,Low,0.45,Tropical,11
+3528,67,58,Medium,0.65,Tropical,11
+3529,17,59,Medium,0.65,Tropical,11
+3530,2,59,Medium,0.65,Tropical,11
+3531,19,59,Medium,0.65,Tropical,11
+3532,24,59,Medium,0.65,Tropical,11
+3533,20,59,High,0.85,Tropical,11
+3534,14,59,Medium,0.65,Tropical,11
+3535,4,59,Medium,0.65,Tropical,11
+3536,1,59,Medium,0.65,Tropical,11
+3537,119,59,Medium,0.65,Tropical,11
+3538,129,59,Medium,0.65,Tropical,11
+3539,150,59,Medium,0.65,Tropical,11
+3540,125,59,High,0.85,Tropical,11
+3541,165,59,High,0.85,Tropical,11
+3542,144,59,High,0.85,Tropical,11
+3543,96,59,High,0.85,Tropical,11
+3544,139,59,Medium,0.65,Tropical,11
+3545,123,59,Medium,0.65,Tropical,11
+3546,130,59,High,0.85,Tropical,11
+3547,160,59,High,0.85,Tropical,11
+3548,259,59,High,0.85,Tropical,11
+3549,223,59,High,0.85,Tropical,11
+3550,254,59,Low,0.45,Tropical,11
+3551,260,59,Low,0.45,Tropical,11
+3552,247,59,Medium,0.65,Tropical,11
+3553,212,59,Medium,0.65,Tropical,11
+3554,255,59,Medium,0.65,Tropical,11
+3555,256,59,High,0.85,Tropical,11
+3556,263,59,Medium,0.65,Tropical,11
+3557,216,59,High,0.85,Tropical,11
+3558,230,59,Low,0.45,Tropical,11
+3559,209,59,Medium,0.65,Tropical,11
+3560,249,59,High,0.85,Tropical,11
+3561,253,59,High,0.85,Tropical,11
+3562,248,59,High,0.85,Tropical,11
+3563,447,59,Low,0.45,Tropical,11
+3564,482,59,Low,0.45,Tropical,11
+3565,474,59,Medium,0.65,Tropical,11
+3566,420,59,Medium,0.65,Tropical,11
+3567,458,59,High,0.85,Tropical,11
+3568,490,59,High,0.85,Tropical,11
+3569,516,59,High,0.85,Tropical,11
+3570,436,59,Low,0.45,Tropical,11
+3571,505,59,Medium,0.65,Tropical,11
+3572,433,59,Medium,0.65,Tropical,11
+3573,546,59,High,0.85,Tropical,11
+3574,510,59,Medium,0.65,Tropical,11
+3575,452,59,Medium,0.65,Tropical,11
+3576,450,59,Low,0.45,Tropical,11
+3577,521,59,Medium,0.65,Tropical,11
+3578,93,59,Low,0.45,Tropical,11
+3579,87,59,High,0.85,Tropical,11
+3580,88,59,Medium,0.65,Tropical,11
+3581,92,59,High,0.85,Tropical,11
+3582,90,59,Low,0.45,Tropical,11
+3583,89,59,High,0.85,Tropical,11
+3584,94,59,Medium,0.65,Tropical,11
+3585,91,59,Medium,0.65,Tropical,11
+3586,277,59,Medium,0.65,Tropical,11
+3587,285,59,Medium,0.65,Tropical,11
+3588,294,59,High,0.85,Tropical,11
+3589,304,59,Low,0.45,Tropical,11
+3590,308,59,Medium,0.65,Tropical,11
+3591,318,59,High,0.85,Tropical,11
+3592,135,59,Medium,0.65,Tropical,11
+3593,278,59,Low,0.45,Tropical,11
+3594,301,59,High,0.85,Tropical,11
+3595,325,59,High,0.85,Tropical,11
+3596,68,59,Low,0.45,Tropical,11
+3597,69,59,Medium,0.65,Tropical,11
+3598,59,59,Medium,0.65,Tropical,11
+3599,62,59,Medium,0.65,Tropical,11
+3600,60,59,Medium,0.65,Tropical,11
+3601,63,59,High,0.85,Tropical,11
+3602,61,59,High,0.85,Tropical,11
+3603,66,59,High,0.85,Tropical,11
+3604,65,59,Medium,0.65,Tropical,11
+3605,67,59,Low,0.45,Tropical,11
+3606,64,59,High,0.85,Tropical,11
+3607,71,59,Low,0.45,Tropical,11
+3608,70,59,Low,0.45,Tropical,11
+3609,26,60,Medium,0.65,Tropical Deltaic,1
+3610,33,60,Medium,0.65,Tropical Deltaic,1
+3611,4,60,High,0.85,Tropical Deltaic,1
+3612,35,60,High,0.85,Tropical Deltaic,1
+3613,9,60,Low,0.45,Tropical Deltaic,1
+3614,27,60,Medium,0.65,Tropical Deltaic,1
+3615,3,60,Medium,0.65,Tropical Deltaic,1
+3616,12,60,Medium,0.65,Tropical Deltaic,1
+3617,30,60,Medium,0.65,Tropical Deltaic,1
+3618,6,60,High,0.85,Tropical Deltaic,1
+3619,5,60,High,0.85,Tropical Deltaic,1
+3620,17,60,High,0.85,Tropical Deltaic,1
+3621,29,60,Medium,0.65,Tropical Deltaic,1
+3622,158,60,High,0.85,Tropical Deltaic,1
+3623,157,60,Medium,0.65,Tropical Deltaic,1
+3624,126,60,Low,0.45,Tropical Deltaic,1
+3625,155,60,High,0.85,Tropical Deltaic,1
+3626,189,60,Medium,0.65,Tropical Deltaic,1
+3627,183,60,Low,0.45,Tropical Deltaic,1
+3628,115,60,Low,0.45,Tropical Deltaic,1
+3629,118,60,Low,0.45,Tropical Deltaic,1
+3630,98,60,High,0.85,Tropical Deltaic,1
+3631,271,60,Medium,0.65,Tropical Deltaic,1
+3632,147,60,Medium,0.65,Tropical Deltaic,1
+3633,224,60,High,0.85,Tropical Deltaic,1
+3634,257,60,Medium,0.65,Tropical Deltaic,1
+3635,240,60,Medium,0.65,Tropical Deltaic,1
+3636,243,60,Low,0.45,Tropical Deltaic,1
+3637,232,60,High,0.85,Tropical Deltaic,1
+3638,198,60,Medium,0.65,Tropical Deltaic,1
+3639,233,60,High,0.85,Tropical Deltaic,1
+3640,258,60,Low,0.45,Tropical Deltaic,1
+3641,231,60,Low,0.45,Tropical Deltaic,1
+3642,203,60,Medium,0.65,Tropical Deltaic,1
+3643,261,60,Medium,0.65,Tropical Deltaic,1
+3644,265,60,Medium,0.65,Tropical Deltaic,1
+3645,244,60,High,0.85,Tropical Deltaic,1
+3646,210,60,Medium,0.65,Tropical Deltaic,1
+3647,492,60,High,0.85,Tropical Deltaic,1
+3648,460,60,Medium,0.65,Tropical Deltaic,1
+3649,548,60,Medium,0.65,Tropical Deltaic,1
+3650,465,60,High,0.85,Tropical Deltaic,1
+3651,455,60,High,0.85,Tropical Deltaic,1
+3652,532,60,Low,0.45,Tropical Deltaic,1
+3653,524,60,Medium,0.65,Tropical Deltaic,1
+3654,464,60,Medium,0.65,Tropical Deltaic,1
+3655,430,60,Low,0.45,Tropical Deltaic,1
+3656,94,60,Medium,0.65,Tropical Deltaic,1
+3657,93,60,High,0.85,Tropical Deltaic,1
+3658,88,60,Low,0.45,Tropical Deltaic,1
+3659,91,60,Medium,0.65,Tropical Deltaic,1
+3660,92,60,Low,0.45,Tropical Deltaic,1
+3661,89,60,Medium,0.65,Tropical Deltaic,1
+3662,90,60,Medium,0.65,Tropical Deltaic,1
+3663,87,60,Medium,0.65,Tropical Deltaic,1
+3664,284,60,Low,0.45,Tropical Deltaic,1
+3665,325,60,High,0.85,Tropical Deltaic,1
+3666,275,60,High,0.85,Tropical Deltaic,1
+3667,317,60,High,0.85,Tropical Deltaic,1
+3668,315,60,Medium,0.65,Tropical Deltaic,1
+3669,303,60,Medium,0.65,Tropical Deltaic,1
+3670,135,60,High,0.85,Tropical Deltaic,1
+3671,307,60,Low,0.45,Tropical Deltaic,1
+3672,311,60,Low,0.45,Tropical Deltaic,1
+3673,278,60,High,0.85,Tropical Deltaic,1
+3674,306,60,High,0.85,Tropical Deltaic,1
+3675,279,60,Low,0.45,Tropical Deltaic,1
+3676,295,60,Medium,0.65,Tropical Deltaic,1
+3677,291,60,High,0.85,Tropical Deltaic,1
+3678,300,60,High,0.85,Tropical Deltaic,1
+3679,323,60,Medium,0.65,Tropical Deltaic,1
+3680,324,60,Medium,0.65,Tropical Deltaic,1
+3681,62,60,Medium,0.65,Tropical Deltaic,1
+3682,59,60,High,0.85,Tropical Deltaic,1
+3683,60,60,Medium,0.65,Tropical Deltaic,1
+3684,69,60,Medium,0.65,Tropical Deltaic,1
+3685,70,60,Medium,0.65,Tropical Deltaic,1
+3686,67,60,Low,0.45,Tropical Deltaic,1
+3687,63,60,High,0.85,Tropical Deltaic,1
+3688,61,60,Medium,0.65,Tropical Deltaic,1
+3689,66,60,Medium,0.65,Tropical Deltaic,1
+3690,71,60,Low,0.45,Tropical Deltaic,1
+3691,65,60,High,0.85,Tropical Deltaic,1
+3692,64,60,High,0.85,Tropical Deltaic,1
+3693,68,60,Medium,0.65,Tropical Deltaic,1
+3694,27,61,Medium,0.65,Tropical,3
+3695,30,61,High,0.85,Tropical,3
+3696,19,61,Medium,0.65,Tropical,3
+3697,18,61,High,0.85,Tropical,3
+3698,13,61,Medium,0.65,Tropical,3
+3699,14,61,Medium,0.65,Tropical,3
+3700,25,61,Low,0.45,Tropical,3
+3701,11,61,Low,0.45,Tropical,3
+3702,28,61,High,0.85,Tropical,3
+3703,33,61,High,0.85,Tropical,3
+3704,5,61,Medium,0.65,Tropical,3
+3705,34,61,High,0.85,Tropical,3
+3706,17,61,Medium,0.65,Tropical,3
+3707,26,61,High,0.85,Tropical,3
+3708,24,61,Medium,0.65,Tropical,3
+3709,104,61,High,0.85,Tropical,3
+3710,123,61,Low,0.45,Tropical,3
+3711,147,61,High,0.85,Tropical,3
+3712,145,61,Low,0.45,Tropical,3
+3713,108,61,Medium,0.65,Tropical,3
+3714,101,61,Medium,0.65,Tropical,3
+3715,121,61,Medium,0.65,Tropical,3
+3716,160,61,High,0.85,Tropical,3
+3717,110,61,Low,0.45,Tropical,3
+3718,132,61,Medium,0.65,Tropical,3
+3719,212,61,High,0.85,Tropical,3
+3720,258,61,Medium,0.65,Tropical,3
+3721,255,61,High,0.85,Tropical,3
+3722,233,61,Low,0.45,Tropical,3
+3723,220,61,Medium,0.65,Tropical,3
+3724,244,61,Medium,0.65,Tropical,3
+3725,254,61,Medium,0.65,Tropical,3
+3726,205,61,High,0.85,Tropical,3
+3727,508,61,High,0.85,Tropical,3
+3728,544,61,High,0.85,Tropical,3
+3729,448,61,Medium,0.65,Tropical,3
+3730,515,61,Low,0.45,Tropical,3
+3731,462,61,Low,0.45,Tropical,3
+3732,492,61,High,0.85,Tropical,3
+3733,476,61,Medium,0.65,Tropical,3
+3734,510,61,Medium,0.65,Tropical,3
+3735,524,61,High,0.85,Tropical,3
+3736,529,61,High,0.85,Tropical,3
+3737,501,61,Medium,0.65,Tropical,3
+3738,534,61,Low,0.45,Tropical,3
+3739,466,61,Low,0.45,Tropical,3
+3740,452,61,High,0.85,Tropical,3
+3741,420,61,Medium,0.65,Tropical,3
+3742,421,61,Medium,0.65,Tropical,3
+3743,548,61,High,0.85,Tropical,3
+3744,543,61,High,0.85,Tropical,3
+3745,91,61,High,0.85,Tropical,3
+3746,94,61,Low,0.45,Tropical,3
+3747,90,61,High,0.85,Tropical,3
+3748,88,61,High,0.85,Tropical,3
+3749,89,61,Medium,0.65,Tropical,3
+3750,87,61,Medium,0.65,Tropical,3
+3751,93,61,High,0.85,Tropical,3
+3752,92,61,High,0.85,Tropical,3
+3753,288,61,Medium,0.65,Tropical,3
+3754,327,61,High,0.85,Tropical,3
+3755,311,61,Medium,0.65,Tropical,3
+3756,313,61,Low,0.45,Tropical,3
+3757,319,61,High,0.85,Tropical,3
+3758,135,61,High,0.85,Tropical,3
+3759,292,61,High,0.85,Tropical,3
+3760,310,61,High,0.85,Tropical,3
+3761,322,61,Low,0.45,Tropical,3
+3762,324,61,Medium,0.65,Tropical,3
+3763,323,61,Medium,0.65,Tropical,3
+3764,309,61,High,0.85,Tropical,3
+3765,312,61,Medium,0.65,Tropical,3
+3766,287,61,Low,0.45,Tropical,3
+3767,325,61,Medium,0.65,Tropical,3
+3768,61,61,Medium,0.65,Tropical,3
+3769,69,61,High,0.85,Tropical,3
+3770,64,61,High,0.85,Tropical,3
+3771,63,61,Medium,0.65,Tropical,3
+3772,70,61,High,0.85,Tropical,3
+3773,66,61,High,0.85,Tropical,3
+3774,68,61,High,0.85,Tropical,3
+3775,67,61,Medium,0.65,Tropical,3
+3776,71,61,Medium,0.65,Tropical,3
+3777,60,61,Medium,0.65,Tropical,3
+3778,59,61,High,0.85,Tropical,3
+3779,62,61,Medium,0.65,Tropical,3
+3780,65,61,Medium,0.65,Tropical,3
+3781,19,62,Low,0.45,Tropical,3
+3782,20,62,Medium,0.65,Tropical,3
+3783,35,62,Medium,0.65,Tropical,3
+3784,30,62,Low,0.45,Tropical,3
+3785,8,62,High,0.85,Tropical,3
+3786,25,62,High,0.85,Tropical,3
+3787,9,62,High,0.85,Tropical,3
+3788,6,62,High,0.85,Tropical,3
+3789,26,62,Low,0.45,Tropical,3
+3790,24,62,Medium,0.65,Tropical,3
+3791,21,62,High,0.85,Tropical,3
+3792,12,62,Medium,0.65,Tropical,3
+3793,104,62,High,0.85,Tropical,3
+3794,159,62,Low,0.45,Tropical,3
+3795,156,62,High,0.85,Tropical,3
+3796,160,62,Medium,0.65,Tropical,3
+3797,150,62,Medium,0.65,Tropical,3
+3798,121,62,Medium,0.65,Tropical,3
+3799,176,62,High,0.85,Tropical,3
+3800,146,62,Medium,0.65,Tropical,3
+3801,198,62,High,0.85,Tropical,3
+3802,200,62,High,0.85,Tropical,3
+3803,238,62,Medium,0.65,Tropical,3
+3804,236,62,Medium,0.65,Tropical,3
+3805,217,62,High,0.85,Tropical,3
+3806,237,62,Low,0.45,Tropical,3
+3807,230,62,High,0.85,Tropical,3
+3808,208,62,High,0.85,Tropical,3
+3809,253,62,Medium,0.65,Tropical,3
+3810,535,62,Low,0.45,Tropical,3
+3811,476,62,Low,0.45,Tropical,3
+3812,494,62,Low,0.45,Tropical,3
+3813,459,62,Medium,0.65,Tropical,3
+3814,475,62,Low,0.45,Tropical,3
+3815,478,62,Medium,0.65,Tropical,3
+3816,529,62,Medium,0.65,Tropical,3
+3817,532,62,Medium,0.65,Tropical,3
+3818,528,62,Medium,0.65,Tropical,3
+3819,439,62,Medium,0.65,Tropical,3
+3820,440,62,Medium,0.65,Tropical,3
+3821,92,62,High,0.85,Tropical,3
+3822,89,62,Low,0.45,Tropical,3
+3823,87,62,Low,0.45,Tropical,3
+3824,88,62,Medium,0.65,Tropical,3
+3825,94,62,High,0.85,Tropical,3
+3826,93,62,Medium,0.65,Tropical,3
+3827,91,62,Medium,0.65,Tropical,3
+3828,90,62,Low,0.45,Tropical,3
+3829,328,62,High,0.85,Tropical,3
+3830,302,62,High,0.85,Tropical,3
+3831,293,62,Medium,0.65,Tropical,3
+3832,304,62,High,0.85,Tropical,3
+3833,320,62,Medium,0.65,Tropical,3
+3834,278,62,Medium,0.65,Tropical,3
+3835,307,62,High,0.85,Tropical,3
+3836,295,62,High,0.85,Tropical,3
+3837,306,62,High,0.85,Tropical,3
+3838,292,62,High,0.85,Tropical,3
+3839,291,62,High,0.85,Tropical,3
+3840,65,62,Medium,0.65,Tropical,3
+3841,67,62,High,0.85,Tropical,3
+3842,62,62,High,0.85,Tropical,3
+3843,59,62,Medium,0.65,Tropical,3
+3844,66,62,High,0.85,Tropical,3
+3845,63,62,Medium,0.65,Tropical,3
+3846,71,62,High,0.85,Tropical,3
+3847,61,62,Medium,0.65,Tropical,3
+3848,7,63,Low,0.45,Tropical,3
+3849,31,63,Low,0.45,Tropical,3
+3850,6,63,Low,0.45,Tropical,3
+3851,13,63,Low,0.45,Tropical,3
+3852,25,63,Medium,0.65,Tropical,3
+3853,9,63,Medium,0.65,Tropical,3
+3854,30,63,Medium,0.65,Tropical,3
+3855,12,63,Low,0.45,Tropical,3
+3856,14,63,Medium,0.65,Tropical,3
+3857,35,63,Low,0.45,Tropical,3
+3858,4,63,High,0.85,Tropical,3
+3859,8,63,High,0.85,Tropical,3
+3860,27,63,Low,0.45,Tropical,3
+3861,17,63,High,0.85,Tropical,3
+3862,19,63,Medium,0.65,Tropical,3
+3863,32,63,Low,0.45,Tropical,3
+3864,5,63,High,0.85,Tropical,3
+3865,124,63,Low,0.45,Tropical,3
+3866,113,63,High,0.85,Tropical,3
+3867,108,63,Medium,0.65,Tropical,3
+3868,161,63,Medium,0.65,Tropical,3
+3869,155,63,High,0.85,Tropical,3
+3870,172,63,Low,0.45,Tropical,3
+3871,190,63,High,0.85,Tropical,3
+3872,175,63,Low,0.45,Tropical,3
+3873,188,63,Medium,0.65,Tropical,3
+3874,180,63,Medium,0.65,Tropical,3
+3875,269,63,High,0.85,Tropical,3
+3876,133,63,Medium,0.65,Tropical,3
+3877,177,63,Low,0.45,Tropical,3
+3878,187,63,Low,0.45,Tropical,3
+3879,227,63,Low,0.45,Tropical,3
+3880,210,63,Medium,0.65,Tropical,3
+3881,236,63,Low,0.45,Tropical,3
+3882,258,63,Medium,0.65,Tropical,3
+3883,254,63,Low,0.45,Tropical,3
+3884,231,63,Medium,0.65,Tropical,3
+3885,196,63,Low,0.45,Tropical,3
+3886,246,63,Medium,0.65,Tropical,3
+3887,267,63,High,0.85,Tropical,3
+3888,205,63,Low,0.45,Tropical,3
+3889,441,63,High,0.85,Tropical,3
+3890,542,63,High,0.85,Tropical,3
+3891,430,63,High,0.85,Tropical,3
+3892,500,63,High,0.85,Tropical,3
+3893,519,63,Medium,0.65,Tropical,3
+3894,425,63,Medium,0.65,Tropical,3
+3895,514,63,Medium,0.65,Tropical,3
+3896,453,63,Medium,0.65,Tropical,3
+3897,528,63,Low,0.45,Tropical,3
+3898,482,63,Low,0.45,Tropical,3
+3899,475,63,High,0.85,Tropical,3
+3900,486,63,Medium,0.65,Tropical,3
+3901,416,63,High,0.85,Tropical,3
+3902,437,63,Medium,0.65,Tropical,3
+3903,435,63,Low,0.45,Tropical,3
+3904,484,63,High,0.85,Tropical,3
+3905,91,63,High,0.85,Tropical,3
+3906,93,63,Low,0.45,Tropical,3
+3907,92,63,High,0.85,Tropical,3
+3908,90,63,High,0.85,Tropical,3
+3909,88,63,High,0.85,Tropical,3
+3910,94,63,Medium,0.65,Tropical,3
+3911,89,63,High,0.85,Tropical,3
+3912,87,63,High,0.85,Tropical,3
+3913,314,63,High,0.85,Tropical,3
+3914,283,63,High,0.85,Tropical,3
+3915,318,63,High,0.85,Tropical,3
+3916,135,63,Medium,0.65,Tropical,3
+3917,304,63,High,0.85,Tropical,3
+3918,288,63,Low,0.45,Tropical,3
+3919,309,63,Medium,0.65,Tropical,3
+3920,308,63,Low,0.45,Tropical,3
+3921,61,63,Medium,0.65,Tropical,3
+3922,65,63,Medium,0.65,Tropical,3
+3923,62,63,High,0.85,Tropical,3
+3924,70,63,High,0.85,Tropical,3
+3925,67,63,High,0.85,Tropical,3
+3926,69,63,High,0.85,Tropical,3
+3927,68,63,Medium,0.65,Tropical,3
+3928,66,63,Medium,0.65,Tropical,3
+3929,64,63,Low,0.45,Tropical,3
+3930,60,63,High,0.85,Tropical,3
+3931,71,63,High,0.85,Tropical,3
+3932,6,64,High,0.85,Tropical Coastal,3
+3933,27,64,Medium,0.65,Tropical Coastal,3
+3934,4,64,High,0.85,Tropical Coastal,3
+3935,32,64,High,0.85,Tropical Coastal,3
+3936,7,64,High,0.85,Tropical Coastal,3
+3937,5,64,Medium,0.65,Tropical Coastal,3
+3938,13,64,Medium,0.65,Tropical Coastal,3
+3939,19,64,Low,0.45,Tropical Coastal,3
+3940,11,64,Medium,0.65,Tropical Coastal,3
+3941,20,64,High,0.85,Tropical Coastal,3
+3942,12,64,Low,0.45,Tropical Coastal,3
+3943,2,64,Medium,0.65,Tropical Coastal,3
+3944,184,64,Medium,0.65,Tropical Coastal,3
+3945,143,64,High,0.85,Tropical Coastal,3
+3946,191,64,Medium,0.65,Tropical Coastal,3
+3947,170,64,High,0.85,Tropical Coastal,3
+3948,131,64,Low,0.45,Tropical Coastal,3
+3949,168,64,Medium,0.65,Tropical Coastal,3
+3950,147,64,High,0.85,Tropical Coastal,3
+3951,149,64,Medium,0.65,Tropical Coastal,3
+3952,128,64,Medium,0.65,Tropical Coastal,3
+3953,175,64,Low,0.45,Tropical Coastal,3
+3954,262,64,High,0.85,Tropical Coastal,3
+3955,204,64,Medium,0.65,Tropical Coastal,3
+3956,217,64,High,0.85,Tropical Coastal,3
+3957,197,64,Medium,0.65,Tropical Coastal,3
+3958,198,64,High,0.85,Tropical Coastal,3
+3959,239,64,High,0.85,Tropical Coastal,3
+3960,249,64,Medium,0.65,Tropical Coastal,3
+3961,222,64,High,0.85,Tropical Coastal,3
+3962,202,64,High,0.85,Tropical Coastal,3
+3963,215,64,Medium,0.65,Tropical Coastal,3
+3964,232,64,High,0.85,Tropical Coastal,3
+3965,266,64,High,0.85,Tropical Coastal,3
+3966,477,64,Low,0.45,Tropical Coastal,3
+3967,474,64,High,0.85,Tropical Coastal,3
+3968,517,64,High,0.85,Tropical Coastal,3
+3969,471,64,High,0.85,Tropical Coastal,3
+3970,483,64,Low,0.45,Tropical Coastal,3
+3971,524,64,High,0.85,Tropical Coastal,3
+3972,506,64,Medium,0.65,Tropical Coastal,3
+3973,436,64,High,0.85,Tropical Coastal,3
+3974,418,64,Low,0.45,Tropical Coastal,3
+3975,460,64,High,0.85,Tropical Coastal,3
+3976,539,64,High,0.85,Tropical Coastal,3
+3977,433,64,High,0.85,Tropical Coastal,3
+3978,509,64,Medium,0.65,Tropical Coastal,3
+3979,432,64,Medium,0.65,Tropical Coastal,3
+3980,424,64,Medium,0.65,Tropical Coastal,3
+3981,494,64,Medium,0.65,Tropical Coastal,3
+3982,473,64,Medium,0.65,Tropical Coastal,3
+3983,87,64,Medium,0.65,Tropical Coastal,3
+3984,89,64,Medium,0.65,Tropical Coastal,3
+3985,92,64,High,0.85,Tropical Coastal,3
+3986,88,64,Medium,0.65,Tropical Coastal,3
+3987,91,64,Medium,0.65,Tropical Coastal,3
+3988,94,64,Medium,0.65,Tropical Coastal,3
+3989,90,64,Medium,0.65,Tropical Coastal,3
+3990,93,64,High,0.85,Tropical Coastal,3
+3991,328,64,Medium,0.65,Tropical Coastal,3
+3992,323,64,Low,0.45,Tropical Coastal,3
+3993,280,64,Medium,0.65,Tropical Coastal,3
+3994,275,64,Medium,0.65,Tropical Coastal,3
+3995,318,64,Medium,0.65,Tropical Coastal,3
+3996,278,64,Low,0.45,Tropical Coastal,3
+3997,295,64,Medium,0.65,Tropical Coastal,3
+3998,299,64,High,0.85,Tropical Coastal,3
+3999,308,64,Medium,0.65,Tropical Coastal,3
+4000,325,64,Low,0.45,Tropical Coastal,3
+4001,317,64,Low,0.45,Tropical Coastal,3
+4002,69,64,High,0.85,Tropical Coastal,3
+4003,61,64,Low,0.45,Tropical Coastal,3
+4004,63,64,Medium,0.65,Tropical Coastal,3
+4005,64,64,High,0.85,Tropical Coastal,3
+4006,60,64,High,0.85,Tropical Coastal,3
+4007,68,64,Low,0.45,Tropical Coastal,3
+4008,62,64,Low,0.45,Tropical Coastal,3
+4009,71,64,High,0.85,Tropical Coastal,3
+4010,59,64,Medium,0.65,Tropical Coastal,3
+4011,70,64,Low,0.45,Tropical Coastal,3
+4012,66,64,Medium,0.65,Tropical Coastal,3
+4013,65,64,High,0.85,Tropical Coastal,3
+4014,67,64,High,0.85,Tropical Coastal,3
+4015,18,65,High,0.85,Tropical Coastal,6
+4016,11,65,High,0.85,Tropical Coastal,6
+4017,7,65,High,0.85,Tropical Coastal,6
+4018,17,65,High,0.85,Tropical Coastal,6
+4019,9,65,Low,0.45,Tropical Coastal,6
+4020,28,65,Medium,0.65,Tropical Coastal,6
+4021,25,65,Medium,0.65,Tropical Coastal,6
+4022,5,65,High,0.85,Tropical Coastal,6
+4023,2,65,Medium,0.65,Tropical Coastal,6
+4024,16,65,Medium,0.65,Tropical Coastal,6
+4025,113,65,Medium,0.65,Tropical Coastal,6
+4026,107,65,High,0.85,Tropical Coastal,6
+4027,181,65,Medium,0.65,Tropical Coastal,6
+4028,271,65,Medium,0.65,Tropical Coastal,6
+4029,161,65,Medium,0.65,Tropical Coastal,6
+4030,274,65,Low,0.45,Tropical Coastal,6
+4031,152,65,Medium,0.65,Tropical Coastal,6
+4032,110,65,Low,0.45,Tropical Coastal,6
+4033,223,65,Medium,0.65,Tropical Coastal,6
+4034,248,65,High,0.85,Tropical Coastal,6
+4035,267,65,High,0.85,Tropical Coastal,6
+4036,232,65,Medium,0.65,Tropical Coastal,6
+4037,245,65,High,0.85,Tropical Coastal,6
+4038,239,65,Medium,0.65,Tropical Coastal,6
+4039,199,65,Low,0.45,Tropical Coastal,6
+4040,224,65,Low,0.45,Tropical Coastal,6
+4041,258,65,Medium,0.65,Tropical Coastal,6
+4042,221,65,Medium,0.65,Tropical Coastal,6
+4043,255,65,High,0.85,Tropical Coastal,6
+4044,546,65,High,0.85,Tropical Coastal,6
+4045,495,65,Medium,0.65,Tropical Coastal,6
+4046,451,65,Low,0.45,Tropical Coastal,6
+4047,418,65,High,0.85,Tropical Coastal,6
+4048,440,65,Low,0.45,Tropical Coastal,6
+4049,519,65,High,0.85,Tropical Coastal,6
+4050,455,65,High,0.85,Tropical Coastal,6
+4051,517,65,High,0.85,Tropical Coastal,6
+4052,535,65,Medium,0.65,Tropical Coastal,6
+4053,87,65,Medium,0.65,Tropical Coastal,6
+4054,91,65,Medium,0.65,Tropical Coastal,6
+4055,93,65,Low,0.45,Tropical Coastal,6
+4056,92,65,Medium,0.65,Tropical Coastal,6
+4057,88,65,High,0.85,Tropical Coastal,6
+4058,89,65,High,0.85,Tropical Coastal,6
+4059,94,65,High,0.85,Tropical Coastal,6
+4060,90,65,Medium,0.65,Tropical Coastal,6
+4061,303,65,High,0.85,Tropical Coastal,6
+4062,287,65,High,0.85,Tropical Coastal,6
+4063,306,65,High,0.85,Tropical Coastal,6
+4064,288,65,High,0.85,Tropical Coastal,6
+4065,297,65,Medium,0.65,Tropical Coastal,6
+4066,284,65,Medium,0.65,Tropical Coastal,6
+4067,321,65,High,0.85,Tropical Coastal,6
+4068,326,65,Low,0.45,Tropical Coastal,6
+4069,279,65,High,0.85,Tropical Coastal,6
+4070,307,65,High,0.85,Tropical Coastal,6
+4071,282,65,Medium,0.65,Tropical Coastal,6
+4072,319,65,High,0.85,Tropical Coastal,6
+4073,290,65,Low,0.45,Tropical Coastal,6
+4074,71,65,Medium,0.65,Tropical Coastal,6
+4075,69,65,High,0.85,Tropical Coastal,6
+4076,67,65,Low,0.45,Tropical Coastal,6
+4077,64,65,Low,0.45,Tropical Coastal,6
+4078,70,65,High,0.85,Tropical Coastal,6
+4079,59,65,High,0.85,Tropical Coastal,6
+4080,63,65,Medium,0.65,Tropical Coastal,6
+4081,61,65,High,0.85,Tropical Coastal,6
+4082,62,65,Medium,0.65,Tropical Coastal,6
+4083,66,65,Medium,0.65,Tropical Coastal,6
+4084,68,65,Low,0.45,Tropical Coastal,6
+4085,60,65,Medium,0.65,Tropical Coastal,6
+4086,65,65,Medium,0.65,Tropical Coastal,6
+4087,27,66,Medium,0.65,Tropical,3
+4088,12,66,Medium,0.65,Tropical,3
+4089,29,66,High,0.85,Tropical,3
+4090,8,66,Low,0.45,Tropical,3
+4091,9,66,Low,0.45,Tropical,3
+4092,26,66,Medium,0.65,Tropical,3
+4093,21,66,Medium,0.65,Tropical,3
+4094,1,66,Medium,0.65,Tropical,3
+4095,20,66,Low,0.45,Tropical,3
+4096,31,66,Low,0.45,Tropical,3
+4097,6,66,High,0.85,Tropical,3
+4098,15,66,High,0.85,Tropical,3
+4099,160,66,Medium,0.65,Tropical,3
+4100,133,66,High,0.85,Tropical,3
+4101,273,66,Medium,0.65,Tropical,3
+4102,169,66,High,0.85,Tropical,3
+4103,105,66,High,0.85,Tropical,3
+4104,122,66,Low,0.45,Tropical,3
+4105,184,66,Medium,0.65,Tropical,3
+4106,175,66,High,0.85,Tropical,3
+4107,127,66,Low,0.45,Tropical,3
+4108,124,66,Medium,0.65,Tropical,3
+4109,147,66,Medium,0.65,Tropical,3
+4110,272,66,High,0.85,Tropical,3
+4111,149,66,High,0.85,Tropical,3
+4112,191,66,High,0.85,Tropical,3
+4113,238,66,Medium,0.65,Tropical,3
+4114,215,66,High,0.85,Tropical,3
+4115,267,66,Medium,0.65,Tropical,3
+4116,245,66,High,0.85,Tropical,3
+4117,199,66,Medium,0.65,Tropical,3
+4118,268,66,Medium,0.65,Tropical,3
+4119,211,66,Medium,0.65,Tropical,3
+4120,263,66,High,0.85,Tropical,3
+4121,231,66,High,0.85,Tropical,3
+4122,209,66,High,0.85,Tropical,3
+4123,222,66,Medium,0.65,Tropical,3
+4124,257,66,Medium,0.65,Tropical,3
+4125,200,66,High,0.85,Tropical,3
+4126,217,66,High,0.85,Tropical,3
+4127,242,66,High,0.85,Tropical,3
+4128,469,66,Medium,0.65,Tropical,3
+4129,449,66,High,0.85,Tropical,3
+4130,480,66,High,0.85,Tropical,3
+4131,457,66,Medium,0.65,Tropical,3
+4132,504,66,High,0.85,Tropical,3
+4133,477,66,High,0.85,Tropical,3
+4134,532,66,Medium,0.65,Tropical,3
+4135,520,66,Low,0.45,Tropical,3
+4136,87,66,Low,0.45,Tropical,3
+4137,94,66,Medium,0.65,Tropical,3
+4138,92,66,High,0.85,Tropical,3
+4139,90,66,Low,0.45,Tropical,3
+4140,91,66,Low,0.45,Tropical,3
+4141,89,66,Medium,0.65,Tropical,3
+4142,93,66,Medium,0.65,Tropical,3
+4143,88,66,Medium,0.65,Tropical,3
+4144,286,66,High,0.85,Tropical,3
+4145,292,66,High,0.85,Tropical,3
+4146,283,66,Medium,0.65,Tropical,3
+4147,322,66,Medium,0.65,Tropical,3
+4148,284,66,Low,0.45,Tropical,3
+4149,282,66,High,0.85,Tropical,3
+4150,307,66,Medium,0.65,Tropical,3
+4151,306,66,Medium,0.65,Tropical,3
+4152,317,66,High,0.85,Tropical,3
+4153,65,66,Medium,0.65,Tropical,3
+4154,67,66,Medium,0.65,Tropical,3
+4155,68,66,High,0.85,Tropical,3
+4156,66,66,Low,0.45,Tropical,3
+4157,62,66,High,0.85,Tropical,3
+4158,63,66,Medium,0.65,Tropical,3
+4159,61,66,Low,0.45,Tropical,3
+4160,70,66,Low,0.45,Tropical,3
+4161,60,66,Medium,0.65,Tropical,3
+4162,59,66,High,0.85,Tropical,3
+4163,69,66,High,0.85,Tropical,3
+4164,71,66,High,0.85,Tropical,3
+4165,64,66,High,0.85,Tropical,3
+4166,11,67,Medium,0.65,Temperate Hill,5
+4167,13,67,Medium,0.65,Temperate Hill,5
+4168,9,67,Medium,0.65,Temperate Hill,5
+4169,22,67,High,0.85,Temperate Hill,5
+4170,7,67,Medium,0.65,Temperate Hill,5
+4171,27,67,High,0.85,Temperate Hill,5
+4172,26,67,Low,0.45,Temperate Hill,5
+4173,12,67,High,0.85,Temperate Hill,5
+4174,17,67,Medium,0.65,Temperate Hill,5
+4175,3,67,High,0.85,Temperate Hill,5
+4176,2,67,Medium,0.65,Temperate Hill,5
+4177,6,67,High,0.85,Temperate Hill,5
+4178,16,67,High,0.85,Temperate Hill,5
+4179,33,67,High,0.85,Temperate Hill,5
+4180,1,67,High,0.85,Temperate Hill,5
+4181,21,67,High,0.85,Temperate Hill,5
+4182,141,67,High,0.85,Temperate Hill,5
+4183,160,67,Medium,0.65,Temperate Hill,5
+4184,183,67,High,0.85,Temperate Hill,5
+4185,127,67,High,0.85,Temperate Hill,5
+4186,164,67,Medium,0.65,Temperate Hill,5
+4187,176,67,Low,0.45,Temperate Hill,5
+4188,144,67,High,0.85,Temperate Hill,5
+4189,115,67,High,0.85,Temperate Hill,5
+4190,182,67,High,0.85,Temperate Hill,5
+4191,184,67,High,0.85,Temperate Hill,5
+4192,99,67,High,0.85,Temperate Hill,5
+4193,218,67,Medium,0.65,Temperate Hill,5
+4194,239,67,Medium,0.65,Temperate Hill,5
+4195,251,67,Medium,0.65,Temperate Hill,5
+4196,254,67,Medium,0.65,Temperate Hill,5
+4197,243,67,Medium,0.65,Temperate Hill,5
+4198,209,67,Medium,0.65,Temperate Hill,5
+4199,237,67,Medium,0.65,Temperate Hill,5
+4200,197,67,Medium,0.65,Temperate Hill,5
+4201,215,67,High,0.85,Temperate Hill,5
+4202,229,67,High,0.85,Temperate Hill,5
+4203,220,67,Low,0.45,Temperate Hill,5
+4204,267,67,High,0.85,Temperate Hill,5
+4205,514,67,High,0.85,Temperate Hill,5
+4206,502,67,Medium,0.65,Temperate Hill,5
+4207,540,67,Medium,0.65,Temperate Hill,5
+4208,421,67,High,0.85,Temperate Hill,5
+4209,465,67,High,0.85,Temperate Hill,5
+4210,493,67,Low,0.45,Temperate Hill,5
+4211,527,67,Low,0.45,Temperate Hill,5
+4212,536,67,Medium,0.65,Temperate Hill,5
+4213,501,67,Medium,0.65,Temperate Hill,5
+4214,518,67,High,0.85,Temperate Hill,5
+4215,496,67,High,0.85,Temperate Hill,5
+4216,430,67,Low,0.45,Temperate Hill,5
+4217,509,67,High,0.85,Temperate Hill,5
+4218,429,67,High,0.85,Temperate Hill,5
+4219,530,67,High,0.85,Temperate Hill,5
+4220,91,67,Medium,0.65,Temperate Hill,5
+4221,90,67,High,0.85,Temperate Hill,5
+4222,92,67,Medium,0.65,Temperate Hill,5
+4223,93,67,Medium,0.65,Temperate Hill,5
+4224,94,67,Medium,0.65,Temperate Hill,5
+4225,88,67,Medium,0.65,Temperate Hill,5
+4226,89,67,Medium,0.65,Temperate Hill,5
+4227,87,67,Medium,0.65,Temperate Hill,5
+4228,321,67,Medium,0.65,Temperate Hill,5
+4229,319,67,Medium,0.65,Temperate Hill,5
+4230,281,67,High,0.85,Temperate Hill,5
+4231,282,67,Low,0.45,Temperate Hill,5
+4232,276,67,High,0.85,Temperate Hill,5
+4233,311,67,Medium,0.65,Temperate Hill,5
+4234,315,67,Low,0.45,Temperate Hill,5
+4235,306,67,High,0.85,Temperate Hill,5
+4236,323,67,High,0.85,Temperate Hill,5
+4237,290,67,Low,0.45,Temperate Hill,5
+4238,275,67,Medium,0.65,Temperate Hill,5
+4239,287,67,High,0.85,Temperate Hill,5
+4240,59,67,Medium,0.65,Temperate Hill,5
+4241,63,67,Low,0.45,Temperate Hill,5
+4242,62,67,Low,0.45,Temperate Hill,5
+4243,69,67,Medium,0.65,Temperate Hill,5
+4244,67,67,High,0.85,Temperate Hill,5
+4245,65,67,High,0.85,Temperate Hill,5
+4246,64,67,Low,0.45,Temperate Hill,5
+4247,66,67,High,0.85,Temperate Hill,5
+4248,71,67,Medium,0.65,Temperate Hill,5
+4249,61,67,Medium,0.65,Temperate Hill,5
+4250,27,68,Low,0.45,Temperate Hill,5
+4251,23,68,Low,0.45,Temperate Hill,5
+4252,29,68,Medium,0.65,Temperate Hill,5
+4253,8,68,High,0.85,Temperate Hill,5
+4254,9,68,Medium,0.65,Temperate Hill,5
+4255,30,68,High,0.85,Temperate Hill,5
+4256,5,68,Low,0.45,Temperate Hill,5
+4257,33,68,Medium,0.65,Temperate Hill,5
+4258,25,68,Medium,0.65,Temperate Hill,5
+4259,15,68,Low,0.45,Temperate Hill,5
+4260,14,68,Medium,0.65,Temperate Hill,5
+4261,34,68,Low,0.45,Temperate Hill,5
+4262,2,68,High,0.85,Temperate Hill,5
+4263,4,68,High,0.85,Temperate Hill,5
+4264,7,68,Medium,0.65,Temperate Hill,5
+4265,28,68,High,0.85,Temperate Hill,5
+4266,13,68,Medium,0.65,Temperate Hill,5
+4267,1,68,High,0.85,Temperate Hill,5
+4268,97,68,High,0.85,Temperate Hill,5
+4269,132,68,Medium,0.65,Temperate Hill,5
+4270,177,68,Low,0.45,Temperate Hill,5
+4271,128,68,Medium,0.65,Temperate Hill,5
+4272,152,68,Medium,0.65,Temperate Hill,5
+4273,193,68,Medium,0.65,Temperate Hill,5
+4274,140,68,High,0.85,Temperate Hill,5
+4275,100,68,Medium,0.65,Temperate Hill,5
+4276,181,68,Low,0.45,Temperate Hill,5
+4277,203,68,Medium,0.65,Temperate Hill,5
+4278,221,68,Medium,0.65,Temperate Hill,5
+4279,239,68,High,0.85,Temperate Hill,5
+4280,265,68,Medium,0.65,Temperate Hill,5
+4281,259,68,High,0.85,Temperate Hill,5
+4282,250,68,Medium,0.65,Temperate Hill,5
+4283,236,68,Medium,0.65,Temperate Hill,5
+4284,261,68,Low,0.45,Temperate Hill,5
+4285,256,68,High,0.85,Temperate Hill,5
+4286,213,68,Medium,0.65,Temperate Hill,5
+4287,251,68,Medium,0.65,Temperate Hill,5
+4288,219,68,High,0.85,Temperate Hill,5
+4289,249,68,Medium,0.65,Temperate Hill,5
+4290,207,68,High,0.85,Temperate Hill,5
+4291,208,68,Low,0.45,Temperate Hill,5
+4292,224,68,Medium,0.65,Temperate Hill,5
+4293,263,68,Medium,0.65,Temperate Hill,5
+4294,497,68,High,0.85,Temperate Hill,5
+4295,431,68,Low,0.45,Temperate Hill,5
+4296,489,68,Low,0.45,Temperate Hill,5
+4297,512,68,High,0.85,Temperate Hill,5
+4298,549,68,High,0.85,Temperate Hill,5
+4299,483,68,Low,0.45,Temperate Hill,5
+4300,466,68,High,0.85,Temperate Hill,5
+4301,481,68,Medium,0.65,Temperate Hill,5
+4302,485,68,High,0.85,Temperate Hill,5
+4303,486,68,Medium,0.65,Temperate Hill,5
+4304,506,68,Low,0.45,Temperate Hill,5
+4305,90,68,Low,0.45,Temperate Hill,5
+4306,92,68,Medium,0.65,Temperate Hill,5
+4307,88,68,High,0.85,Temperate Hill,5
+4308,94,68,Medium,0.65,Temperate Hill,5
+4309,93,68,High,0.85,Temperate Hill,5
+4310,91,68,Low,0.45,Temperate Hill,5
+4311,89,68,High,0.85,Temperate Hill,5
+4312,87,68,Medium,0.65,Temperate Hill,5
+4313,316,68,High,0.85,Temperate Hill,5
+4314,276,68,High,0.85,Temperate Hill,5
+4315,314,68,Medium,0.65,Temperate Hill,5
+4316,282,68,Low,0.45,Temperate Hill,5
+4317,300,68,Low,0.45,Temperate Hill,5
+4318,302,68,Low,0.45,Temperate Hill,5
+4319,318,68,High,0.85,Temperate Hill,5
+4320,319,68,Medium,0.65,Temperate Hill,5
+4321,303,68,High,0.85,Temperate Hill,5
+4322,63,68,High,0.85,Temperate Hill,5
+4323,64,68,Medium,0.65,Temperate Hill,5
+4324,71,68,Medium,0.65,Temperate Hill,5
+4325,60,68,Medium,0.65,Temperate Hill,5
+4326,59,68,High,0.85,Temperate Hill,5
+4327,70,68,Medium,0.65,Temperate Hill,5
+4328,61,68,Medium,0.65,Temperate Hill,5
+4329,62,68,High,0.85,Temperate Hill,5
+4330,68,68,High,0.85,Temperate Hill,5
+4331,65,68,Low,0.45,Temperate Hill,5
+4332,67,68,Medium,0.65,Temperate Hill,5
+4333,69,68,High,0.85,Temperate Hill,5
+4334,66,68,Medium,0.65,Temperate Hill,5
+4335,11,69,Medium,0.65,Tropical Coastal,1
+4336,8,69,Medium,0.65,Tropical Coastal,1
+4337,29,69,Medium,0.65,Tropical Coastal,1
+4338,20,69,High,0.85,Tropical Coastal,1
+4339,26,69,Low,0.45,Tropical Coastal,1
+4340,5,69,Medium,0.65,Tropical Coastal,1
+4341,4,69,Medium,0.65,Tropical Coastal,1
+4342,12,69,Medium,0.65,Tropical Coastal,1
+4343,6,69,Medium,0.65,Tropical Coastal,1
+4344,15,69,High,0.85,Tropical Coastal,1
+4345,19,69,Medium,0.65,Tropical Coastal,1
+4346,3,69,High,0.85,Tropical Coastal,1
+4347,30,69,High,0.85,Tropical Coastal,1
+4348,9,69,Medium,0.65,Tropical Coastal,1
+4349,13,69,High,0.85,Tropical Coastal,1
+4350,16,69,High,0.85,Tropical Coastal,1
+4351,128,69,Medium,0.65,Tropical Coastal,1
+4352,129,69,Medium,0.65,Tropical Coastal,1
+4353,169,69,Medium,0.65,Tropical Coastal,1
+4354,130,69,Medium,0.65,Tropical Coastal,1
+4355,164,69,High,0.85,Tropical Coastal,1
+4356,108,69,Medium,0.65,Tropical Coastal,1
+4357,142,69,High,0.85,Tropical Coastal,1
+4358,143,69,Medium,0.65,Tropical Coastal,1
+4359,137,69,High,0.85,Tropical Coastal,1
+4360,202,69,Medium,0.65,Tropical Coastal,1
+4361,255,69,Medium,0.65,Tropical Coastal,1
+4362,235,69,High,0.85,Tropical Coastal,1
+4363,226,69,High,0.85,Tropical Coastal,1
+4364,217,69,High,0.85,Tropical Coastal,1
+4365,249,69,High,0.85,Tropical Coastal,1
+4366,208,69,High,0.85,Tropical Coastal,1
+4367,197,69,High,0.85,Tropical Coastal,1
+4368,264,69,Low,0.45,Tropical Coastal,1
+4369,251,69,High,0.85,Tropical Coastal,1
+4370,267,69,Medium,0.65,Tropical Coastal,1
+4371,245,69,Medium,0.65,Tropical Coastal,1
+4372,484,69,Medium,0.65,Tropical Coastal,1
+4373,545,69,High,0.85,Tropical Coastal,1
+4374,465,69,Low,0.45,Tropical Coastal,1
+4375,427,69,High,0.85,Tropical Coastal,1
+4376,546,69,Medium,0.65,Tropical Coastal,1
+4377,476,69,Low,0.45,Tropical Coastal,1
+4378,469,69,High,0.85,Tropical Coastal,1
+4379,467,69,High,0.85,Tropical Coastal,1
+4380,539,69,Low,0.45,Tropical Coastal,1
+4381,525,69,Medium,0.65,Tropical Coastal,1
+4382,516,69,High,0.85,Tropical Coastal,1
+4383,425,69,High,0.85,Tropical Coastal,1
+4384,550,69,High,0.85,Tropical Coastal,1
+4385,426,69,Medium,0.65,Tropical Coastal,1
+4386,430,69,Low,0.45,Tropical Coastal,1
+4387,91,69,Medium,0.65,Tropical Coastal,1
+4388,89,69,Medium,0.65,Tropical Coastal,1
+4389,90,69,High,0.85,Tropical Coastal,1
+4390,87,69,High,0.85,Tropical Coastal,1
+4391,93,69,High,0.85,Tropical Coastal,1
+4392,94,69,Low,0.45,Tropical Coastal,1
+4393,88,69,High,0.85,Tropical Coastal,1
+4394,92,69,High,0.85,Tropical Coastal,1
+4395,313,69,Medium,0.65,Tropical Coastal,1
+4396,304,69,Low,0.45,Tropical Coastal,1
+4397,285,69,Medium,0.65,Tropical Coastal,1
+4398,301,69,Medium,0.65,Tropical Coastal,1
+4399,325,69,High,0.85,Tropical Coastal,1
+4400,278,69,Medium,0.65,Tropical Coastal,1
+4401,277,69,High,0.85,Tropical Coastal,1
+4402,314,69,High,0.85,Tropical Coastal,1
+4403,293,69,High,0.85,Tropical Coastal,1
+4404,284,69,High,0.85,Tropical Coastal,1
+4405,275,69,Medium,0.65,Tropical Coastal,1
+4406,290,69,Medium,0.65,Tropical Coastal,1
+4407,292,69,High,0.85,Tropical Coastal,1
+4408,291,69,High,0.85,Tropical Coastal,1
+4409,316,69,Medium,0.65,Tropical Coastal,1
+4410,68,69,Low,0.45,Tropical Coastal,1
+4411,63,69,Low,0.45,Tropical Coastal,1
+4412,62,69,Low,0.45,Tropical Coastal,1
+4413,60,69,Low,0.45,Tropical Coastal,1
+4414,59,69,Medium,0.65,Tropical Coastal,1
+4415,70,69,Medium,0.65,Tropical Coastal,1
+4416,67,69,High,0.85,Tropical Coastal,1
+4417,61,69,High,0.85,Tropical Coastal,1
+4418,66,69,Medium,0.65,Tropical Coastal,1
+4419,65,69,High,0.85,Tropical Coastal,1
+4420,69,69,High,0.85,Tropical Coastal,1
+4421,71,69,High,0.85,Tropical Coastal,1
+4422,64,69,High,0.85,Tropical Coastal,1
+4423,22,70,Low,0.45,Tropical Deltaic,1
+4424,35,70,Low,0.45,Tropical Deltaic,1
+4425,16,70,Medium,0.65,Tropical Deltaic,1
+4426,33,70,High,0.85,Tropical Deltaic,1
+4427,29,70,Medium,0.65,Tropical Deltaic,1
+4428,21,70,Medium,0.65,Tropical Deltaic,1
+4429,4,70,Medium,0.65,Tropical Deltaic,1
+4430,13,70,High,0.85,Tropical Deltaic,1
+4431,24,70,Medium,0.65,Tropical Deltaic,1
+4432,5,70,High,0.85,Tropical Deltaic,1
+4433,19,70,Low,0.45,Tropical Deltaic,1
+4434,3,70,Low,0.45,Tropical Deltaic,1
+4435,23,70,High,0.85,Tropical Deltaic,1
+4436,20,70,Medium,0.65,Tropical Deltaic,1
+4437,34,70,High,0.85,Tropical Deltaic,1
+4438,10,70,Low,0.45,Tropical Deltaic,1
+4439,273,70,Medium,0.65,Tropical Deltaic,1
+4440,176,70,High,0.85,Tropical Deltaic,1
+4441,147,70,High,0.85,Tropical Deltaic,1
+4442,104,70,Low,0.45,Tropical Deltaic,1
+4443,95,70,High,0.85,Tropical Deltaic,1
+4444,143,70,Low,0.45,Tropical Deltaic,1
+4445,181,70,Medium,0.65,Tropical Deltaic,1
+4446,179,70,High,0.85,Tropical Deltaic,1
+4447,116,70,High,0.85,Tropical Deltaic,1
+4448,182,70,Medium,0.65,Tropical Deltaic,1
+4449,191,70,Medium,0.65,Tropical Deltaic,1
+4450,170,70,Medium,0.65,Tropical Deltaic,1
+4451,264,70,Low,0.45,Tropical Deltaic,1
+4452,226,70,High,0.85,Tropical Deltaic,1
+4453,218,70,Medium,0.65,Tropical Deltaic,1
+4454,255,70,High,0.85,Tropical Deltaic,1
+4455,250,70,Medium,0.65,Tropical Deltaic,1
+4456,262,70,Medium,0.65,Tropical Deltaic,1
+4457,257,70,Medium,0.65,Tropical Deltaic,1
+4458,242,70,High,0.85,Tropical Deltaic,1
+4459,266,70,Medium,0.65,Tropical Deltaic,1
+4460,259,70,Medium,0.65,Tropical Deltaic,1
+4461,222,70,High,0.85,Tropical Deltaic,1
+4462,251,70,High,0.85,Tropical Deltaic,1
+4463,213,70,Medium,0.65,Tropical Deltaic,1
+4464,252,70,Low,0.45,Tropical Deltaic,1
+4465,268,70,Medium,0.65,Tropical Deltaic,1
+4466,229,70,Medium,0.65,Tropical Deltaic,1
+4467,481,70,High,0.85,Tropical Deltaic,1
+4468,509,70,Low,0.45,Tropical Deltaic,1
+4469,449,70,Medium,0.65,Tropical Deltaic,1
+4470,459,70,Medium,0.65,Tropical Deltaic,1
+4471,421,70,High,0.85,Tropical Deltaic,1
+4472,550,70,Medium,0.65,Tropical Deltaic,1
+4473,453,70,Medium,0.65,Tropical Deltaic,1
+4474,529,70,Medium,0.65,Tropical Deltaic,1
+4475,465,70,High,0.85,Tropical Deltaic,1
+4476,444,70,Medium,0.65,Tropical Deltaic,1
+4477,473,70,Medium,0.65,Tropical Deltaic,1
+4478,461,70,Low,0.45,Tropical Deltaic,1
+4479,497,70,High,0.85,Tropical Deltaic,1
+4480,537,70,Low,0.45,Tropical Deltaic,1
+4481,486,70,High,0.85,Tropical Deltaic,1
+4482,441,70,High,0.85,Tropical Deltaic,1
+4483,418,70,Medium,0.65,Tropical Deltaic,1
+4484,479,70,High,0.85,Tropical Deltaic,1
+4485,93,70,High,0.85,Tropical Deltaic,1
+4486,94,70,Medium,0.65,Tropical Deltaic,1
+4487,91,70,High,0.85,Tropical Deltaic,1
+4488,87,70,High,0.85,Tropical Deltaic,1
+4489,90,70,Low,0.45,Tropical Deltaic,1
+4490,92,70,Medium,0.65,Tropical Deltaic,1
+4491,89,70,Medium,0.65,Tropical Deltaic,1
+4492,88,70,High,0.85,Tropical Deltaic,1
+4493,275,70,Medium,0.65,Tropical Deltaic,1
+4494,305,70,High,0.85,Tropical Deltaic,1
+4495,316,70,Low,0.45,Tropical Deltaic,1
+4496,311,70,High,0.85,Tropical Deltaic,1
+4497,295,70,Medium,0.65,Tropical Deltaic,1
+4498,286,70,Low,0.45,Tropical Deltaic,1
+4499,288,70,High,0.85,Tropical Deltaic,1
+4500,301,70,High,0.85,Tropical Deltaic,1
+4501,324,70,High,0.85,Tropical Deltaic,1
+4502,276,70,High,0.85,Tropical Deltaic,1
+4503,302,70,High,0.85,Tropical Deltaic,1
+4504,320,70,Medium,0.65,Tropical Deltaic,1
+4505,279,70,Medium,0.65,Tropical Deltaic,1
+4506,291,70,Medium,0.65,Tropical Deltaic,1
+4507,66,70,High,0.85,Tropical Deltaic,1
+4508,62,70,Medium,0.65,Tropical Deltaic,1
+4509,67,70,High,0.85,Tropical Deltaic,1
+4510,68,70,High,0.85,Tropical Deltaic,1
+4511,71,70,High,0.85,Tropical Deltaic,1
+4512,65,70,High,0.85,Tropical Deltaic,1
+4513,64,70,High,0.85,Tropical Deltaic,1
+4514,63,70,Medium,0.65,Tropical Deltaic,1
+4515,69,70,High,0.85,Tropical Deltaic,1
+4516,59,70,Medium,0.65,Tropical Deltaic,1
+4517,60,70,Medium,0.65,Tropical Deltaic,1
+4518,61,70,Medium,0.65,Tropical Deltaic,1
+4519,70,70,Medium,0.65,Tropical Deltaic,1
+4520,16,71,High,0.85,Tropical Deltaic,1
+4521,7,71,High,0.85,Tropical Deltaic,1
+4522,23,71,Low,0.45,Tropical Deltaic,1
+4523,5,71,Low,0.45,Tropical Deltaic,1
+4524,4,71,High,0.85,Tropical Deltaic,1
+4525,10,71,High,0.85,Tropical Deltaic,1
+4526,21,71,Medium,0.65,Tropical Deltaic,1
+4527,20,71,Low,0.45,Tropical Deltaic,1
+4528,35,71,High,0.85,Tropical Deltaic,1
+4529,15,71,High,0.85,Tropical Deltaic,1
+4530,9,71,Medium,0.65,Tropical Deltaic,1
+4531,30,71,Medium,0.65,Tropical Deltaic,1
+4532,139,71,Medium,0.65,Tropical Deltaic,1
+4533,124,71,Medium,0.65,Tropical Deltaic,1
+4534,132,71,Low,0.45,Tropical Deltaic,1
+4535,155,71,High,0.85,Tropical Deltaic,1
+4536,117,71,Low,0.45,Tropical Deltaic,1
+4537,151,71,Low,0.45,Tropical Deltaic,1
+4538,107,71,Medium,0.65,Tropical Deltaic,1
+4539,194,71,High,0.85,Tropical Deltaic,1
+4540,267,71,High,0.85,Tropical Deltaic,1
+4541,263,71,Medium,0.65,Tropical Deltaic,1
+4542,218,71,High,0.85,Tropical Deltaic,1
+4543,253,71,High,0.85,Tropical Deltaic,1
+4544,203,71,High,0.85,Tropical Deltaic,1
+4545,256,71,Medium,0.65,Tropical Deltaic,1
+4546,262,71,High,0.85,Tropical Deltaic,1
+4547,244,71,Medium,0.65,Tropical Deltaic,1
+4548,225,71,High,0.85,Tropical Deltaic,1
+4549,208,71,High,0.85,Tropical Deltaic,1
+4550,243,71,Medium,0.65,Tropical Deltaic,1
+4551,478,71,High,0.85,Tropical Deltaic,1
+4552,523,71,High,0.85,Tropical Deltaic,1
+4553,453,71,High,0.85,Tropical Deltaic,1
+4554,536,71,Medium,0.65,Tropical Deltaic,1
+4555,514,71,Medium,0.65,Tropical Deltaic,1
+4556,532,71,Medium,0.65,Tropical Deltaic,1
+4557,548,71,Low,0.45,Tropical Deltaic,1
+4558,526,71,High,0.85,Tropical Deltaic,1
+4559,550,71,Medium,0.65,Tropical Deltaic,1
+4560,497,71,Medium,0.65,Tropical Deltaic,1
+4561,504,71,Low,0.45,Tropical Deltaic,1
+4562,448,71,Medium,0.65,Tropical Deltaic,1
+4563,90,71,Low,0.45,Tropical Deltaic,1
+4564,87,71,Medium,0.65,Tropical Deltaic,1
+4565,93,71,High,0.85,Tropical Deltaic,1
+4566,89,71,High,0.85,Tropical Deltaic,1
+4567,91,71,High,0.85,Tropical Deltaic,1
+4568,94,71,Medium,0.65,Tropical Deltaic,1
+4569,88,71,Medium,0.65,Tropical Deltaic,1
+4570,92,71,High,0.85,Tropical Deltaic,1
+4571,321,71,High,0.85,Tropical Deltaic,1
+4572,279,71,Medium,0.65,Tropical Deltaic,1
+4573,314,71,High,0.85,Tropical Deltaic,1
+4574,294,71,Medium,0.65,Tropical Deltaic,1
+4575,276,71,Medium,0.65,Tropical Deltaic,1
+4576,135,71,High,0.85,Tropical Deltaic,1
+4577,327,71,High,0.85,Tropical Deltaic,1
+4578,288,71,High,0.85,Tropical Deltaic,1
+4579,325,71,High,0.85,Tropical Deltaic,1
+4580,291,71,High,0.85,Tropical Deltaic,1
+4581,304,71,High,0.85,Tropical Deltaic,1
+4582,317,71,Medium,0.65,Tropical Deltaic,1
+4583,320,71,Medium,0.65,Tropical Deltaic,1
+4584,323,71,High,0.85,Tropical Deltaic,1
+4585,278,71,Medium,0.65,Tropical Deltaic,1
+4586,70,71,Medium,0.65,Tropical Deltaic,1
+4587,62,71,High,0.85,Tropical Deltaic,1
+4588,59,71,Medium,0.65,Tropical Deltaic,1
+4589,64,71,Low,0.45,Tropical Deltaic,1
+4590,71,71,Medium,0.65,Tropical Deltaic,1
+4591,63,71,Medium,0.65,Tropical Deltaic,1
+4592,69,71,Low,0.45,Tropical Deltaic,1
+4593,61,71,High,0.85,Tropical Deltaic,1
+4594,60,71,Medium,0.65,Tropical Deltaic,1
+4595,68,71,Medium,0.65,Tropical Deltaic,1
+4596,66,71,High,0.85,Tropical Deltaic,1
+4597,67,71,High,0.85,Tropical Deltaic,1
+4598,32,72,Medium,0.65,Tropical,11
+4599,8,72,High,0.85,Tropical,11
+4600,28,72,Medium,0.65,Tropical,11
+4601,26,72,Medium,0.65,Tropical,11
+4602,11,72,High,0.85,Tropical,11
+4603,15,72,Medium,0.65,Tropical,11
+4604,1,72,High,0.85,Tropical,11
+4605,13,72,High,0.85,Tropical,11
+4606,29,72,Medium,0.65,Tropical,11
+4607,16,72,High,0.85,Tropical,11
+4608,14,72,Medium,0.65,Tropical,11
+4609,158,72,Low,0.45,Tropical,11
+4610,167,72,High,0.85,Tropical,11
+4611,193,72,Low,0.45,Tropical,11
+4612,140,72,High,0.85,Tropical,11
+4613,122,72,Medium,0.65,Tropical,11
+4614,273,72,Low,0.45,Tropical,11
+4615,189,72,Low,0.45,Tropical,11
+4616,161,72,Low,0.45,Tropical,11
+4617,265,72,Medium,0.65,Tropical,11
+4618,202,72,Medium,0.65,Tropical,11
+4619,205,72,Medium,0.65,Tropical,11
+4620,200,72,Medium,0.65,Tropical,11
+4621,226,72,Medium,0.65,Tropical,11
+4622,236,72,Medium,0.65,Tropical,11
+4623,252,72,Low,0.45,Tropical,11
+4624,259,72,Medium,0.65,Tropical,11
+4625,229,72,Medium,0.65,Tropical,11
+4626,211,72,Medium,0.65,Tropical,11
+4627,206,72,Low,0.45,Tropical,11
+4628,253,72,High,0.85,Tropical,11
+4629,213,72,Low,0.45,Tropical,11
+4630,528,72,Medium,0.65,Tropical,11
+4631,451,72,High,0.85,Tropical,11
+4632,448,72,High,0.85,Tropical,11
+4633,498,72,Medium,0.65,Tropical,11
+4634,516,72,Low,0.45,Tropical,11
+4635,434,72,Medium,0.65,Tropical,11
+4636,474,72,Low,0.45,Tropical,11
+4637,450,72,Low,0.45,Tropical,11
+4638,436,72,High,0.85,Tropical,11
+4639,501,72,High,0.85,Tropical,11
+4640,463,72,High,0.85,Tropical,11
+4641,536,72,Medium,0.65,Tropical,11
+4642,493,72,Medium,0.65,Tropical,11
+4643,418,72,Medium,0.65,Tropical,11
+4644,506,72,Medium,0.65,Tropical,11
+4645,549,72,Low,0.45,Tropical,11
+4646,507,72,Low,0.45,Tropical,11
+4647,87,72,Medium,0.65,Tropical,11
+4648,93,72,High,0.85,Tropical,11
+4649,89,72,Low,0.45,Tropical,11
+4650,94,72,High,0.85,Tropical,11
+4651,91,72,High,0.85,Tropical,11
+4652,92,72,Medium,0.65,Tropical,11
+4653,88,72,High,0.85,Tropical,11
+4654,90,72,High,0.85,Tropical,11
+4655,314,72,Medium,0.65,Tropical,11
+4656,289,72,Medium,0.65,Tropical,11
+4657,280,72,Medium,0.65,Tropical,11
+4658,291,72,High,0.85,Tropical,11
+4659,135,72,Low,0.45,Tropical,11
+4660,307,72,Low,0.45,Tropical,11
+4661,328,72,Low,0.45,Tropical,11
+4662,295,72,Medium,0.65,Tropical,11
+4663,297,72,Medium,0.65,Tropical,11
+4664,306,72,High,0.85,Tropical,11
+4665,285,72,High,0.85,Tropical,11
+4666,276,72,High,0.85,Tropical,11
+4667,292,72,High,0.85,Tropical,11
+4668,282,72,Medium,0.65,Tropical,11
+4669,293,72,Low,0.45,Tropical,11
+4670,278,72,High,0.85,Tropical,11
+4671,315,72,High,0.85,Tropical,11
+4672,319,72,High,0.85,Tropical,11
+4673,68,72,High,0.85,Tropical,11
+4674,67,72,High,0.85,Tropical,11
+4675,66,72,High,0.85,Tropical,11
+4676,65,72,High,0.85,Tropical,11
+4677,63,72,High,0.85,Tropical,11
+4678,59,72,Medium,0.65,Tropical,11
+4679,61,72,High,0.85,Tropical,11
+4680,60,72,Low,0.45,Tropical,11
+4681,64,72,High,0.85,Tropical,11
+4682,32,73,High,0.85,Tropical,11
+4683,17,73,Low,0.45,Tropical,11
+4684,26,73,Low,0.45,Tropical,11
+4685,5,73,High,0.85,Tropical,11
+4686,18,73,Low,0.45,Tropical,11
+4687,8,73,High,0.85,Tropical,11
+4688,28,73,Low,0.45,Tropical,11
+4689,1,73,Low,0.45,Tropical,11
+4690,24,73,High,0.85,Tropical,11
+4691,6,73,High,0.85,Tropical,11
+4692,16,73,Medium,0.65,Tropical,11
+4693,11,73,High,0.85,Tropical,11
+4694,20,73,Medium,0.65,Tropical,11
+4695,178,73,Low,0.45,Tropical,11
+4696,141,73,High,0.85,Tropical,11
+4697,160,73,High,0.85,Tropical,11
+4698,158,73,Low,0.45,Tropical,11
+4699,103,73,Medium,0.65,Tropical,11
+4700,111,73,High,0.85,Tropical,11
+4701,126,73,Medium,0.65,Tropical,11
+4702,101,73,High,0.85,Tropical,11
+4703,147,73,Medium,0.65,Tropical,11
+4704,146,73,Medium,0.65,Tropical,11
+4705,144,73,Medium,0.65,Tropical,11
+4706,118,73,High,0.85,Tropical,11
+4707,185,73,High,0.85,Tropical,11
+4708,184,73,Low,0.45,Tropical,11
+4709,116,73,Medium,0.65,Tropical,11
+4710,165,73,High,0.85,Tropical,11
+4711,157,73,High,0.85,Tropical,11
+4712,265,73,Low,0.45,Tropical,11
+4713,199,73,High,0.85,Tropical,11
+4714,219,73,High,0.85,Tropical,11
+4715,264,73,Medium,0.65,Tropical,11
+4716,228,73,Low,0.45,Tropical,11
+4717,249,73,High,0.85,Tropical,11
+4718,213,73,High,0.85,Tropical,11
+4719,237,73,High,0.85,Tropical,11
+4720,209,73,High,0.85,Tropical,11
+4721,512,73,High,0.85,Tropical,11
+4722,471,73,Low,0.45,Tropical,11
+4723,474,73,High,0.85,Tropical,11
+4724,458,73,Medium,0.65,Tropical,11
+4725,546,73,High,0.85,Tropical,11
+4726,446,73,Medium,0.65,Tropical,11
+4727,460,73,Low,0.45,Tropical,11
+4728,451,73,High,0.85,Tropical,11
+4729,543,73,Medium,0.65,Tropical,11
+4730,548,73,High,0.85,Tropical,11
+4731,427,73,High,0.85,Tropical,11
+4732,485,73,High,0.85,Tropical,11
+4733,426,73,Medium,0.65,Tropical,11
+4734,473,73,High,0.85,Tropical,11
+4735,488,73,High,0.85,Tropical,11
+4736,477,73,Medium,0.65,Tropical,11
+4737,519,73,Medium,0.65,Tropical,11
+4738,542,73,High,0.85,Tropical,11
+4739,88,73,Low,0.45,Tropical,11
+4740,87,73,Medium,0.65,Tropical,11
+4741,90,73,High,0.85,Tropical,11
+4742,94,73,Medium,0.65,Tropical,11
+4743,92,73,High,0.85,Tropical,11
+4744,93,73,High,0.85,Tropical,11
+4745,91,73,Low,0.45,Tropical,11
+4746,89,73,Low,0.45,Tropical,11
+4747,317,73,High,0.85,Tropical,11
+4748,297,73,Low,0.45,Tropical,11
+4749,286,73,High,0.85,Tropical,11
+4750,135,73,High,0.85,Tropical,11
+4751,325,73,Medium,0.65,Tropical,11
+4752,323,73,High,0.85,Tropical,11
+4753,284,73,Medium,0.65,Tropical,11
+4754,311,73,Low,0.45,Tropical,11
+4755,298,73,High,0.85,Tropical,11
+4756,280,73,High,0.85,Tropical,11
+4757,314,73,Medium,0.65,Tropical,11
+4758,303,73,High,0.85,Tropical,11
+4759,291,73,Low,0.45,Tropical,11
+4760,278,73,High,0.85,Tropical,11
+4761,283,73,Low,0.45,Tropical,11
+4762,277,73,Low,0.45,Tropical,11
+4763,287,73,High,0.85,Tropical,11
+4764,292,73,High,0.85,Tropical,11
+4765,62,73,Medium,0.65,Tropical,11
+4766,65,73,High,0.85,Tropical,11
+4767,68,73,High,0.85,Tropical,11
+4768,67,73,High,0.85,Tropical,11
+4769,59,73,High,0.85,Tropical,11
+4770,69,73,Medium,0.65,Tropical,11
+4771,63,73,High,0.85,Tropical,11
+4772,70,73,Low,0.45,Tropical,11
+4773,61,73,Medium,0.65,Tropical,11
+4774,66,73,Medium,0.65,Tropical,11
+4775,71,73,Low,0.45,Tropical,11
+4776,64,73,Medium,0.65,Tropical,11
+4777,60,73,Low,0.45,Tropical,11
+4778,8,74,High,0.85,Semi-arid,11
+4779,33,74,Medium,0.65,Semi-arid,11
+4780,10,74,Low,0.45,Semi-arid,11
+4781,5,74,High,0.85,Semi-arid,11
+4782,25,74,High,0.85,Semi-arid,11
+4783,3,74,Medium,0.65,Semi-arid,11
+4784,12,74,Low,0.45,Semi-arid,11
+4785,18,74,Medium,0.65,Semi-arid,11
+4786,34,74,High,0.85,Semi-arid,11
+4787,1,74,Medium,0.65,Semi-arid,11
+4788,31,74,Low,0.45,Semi-arid,11
+4789,11,74,Medium,0.65,Semi-arid,11
+4790,22,74,High,0.85,Semi-arid,11
+4791,32,74,Medium,0.65,Semi-arid,11
+4792,7,74,Low,0.45,Semi-arid,11
+4793,29,74,High,0.85,Semi-arid,11
+4794,26,74,Medium,0.65,Semi-arid,11
+4795,2,74,Medium,0.65,Semi-arid,11
+4796,194,74,High,0.85,Semi-arid,11
+4797,158,74,Medium,0.65,Semi-arid,11
+4798,182,74,High,0.85,Semi-arid,11
+4799,176,74,High,0.85,Semi-arid,11
+4800,181,74,Medium,0.65,Semi-arid,11
+4801,191,74,High,0.85,Semi-arid,11
+4802,116,74,Medium,0.65,Semi-arid,11
+4803,134,74,Medium,0.65,Semi-arid,11
+4804,183,74,Medium,0.65,Semi-arid,11
+4805,104,74,Medium,0.65,Semi-arid,11
+4806,124,74,Low,0.45,Semi-arid,11
+4807,144,74,High,0.85,Semi-arid,11
+4808,117,74,Low,0.45,Semi-arid,11
+4809,148,74,High,0.85,Semi-arid,11
+4810,268,74,Medium,0.65,Semi-arid,11
+4811,197,74,Medium,0.65,Semi-arid,11
+4812,249,74,Low,0.45,Semi-arid,11
+4813,235,74,High,0.85,Semi-arid,11
+4814,217,74,Low,0.45,Semi-arid,11
+4815,247,74,High,0.85,Semi-arid,11
+4816,208,74,High,0.85,Semi-arid,11
+4817,266,74,High,0.85,Semi-arid,11
+4818,265,74,High,0.85,Semi-arid,11
+4819,201,74,High,0.85,Semi-arid,11
+4820,206,74,High,0.85,Semi-arid,11
+4821,221,74,Medium,0.65,Semi-arid,11
+4822,207,74,High,0.85,Semi-arid,11
+4823,453,74,High,0.85,Semi-arid,11
+4824,532,74,Medium,0.65,Semi-arid,11
+4825,445,74,Low,0.45,Semi-arid,11
+4826,524,74,High,0.85,Semi-arid,11
+4827,444,74,Low,0.45,Semi-arid,11
+4828,424,74,Low,0.45,Semi-arid,11
+4829,467,74,Medium,0.65,Semi-arid,11
+4830,437,74,Low,0.45,Semi-arid,11
+4831,518,74,Medium,0.65,Semi-arid,11
+4832,545,74,High,0.85,Semi-arid,11
+4833,543,74,Medium,0.65,Semi-arid,11
+4834,516,74,Medium,0.65,Semi-arid,11
+4835,485,74,Medium,0.65,Semi-arid,11
+4836,90,74,Low,0.45,Semi-arid,11
+4837,93,74,High,0.85,Semi-arid,11
+4838,89,74,Low,0.45,Semi-arid,11
+4839,91,74,High,0.85,Semi-arid,11
+4840,88,74,Low,0.45,Semi-arid,11
+4841,94,74,Medium,0.65,Semi-arid,11
+4842,87,74,Medium,0.65,Semi-arid,11
+4843,92,74,Medium,0.65,Semi-arid,11
+4844,283,74,Low,0.45,Semi-arid,11
+4845,318,74,Medium,0.65,Semi-arid,11
+4846,320,74,High,0.85,Semi-arid,11
+4847,324,74,Medium,0.65,Semi-arid,11
+4848,288,74,Medium,0.65,Semi-arid,11
+4849,309,74,High,0.85,Semi-arid,11
+4850,286,74,Medium,0.65,Semi-arid,11
+4851,294,74,High,0.85,Semi-arid,11
+4852,280,74,Low,0.45,Semi-arid,11
+4853,305,74,Low,0.45,Semi-arid,11
+4854,281,74,High,0.85,Semi-arid,11
+4855,319,74,Medium,0.65,Semi-arid,11
+4856,276,74,High,0.85,Semi-arid,11
+4857,282,74,High,0.85,Semi-arid,11
+4858,310,74,Medium,0.65,Semi-arid,11
+4859,325,74,Medium,0.65,Semi-arid,11
+4860,278,74,Low,0.45,Semi-arid,11
+4861,298,74,Low,0.45,Semi-arid,11
+4862,62,74,High,0.85,Semi-arid,11
+4863,70,74,Low,0.45,Semi-arid,11
+4864,60,74,Low,0.45,Semi-arid,11
+4865,67,74,Medium,0.65,Semi-arid,11
+4866,65,74,High,0.85,Semi-arid,11
+4867,64,74,Medium,0.65,Semi-arid,11
+4868,66,74,Medium,0.65,Semi-arid,11
+4869,71,74,High,0.85,Semi-arid,11
+4870,61,74,Medium,0.65,Semi-arid,11
+4871,59,74,Medium,0.65,Semi-arid,11
+4872,68,74,Medium,0.65,Semi-arid,11
+4873,69,74,Medium,0.65,Semi-arid,11
+4874,63,74,Medium,0.65,Semi-arid,11
+4875,10,75,Low,0.45,Tropical,6
+4876,14,75,High,0.85,Tropical,6
+4877,35,75,High,0.85,Tropical,6
+4878,27,75,Low,0.45,Tropical,6
+4879,3,75,Medium,0.65,Tropical,6
+4880,17,75,High,0.85,Tropical,6
+4881,18,75,High,0.85,Tropical,6
+4882,2,75,High,0.85,Tropical,6
+4883,192,75,Low,0.45,Tropical,6
+4884,102,75,High,0.85,Tropical,6
+4885,194,75,Low,0.45,Tropical,6
+4886,190,75,Medium,0.65,Tropical,6
+4887,181,75,Medium,0.65,Tropical,6
+4888,104,75,Low,0.45,Tropical,6
+4889,188,75,Medium,0.65,Tropical,6
+4890,115,75,High,0.85,Tropical,6
+4891,273,75,High,0.85,Tropical,6
+4892,271,75,Low,0.45,Tropical,6
+4893,182,75,Medium,0.65,Tropical,6
+4894,272,75,High,0.85,Tropical,6
+4895,150,75,Medium,0.65,Tropical,6
+4896,112,75,Medium,0.65,Tropical,6
+4897,108,75,Medium,0.65,Tropical,6
+4898,136,75,High,0.85,Tropical,6
+4899,179,75,Medium,0.65,Tropical,6
+4900,159,75,High,0.85,Tropical,6
+4901,202,75,High,0.85,Tropical,6
+4902,248,75,Medium,0.65,Tropical,6
+4903,203,75,High,0.85,Tropical,6
+4904,227,75,Low,0.45,Tropical,6
+4905,239,75,Medium,0.65,Tropical,6
+4906,221,75,Low,0.45,Tropical,6
+4907,212,75,High,0.85,Tropical,6
+4908,267,75,Medium,0.65,Tropical,6
+4909,216,75,High,0.85,Tropical,6
+4910,493,75,Medium,0.65,Tropical,6
+4911,504,75,Low,0.45,Tropical,6
+4912,481,75,Low,0.45,Tropical,6
+4913,488,75,High,0.85,Tropical,6
+4914,510,75,Medium,0.65,Tropical,6
+4915,539,75,Medium,0.65,Tropical,6
+4916,426,75,High,0.85,Tropical,6
+4917,441,75,High,0.85,Tropical,6
+4918,421,75,Low,0.45,Tropical,6
+4919,454,75,High,0.85,Tropical,6
+4920,93,75,High,0.85,Tropical,6
+4921,87,75,Medium,0.65,Tropical,6
+4922,90,75,Medium,0.65,Tropical,6
+4923,92,75,Medium,0.65,Tropical,6
+4924,91,75,Medium,0.65,Tropical,6
+4925,94,75,High,0.85,Tropical,6
+4926,88,75,High,0.85,Tropical,6
+4927,89,75,High,0.85,Tropical,6
+4928,294,75,High,0.85,Tropical,6
+4929,313,75,High,0.85,Tropical,6
+4930,295,75,High,0.85,Tropical,6
+4931,276,75,High,0.85,Tropical,6
+4932,301,75,Medium,0.65,Tropical,6
+4933,135,75,Medium,0.65,Tropical,6
+4934,318,75,Medium,0.65,Tropical,6
+4935,283,75,High,0.85,Tropical,6
+4936,305,75,High,0.85,Tropical,6
+4937,279,75,Medium,0.65,Tropical,6
+4938,292,75,Medium,0.65,Tropical,6
+4939,300,75,High,0.85,Tropical,6
+4940,317,75,Low,0.45,Tropical,6
+4941,65,75,Low,0.45,Tropical,6
+4942,60,75,Low,0.45,Tropical,6
+4943,63,75,High,0.85,Tropical,6
+4944,68,75,Low,0.45,Tropical,6
+4945,71,75,High,0.85,Tropical,6
+4946,61,75,Medium,0.65,Tropical,6
+4947,59,75,Medium,0.65,Tropical,6
+4948,62,75,High,0.85,Tropical,6
+4949,70,75,Medium,0.65,Tropical,6
+4950,66,75,Low,0.45,Tropical,6
+4951,64,75,Medium,0.65,Tropical,6
+4952,69,75,High,0.85,Tropical,6
+4953,67,75,Medium,0.65,Tropical,6
+4954,17,76,Low,0.45,Semi-arid,11
+4955,4,76,Medium,0.65,Semi-arid,11
+4956,30,76,Medium,0.65,Semi-arid,11
+4957,33,76,High,0.85,Semi-arid,11
+4958,20,76,Low,0.45,Semi-arid,11
+4959,34,76,Medium,0.65,Semi-arid,11
+4960,28,76,Low,0.45,Semi-arid,11
+4961,14,76,Low,0.45,Semi-arid,11
+4962,26,76,Medium,0.65,Semi-arid,11
+4963,192,76,High,0.85,Semi-arid,11
+4964,115,76,Medium,0.65,Semi-arid,11
+4965,127,76,Low,0.45,Semi-arid,11
+4966,116,76,Medium,0.65,Semi-arid,11
+4967,126,76,Low,0.45,Semi-arid,11
+4968,95,76,Medium,0.65,Semi-arid,11
+4969,145,76,High,0.85,Semi-arid,11
+4970,128,76,Medium,0.65,Semi-arid,11
+4971,182,76,High,0.85,Semi-arid,11
+4972,132,76,High,0.85,Semi-arid,11
+4973,270,76,High,0.85,Semi-arid,11
+4974,105,76,Medium,0.65,Semi-arid,11
+4975,147,76,Medium,0.65,Semi-arid,11
+4976,100,76,Medium,0.65,Semi-arid,11
+4977,152,76,High,0.85,Semi-arid,11
+4978,96,76,Medium,0.65,Semi-arid,11
+4979,170,76,High,0.85,Semi-arid,11
+4980,122,76,Low,0.45,Semi-arid,11
+4981,255,76,Medium,0.65,Semi-arid,11
+4982,208,76,Low,0.45,Semi-arid,11
+4983,242,76,High,0.85,Semi-arid,11
+4984,197,76,Medium,0.65,Semi-arid,11
+4985,230,76,Low,0.45,Semi-arid,11
+4986,218,76,High,0.85,Semi-arid,11
+4987,249,76,Medium,0.65,Semi-arid,11
+4988,239,76,Medium,0.65,Semi-arid,11
+4989,233,76,Medium,0.65,Semi-arid,11
+4990,235,76,Low,0.45,Semi-arid,11
+4991,213,76,Medium,0.65,Semi-arid,11
+4992,260,76,High,0.85,Semi-arid,11
+4993,210,76,Medium,0.65,Semi-arid,11
+4994,227,76,High,0.85,Semi-arid,11
+4995,254,76,Medium,0.65,Semi-arid,11
+4996,456,76,Medium,0.65,Semi-arid,11
+4997,417,76,High,0.85,Semi-arid,11
+4998,463,76,Medium,0.65,Semi-arid,11
+4999,466,76,High,0.85,Semi-arid,11
+5000,528,76,Medium,0.65,Semi-arid,11
+5001,531,76,Low,0.45,Semi-arid,11
+5002,519,76,Medium,0.65,Semi-arid,11
+5003,521,76,Medium,0.65,Semi-arid,11
+5004,505,76,Low,0.45,Semi-arid,11
+5005,546,76,Low,0.45,Semi-arid,11
+5006,435,76,Medium,0.65,Semi-arid,11
+5007,478,76,Medium,0.65,Semi-arid,11
+5008,511,76,Medium,0.65,Semi-arid,11
+5009,424,76,High,0.85,Semi-arid,11
+5010,425,76,Medium,0.65,Semi-arid,11
+5011,548,76,High,0.85,Semi-arid,11
+5012,501,76,Low,0.45,Semi-arid,11
+5013,93,76,High,0.85,Semi-arid,11
+5014,88,76,Medium,0.65,Semi-arid,11
+5015,89,76,High,0.85,Semi-arid,11
+5016,94,76,Medium,0.65,Semi-arid,11
+5017,87,76,Low,0.45,Semi-arid,11
+5018,90,76,High,0.85,Semi-arid,11
+5019,91,76,Medium,0.65,Semi-arid,11
+5020,92,76,High,0.85,Semi-arid,11
+5021,298,76,High,0.85,Semi-arid,11
+5022,318,76,Medium,0.65,Semi-arid,11
+5023,291,76,High,0.85,Semi-arid,11
+5024,324,76,Medium,0.65,Semi-arid,11
+5025,319,76,Medium,0.65,Semi-arid,11
+5026,304,76,Medium,0.65,Semi-arid,11
+5027,308,76,High,0.85,Semi-arid,11
+5028,327,76,Medium,0.65,Semi-arid,11
+5029,290,76,Low,0.45,Semi-arid,11
+5030,285,76,Medium,0.65,Semi-arid,11
+5031,135,76,Medium,0.65,Semi-arid,11
+5032,68,76,Medium,0.65,Semi-arid,11
+5033,61,76,High,0.85,Semi-arid,11
+5034,67,76,Medium,0.65,Semi-arid,11
+5035,63,76,High,0.85,Semi-arid,11
+5036,69,76,High,0.85,Semi-arid,11
+5037,60,76,Medium,0.65,Semi-arid,11
+5038,70,76,Low,0.45,Semi-arid,11
+5039,62,76,Low,0.45,Semi-arid,11
+5040,59,76,High,0.85,Semi-arid,11
+5041,65,76,High,0.85,Semi-arid,11
+5042,64,76,Low,0.45,Semi-arid,11
+5043,66,76,High,0.85,Semi-arid,11
+5044,71,76,Medium,0.65,Semi-arid,11

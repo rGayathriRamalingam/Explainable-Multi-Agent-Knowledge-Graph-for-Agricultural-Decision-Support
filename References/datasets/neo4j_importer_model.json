@@ -1,0 +1,2709 @@
+{
+  "version": "3.0.0",
+  "visualisation": {
+    "nodes": [
+      {
+        "id": "n:1",
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "id": "n:2",
+        "position": {
+          "x": -12.986535931776489,
+          "y": 239.3961656517097
+        }
+      },
+      {
+        "id": "n:3",
+        "position": {
+          "x": 276.25199533051006,
+          "y": -166.23603268642955
+        }
+      },
+      {
+        "id": "n:4",
+        "position": {
+          "x": 505.1444213560144,
+          "y": 778.3502878637315
+        }
+      },
+      {
+        "id": "n:5",
+        "position": {
+          "x": 500.3706096249756,
+          "y": 542.6339809936188
+        }
+      },
+      {
+        "id": "n:6",
+        "position": {
+          "x": 197.9000389124161,
+          "y": 290.46788014975834
+        }
+      },
+      {
+        "id": "n:7",
+        "position": {
+          "x": 540.8563807431689,
+          "y": 132.14093649118794
+        }
+      },
+      {
+        "id": "n:8",
+        "position": {
+          "x": 0,
+          "y": 1200
+        }
+      }
+    ]
+  },
+  "dataModel": {
+    "version": "3.0.0",
+    "graphSchemaRepresentation": {
+      "graphSchema": {
+        "constraints": [
+          {
+            "$id": "c:1",
+            "constraintType": "uniqueness",
+            "entityType": "node",
+            "name": "crop_id_Crop_uniq",
+            "nodeLabel": {
+              "$ref": "#nl:1"
+            },
+            "properties": [
+              {
+                "$ref": "#p:1"
+              }
+            ]
+          },
+          {
+            "$id": "c:2",
+            "constraintType": "uniqueness",
+            "entityType": "node",
+            "name": "disease_id_Disease_uniq",
+            "nodeLabel": {
+              "$ref": "#nl:2"
+            },
+            "properties": [
+              {
+                "$ref": "#p:13"
+              }
+            ]
+          },
+          {
+            "$id": "c:3",
+            "constraintType": "uniqueness",
+            "entityType": "node",
+            "name": "location_id_Location_uniq",
+            "nodeLabel": {
+              "$ref": "#nl:3"
+            },
+            "properties": [
+              {
+                "$ref": "#p:21"
+              }
+            ]
+          },
+          {
+            "$id": "c:4",
+            "constraintType": "uniqueness",
+            "entityType": "node",
+            "name": "soil_id_Soil_uniq",
+            "nodeLabel": {
+              "$ref": "#nl:4"
+            },
+            "properties": [
+              {
+                "$ref": "#p:28"
+              }
+            ]
+          },
+          {
+            "$id": "c:5",
+            "constraintType": "uniqueness",
+            "entityType": "node",
+            "name": "season_id_Season_uniq",
+            "nodeLabel": {
+              "$ref": "#nl:5"
+            },
+            "properties": [
+              {
+                "$ref": "#p:38"
+              }
+            ]
+          },
+          {
+            "$id": "c:6",
+            "constraintType": "uniqueness",
+            "entityType": "node",
+            "name": "scheme_id_Scheme_uniq",
+            "nodeLabel": {
+              "$ref": "#nl:6"
+            },
+            "properties": [
+              {
+                "$ref": "#p:48"
+              }
+            ]
+          },
+          {
+            "$id": "c:7",
+            "constraintType": "uniqueness",
+            "entityType": "node",
+            "name": "pest_id_Pest_uniq",
+            "nodeLabel": {
+              "$ref": "#nl:7"
+            },
+            "properties": [
+              {
+                "$ref": "#p:56"
+              }
+            ]
+          },
+          {
+            "$id": "c:8",
+            "constraintType": "uniqueness",
+            "entityType": "node",
+            "name": "treatment_id_Treatment_uniq",
+            "nodeLabel": {
+              "$ref": "#nl:8"
+            },
+            "properties": [
+              {
+                "$ref": "#p:61"
+              }
+            ]
+          }
+        ],
+        "indexes": [],
+        "nodeLabels": [
+          {
+            "$id": "nl:1",
+            "properties": [
+              {
+                "$id": "p:1",
+                "nullable": true,
+                "token": "crop_id",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:2",
+                "nullable": true,
+                "token": "name",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:3",
+                "nullable": true,
+                "token": "category",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:4",
+                "nullable": true,
+                "token": "duration_days",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:5",
+                "nullable": true,
+                "token": "temp_min_c",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:6",
+                "nullable": true,
+                "token": "temp_max_c",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:7",
+                "nullable": true,
+                "token": "water_requirement",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:8",
+                "nullable": true,
+                "token": "ph_min",
+                "type": {
+                  "type": "float"
+                }
+              },
+              {
+                "$id": "p:9",
+                "nullable": true,
+                "token": "ph_max",
+                "type": {
+                  "type": "float"
+                }
+              },
+              {
+                "$id": "p:10",
+                "nullable": true,
+                "token": "yield_kg_per_hectare",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:11",
+                "nullable": true,
+                "token": "msp_rs_per_quintal",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:12",
+                "nullable": true,
+                "token": "input_cost_level",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:96",
+                "nullable": true,
+                "token": "Property 13",
+                "type": {
+                  "type": "string"
+                }
+              }
+            ],
+            "token": "Crop"
+          },
+          {
+            "$id": "nl:2",
+            "properties": [
+              {
+                "$id": "p:13",
+                "nullable": true,
+                "token": "disease_id",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:14",
+                "nullable": true,
+                "token": "name",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:15",
+                "nullable": true,
+                "token": "type",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:16",
+                "nullable": true,
+                "token": "severity",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:17",
+                "nullable": true,
+                "token": "favorable_temp_min_c",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:18",
+                "nullable": true,
+                "token": "favorable_temp_max_c",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:19",
+                "nullable": true,
+                "token": "favorable_humidity_min",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:20",
+                "nullable": true,
+                "token": "favorable_humidity_max",
+                "type": {
+                  "type": "integer"
+                }
+              }
+            ],
+            "token": "Disease"
+          },
+          {
+            "$id": "nl:3",
+            "properties": [
+              {
+                "$id": "p:21",
+                "nullable": true,
+                "token": "location_id",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:22",
+                "nullable": true,
+                "token": "location_name",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:23",
+                "nullable": true,
+                "token": "location_type",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:24",
+                "nullable": true,
+                "token": "climate_zone",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:25",
+                "nullable": true,
+                "token": "rainfall_pattern",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:26",
+                "nullable": true,
+                "token": "dominant_soil_id",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:27",
+                "nullable": true,
+                "token": "major_crops",
+                "type": {
+                  "type": "string"
+                }
+              }
+            ],
+            "token": "Location"
+          },
+          {
+            "$id": "nl:4",
+            "properties": [
+              {
+                "$id": "p:28",
+                "nullable": true,
+                "token": "soil_id",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:29",
+                "nullable": true,
+                "token": "soil_name",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:30",
+                "nullable": true,
+                "token": "texture",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:31",
+                "nullable": true,
+                "token": "ph_min",
+                "type": {
+                  "type": "float"
+                }
+              },
+              {
+                "$id": "p:32",
+                "nullable": true,
+                "token": "ph_max",
+                "type": {
+                  "type": "float"
+                }
+              },
+              {
+                "$id": "p:33",
+                "nullable": true,
+                "token": "water_retention",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:34",
+                "nullable": true,
+                "token": "drainage",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:35",
+                "nullable": true,
+                "token": "fertility",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:36",
+                "nullable": true,
+                "token": "found_in_regions",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:37",
+                "nullable": true,
+                "token": "suitable_for_crops",
+                "type": {
+                  "type": "string"
+                }
+              }
+            ],
+            "token": "Soil"
+          },
+          {
+            "$id": "nl:5",
+            "properties": [
+              {
+                "$id": "p:38",
+                "nullable": true,
+                "token": "season_id",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:39",
+                "nullable": true,
+                "token": "season_name",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:40",
+                "nullable": true,
+                "token": "start_month",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:41",
+                "nullable": true,
+                "token": "end_month",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:42",
+                "nullable": true,
+                "token": "avg_rainfall_mm",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:43",
+                "nullable": true,
+                "token": "temp_range_c",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:44",
+                "nullable": true,
+                "token": "humidity_level",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:45",
+                "nullable": true,
+                "token": "duration_days",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:46",
+                "nullable": true,
+                "token": "description",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:47",
+                "nullable": true,
+                "token": "major_crops",
+                "type": {
+                  "type": "string"
+                }
+              }
+            ],
+            "token": "Season"
+          },
+          {
+            "$id": "nl:6",
+            "properties": [
+              {
+                "$id": "p:48",
+                "nullable": true,
+                "token": "scheme_id",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:49",
+                "nullable": true,
+                "token": "scheme_name",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:50",
+                "nullable": true,
+                "token": "scheme_type",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:51",
+                "nullable": true,
+                "token": "focus_area",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:52",
+                "nullable": true,
+                "token": "applicable_crop_categories",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:53",
+                "nullable": true,
+                "token": "applicable_locations",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:54",
+                "nullable": true,
+                "token": "applicable_seasons",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:55",
+                "nullable": true,
+                "token": "description",
+                "type": {
+                  "type": "string"
+                }
+              }
+            ],
+            "token": "Scheme"
+          },
+          {
+            "$id": "nl:7",
+            "properties": [
+              {
+                "$id": "p:56",
+                "nullable": true,
+                "token": "pest_id",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:57",
+                "nullable": true,
+                "token": "name",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:58",
+                "nullable": true,
+                "token": "damage_type",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:59",
+                "nullable": true,
+                "token": "peak_season",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:60",
+                "nullable": true,
+                "token": "control_method",
+                "type": {
+                  "type": "string"
+                }
+              }
+            ],
+            "token": "Pest"
+          },
+          {
+            "$id": "nl:8",
+            "properties": [
+              {
+                "$id": "p:61",
+                "nullable": true,
+                "token": "treatment_id",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:62",
+                "nullable": true,
+                "token": "name",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:63",
+                "nullable": true,
+                "token": "type",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:64",
+                "nullable": true,
+                "token": "cost_level",
+                "type": {
+                  "type": "string"
+                }
+              }
+            ],
+            "token": "Treatment"
+          }
+        ],
+        "nodeObjectTypes": [
+          {
+            "$id": "n:1",
+            "labels": [
+              {
+                "$ref": "#nl:1"
+              }
+            ]
+          },
+          {
+            "$id": "n:2",
+            "labels": [
+              {
+                "$ref": "#nl:2"
+              }
+            ]
+          },
+          {
+            "$id": "n:3",
+            "labels": [
+              {
+                "$ref": "#nl:3"
+              }
+            ]
+          },
+          {
+            "$id": "n:4",
+            "labels": [
+              {
+                "$ref": "#nl:4"
+              }
+            ]
+          },
+          {
+            "$id": "n:5",
+            "labels": [
+              {
+                "$ref": "#nl:5"
+              }
+            ]
+          },
+          {
+            "$id": "n:6",
+            "labels": [
+              {
+                "$ref": "#nl:6"
+              }
+            ]
+          },
+          {
+            "$id": "n:7",
+            "labels": [
+              {
+                "$ref": "#nl:7"
+              }
+            ]
+          },
+          {
+            "$id": "n:8",
+            "labels": [
+              {
+                "$ref": "#nl:8"
+              }
+            ]
+          }
+        ],
+        "relationshipObjectTypes": [
+          {
+            "$id": "r:1",
+            "from": {
+              "$ref": "#n:1"
+            },
+            "to": {
+              "$ref": "#n:3"
+            },
+            "type": {
+              "$ref": "#rt:1"
+            }
+          },
+          {
+            "$id": "r:2",
+            "from": {
+              "$ref": "#n:1"
+            },
+            "to": {
+              "$ref": "#n:7"
+            },
+            "type": {
+              "$ref": "#rt:2"
+            }
+          },
+          {
+            "$id": "r:3",
+            "from": {
+              "$ref": "#n:1"
+            },
+            "to": {
+              "$ref": "#n:6"
+            },
+            "type": {
+              "$ref": "#rt:3"
+            }
+          },
+          {
+            "$id": "r:4",
+            "from": {
+              "$ref": "#n:2"
+            },
+            "to": {
+              "$ref": "#n:8"
+            },
+            "type": {
+              "$ref": "#rt:4"
+            }
+          },
+          {
+            "$id": "r:5",
+            "from": {
+              "$ref": "#n:7"
+            },
+            "to": {
+              "$ref": "#n:8"
+            },
+            "type": {
+              "$ref": "#rt:5"
+            }
+          }
+        ],
+        "relationshipTypes": [
+          {
+            "$id": "rt:1",
+            "properties": [
+              {
+                "$id": "p:65",
+                "nullable": true,
+                "token": "edge_id",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:66",
+                "nullable": true,
+                "token": "crop_id",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:67",
+                "nullable": true,
+                "token": "location_id",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:68",
+                "nullable": true,
+                "token": "suitability_level",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:69",
+                "nullable": true,
+                "token": "suitability_score",
+                "type": {
+                  "type": "float"
+                }
+              },
+              {
+                "$id": "p:70",
+                "nullable": true,
+                "token": "climate_zone",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:71",
+                "nullable": true,
+                "token": "soil_id",
+                "type": {
+                  "type": "integer"
+                }
+              }
+            ],
+            "token": "IN_GROWN"
+          },
+          {
+            "$id": "rt:2",
+            "properties": [
+              {
+                "$id": "p:72",
+                "nullable": true,
+                "token": "edge_id",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:73",
+                "nullable": true,
+                "token": "crop_id",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:74",
+                "nullable": true,
+                "token": "pest_id",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:75",
+                "nullable": true,
+                "token": "damage_type",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:76",
+                "nullable": true,
+                "token": "peak_season_id",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:77",
+                "nullable": true,
+                "token": "control_method",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:78",
+                "nullable": true,
+                "token": "infestation_probability",
+                "type": {
+                  "type": "float"
+                }
+              }
+            ],
+            "token": "ATTACKED_BY"
+          },
+          {
+            "$id": "rt:3",
+            "properties": [
+              {
+                "$id": "p:79",
+                "nullable": true,
+                "token": "edge_id",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:80",
+                "nullable": true,
+                "token": "scheme_id",
+                "type": {
+                  "type": "boolean"
+                }
+              },
+              {
+                "$id": "p:81",
+                "nullable": true,
+                "token": "crop_id",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:82",
+                "nullable": true,
+                "token": "benefit_type",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:83",
+                "nullable": true,
+                "token": "priority_level",
+                "type": {
+                  "type": "string"
+                }
+              }
+            ],
+            "token": "BENEFITS"
+          },
+          {
+            "$id": "rt:4",
+            "properties": [
+              {
+                "$id": "p:84",
+                "nullable": true,
+                "token": "edge_id",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:85",
+                "nullable": true,
+                "token": "disease_id",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:86",
+                "nullable": true,
+                "token": "treatment_id",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:87",
+                "nullable": true,
+                "token": "treatment_type",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:88",
+                "nullable": true,
+                "token": "efficacy_score",
+                "type": {
+                  "type": "float"
+                }
+              },
+              {
+                "$id": "p:89",
+                "nullable": true,
+                "token": "recommendation_level",
+                "type": {
+                  "type": "string"
+                }
+              }
+            ],
+            "token": "TREATED_BY"
+          },
+          {
+            "$id": "rt:5",
+            "properties": [
+              {
+                "$id": "p:90",
+                "nullable": true,
+                "token": "edge_id",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:91",
+                "nullable": true,
+                "token": "pest_id",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:92",
+                "nullable": true,
+                "token": "treatment_id",
+                "type": {
+                  "type": "integer"
+                }
+              },
+              {
+                "$id": "p:93",
+                "nullable": true,
+                "token": "damage_type_targeted",
+                "type": {
+                  "type": "string"
+                }
+              },
+              {
+                "$id": "p:94",
+                "nullable": true,
+                "token": "efficacy_score",
+                "type": {
+                  "type": "float"
+                }
+              },
+              {
+                "$id": "p:95",
+                "nullable": true,
+                "token": "application_priority",
+                "type": {
+                  "type": "string"
+                }
+              }
+            ],
+            "token": "TREATED_BY"
+          }
+        ]
+      },
+      "version": "1.0.0"
+    },
+    "graphSchemaExtensionsRepresentation": {
+      "nodeKeyProperties": [
+        {
+          "keyProperties": [
+            {
+              "$ref": "#p:1"
+            }
+          ],
+          "node": {
+            "$ref": "#n:1"
+          }
+        },
+        {
+          "keyProperties": [
+            {
+              "$ref": "#p:13"
+            }
+          ],
+          "node": {
+            "$ref": "#n:2"
+          }
+        },
+        {
+          "keyProperties": [
+            {
+              "$ref": "#p:21"
+            }
+          ],
+          "node": {
+            "$ref": "#n:3"
+          }
+        },
+        {
+          "keyProperties": [
+            {
+              "$ref": "#p:28"
+            }
+          ],
+          "node": {
+            "$ref": "#n:4"
+          }
+        },
+        {
+          "keyProperties": [
+            {
+              "$ref": "#p:38"
+            }
+          ],
+          "node": {
+            "$ref": "#n:5"
+          }
+        },
+        {
+          "keyProperties": [
+            {
+              "$ref": "#p:48"
+            }
+          ],
+          "node": {
+            "$ref": "#n:6"
+          }
+        },
+        {
+          "keyProperties": [
+            {
+              "$ref": "#p:56"
+            }
+          ],
+          "node": {
+            "$ref": "#n:7"
+          }
+        },
+        {
+          "keyProperties": [
+            {
+              "$ref": "#p:61"
+            }
+          ],
+          "node": {
+            "$ref": "#n:8"
+          }
+        }
+      ]
+    },
+    "graphMappingRepresentation": {
+      "dataSourceSchema": {
+        "tableSchemas": [
+          {
+            "expanded": true,
+            "fields": [
+              {
+                "name": "crop_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "1"
+              },
+              {
+                "name": "name",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Rice"
+              },
+              {
+                "name": "category",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Cereal"
+              },
+              {
+                "name": "duration_days",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "120"
+              },
+              {
+                "name": "temp_min_c",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "20"
+              },
+              {
+                "name": "temp_max_c",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "38"
+              },
+              {
+                "name": "water_requirement",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "High"
+              },
+              {
+                "name": "ph_min",
+                "recommendedType": {
+                  "type": "float"
+                },
+                "sample": "5.5"
+              },
+              {
+                "name": "ph_max",
+                "recommendedType": {
+                  "type": "float"
+                },
+                "sample": "7"
+              },
+              {
+                "name": "yield_kg_per_hectare",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "4500"
+              },
+              {
+                "name": "msp_rs_per_quintal",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "2203"
+              },
+              {
+                "name": "input_cost_level",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Medium"
+              }
+            ],
+            "name": "crops.csv"
+          },
+          {
+            "expanded": true,
+            "fields": [
+              {
+                "name": "disease_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "1"
+              },
+              {
+                "name": "name",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Blast"
+              },
+              {
+                "name": "type",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Fungal"
+              },
+              {
+                "name": "severity",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "High"
+              },
+              {
+                "name": "favorable_temp_min_c",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "25"
+              },
+              {
+                "name": "favorable_temp_max_c",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "30"
+              },
+              {
+                "name": "favorable_humidity_min",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "85"
+              },
+              {
+                "name": "favorable_humidity_max",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "95"
+              }
+            ],
+            "name": "diseases.csv"
+          },
+          {
+            "expanded": true,
+            "fields": [
+              {
+                "name": "location_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "1"
+              },
+              {
+                "name": "location_name",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Andhra Pradesh"
+              },
+              {
+                "name": "location_type",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "State"
+              },
+              {
+                "name": "climate_zone",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Tropical"
+              },
+              {
+                "name": "rainfall_pattern",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Semi-arid to humid"
+              },
+              {
+                "name": "dominant_soil_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "1"
+              },
+              {
+                "name": "major_crops",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Rice, Cotton, Tobacco, Chilli"
+              }
+            ],
+            "name": "locations.csv"
+          },
+          {
+            "expanded": true,
+            "fields": [
+              {
+                "name": "pest_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "1"
+              },
+              {
+                "name": "name",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Rice Stem Borer"
+              },
+              {
+                "name": "damage_type",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Stem"
+              },
+              {
+                "name": "peak_season",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Kharif"
+              },
+              {
+                "name": "control_method",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Chemical + Pheromone Trap"
+              }
+            ],
+            "name": "pests.csv"
+          },
+          {
+            "expanded": true,
+            "fields": [
+              {
+                "name": "scheme_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "1"
+              },
+              {
+                "name": "scheme_name",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "PM-KISAN"
+              },
+              {
+                "name": "scheme_type",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Central"
+              },
+              {
+                "name": "focus_area",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Income Support"
+              },
+              {
+                "name": "applicable_crop_categories",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "All"
+              },
+              {
+                "name": "applicable_locations",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "All India"
+              },
+              {
+                "name": "applicable_seasons",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "All"
+              },
+              {
+                "name": "description",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Direct income support ₹6000/year to farmers"
+              }
+            ],
+            "name": "schemes.csv"
+          },
+          {
+            "expanded": true,
+            "fields": [
+              {
+                "name": "season_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "1"
+              },
+              {
+                "name": "season_name",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Kharif"
+              },
+              {
+                "name": "start_month",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "June"
+              },
+              {
+                "name": "end_month",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "November"
+              },
+              {
+                "name": "avg_rainfall_mm",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "750-1500 mm"
+              },
+              {
+                "name": "temp_range_c",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "25-40°C"
+              },
+              {
+                "name": "humidity_level",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "High"
+              },
+              {
+                "name": "duration_days",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "75"
+              },
+              {
+                "name": "description",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Rainy/Monsoon"
+              },
+              {
+                "name": "major_crops",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Rice, Maize, Cotton, Soybean, Groundnut, Sorghum, Pearl Millet, Sugarcane"
+              }
+            ],
+            "name": "seasons.csv"
+          },
+          {
+            "expanded": true,
+            "fields": [
+              {
+                "name": "soil_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "1"
+              },
+              {
+                "name": "soil_name",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Alluvial Soil"
+              },
+              {
+                "name": "texture",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Loamy"
+              },
+              {
+                "name": "ph_min",
+                "recommendedType": {
+                  "type": "float"
+                },
+                "sample": "6.5"
+              },
+              {
+                "name": "ph_max",
+                "recommendedType": {
+                  "type": "float"
+                },
+                "sample": "7.5"
+              },
+              {
+                "name": "water_retention",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "High"
+              },
+              {
+                "name": "drainage",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Good"
+              },
+              {
+                "name": "fertility",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "High"
+              },
+              {
+                "name": "found_in_regions",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Gangetic Plains, Coastal deltas"
+              },
+              {
+                "name": "suitable_for_crops",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Rice, Wheat, Sugarcane, Jute"
+              }
+            ],
+            "name": "soils.csv"
+          },
+          {
+            "expanded": true,
+            "fields": [
+              {
+                "name": "treatment_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "1"
+              },
+              {
+                "name": "name",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Tricyclazole"
+              },
+              {
+                "name": "type",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Chemical"
+              },
+              {
+                "name": "cost_level",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Medium"
+              }
+            ],
+            "name": "treatments.csv"
+          },
+          {
+            "expanded": true,
+            "fields": [
+              {
+                "name": "edge_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "1"
+              },
+              {
+                "name": "crop_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "8"
+              },
+              {
+                "name": "location_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "1"
+              },
+              {
+                "name": "suitability_level",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Low"
+              },
+              {
+                "name": "suitability_score",
+                "recommendedType": {
+                  "type": "float"
+                },
+                "sample": "0.45"
+              },
+              {
+                "name": "climate_zone",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Tropical"
+              },
+              {
+                "name": "soil_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "1"
+              }
+            ],
+            "name": "crop_location_edges.csv"
+          },
+          {
+            "expanded": true,
+            "fields": [
+              {
+                "name": "edge_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "1"
+              },
+              {
+                "name": "crop_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "1"
+              },
+              {
+                "name": "pest_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "1"
+              },
+              {
+                "name": "damage_type",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Stem"
+              },
+              {
+                "name": "peak_season_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "1"
+              },
+              {
+                "name": "control_method",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Chemical + Pheromone Trap"
+              },
+              {
+                "name": "infestation_probability",
+                "recommendedType": {
+                  "type": "float"
+                },
+                "sample": "0.97"
+              }
+            ],
+            "name": "crop_pest_edges.csv"
+          },
+          {
+            "expanded": true,
+            "fields": [
+              {
+                "name": "edge_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "1"
+              },
+              {
+                "name": "disease_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "1"
+              },
+              {
+                "name": "treatment_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "14"
+              },
+              {
+                "name": "treatment_type",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Chemical"
+              },
+              {
+                "name": "efficacy_score",
+                "recommendedType": {
+                  "type": "float"
+                },
+                "sample": "0.72"
+              },
+              {
+                "name": "recommendation_level",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Recommended"
+              }
+            ],
+            "name": "disease_treatment_edges.csv"
+          },
+          {
+            "expanded": true,
+            "fields": [
+              {
+                "name": "edge_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "1"
+              },
+              {
+                "name": "pest_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "1"
+              },
+              {
+                "name": "treatment_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "59"
+              },
+              {
+                "name": "damage_type_targeted",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Stem"
+              },
+              {
+                "name": "efficacy_score",
+                "recommendedType": {
+                  "type": "float"
+                },
+                "sample": "0.74"
+              },
+              {
+                "name": "application_priority",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Secondary"
+              }
+            ],
+            "name": "pest_treatment_edges.csv"
+          },
+          {
+            "expanded": true,
+            "fields": [
+              {
+                "name": "edge_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "1"
+              },
+              {
+                "name": "scheme_id",
+                "recommendedType": {
+                  "type": "boolean"
+                },
+                "sample": "1"
+              },
+              {
+                "name": "crop_id",
+                "recommendedType": {
+                  "type": "integer"
+                },
+                "sample": "7"
+              },
+              {
+                "name": "benefit_type",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Price Support"
+              },
+              {
+                "name": "priority_level",
+                "recommendedType": {
+                  "type": "string"
+                },
+                "sample": "Primary"
+              }
+            ],
+            "name": "scheme_crop_edges.csv"
+          }
+        ],
+        "type": "local"
+      },
+      "nodeMappings": [
+        {
+          "node": {
+            "$ref": "#n:1"
+          },
+          "propertyMappings": [
+            {
+              "fieldName": "crop_id",
+              "property": {
+                "$ref": "#p:1"
+              }
+            },
+            {
+              "fieldName": "name",
+              "property": {
+                "$ref": "#p:2"
+              }
+            },
+            {
+              "fieldName": "category",
+              "property": {
+                "$ref": "#p:3"
+              }
+            },
+            {
+              "fieldName": "duration_days",
+              "property": {
+                "$ref": "#p:4"
+              }
+            },
+            {
+              "fieldName": "temp_min_c",
+              "property": {
+                "$ref": "#p:5"
+              }
+            },
+            {
+              "fieldName": "temp_max_c",
+              "property": {
+                "$ref": "#p:6"
+              }
+            },
+            {
+              "fieldName": "water_requirement",
+              "property": {
+                "$ref": "#p:7"
+              }
+            },
+            {
+              "fieldName": "ph_min",
+              "property": {
+                "$ref": "#p:8"
+              }
+            },
+            {
+              "fieldName": "ph_max",
+              "property": {
+                "$ref": "#p:9"
+              }
+            },
+            {
+              "fieldName": "yield_kg_per_hectare",
+              "property": {
+                "$ref": "#p:10"
+              }
+            },
+            {
+              "fieldName": "msp_rs_per_quintal",
+              "property": {
+                "$ref": "#p:11"
+              }
+            },
+            {
+              "fieldName": "input_cost_level",
+              "property": {
+                "$ref": "#p:12"
+              }
+            }
+          ],
+          "tableName": "crops.csv"
+        },
+        {
+          "node": {
+            "$ref": "#n:2"
+          },
+          "propertyMappings": [
+            {
+              "fieldName": "disease_id",
+              "property": {
+                "$ref": "#p:13"
+              }
+            },
+            {
+              "fieldName": "name",
+              "property": {
+                "$ref": "#p:14"
+              }
+            },
+            {
+              "fieldName": "type",
+              "property": {
+                "$ref": "#p:15"
+              }
+            },
+            {
+              "fieldName": "severity",
+              "property": {
+                "$ref": "#p:16"
+              }
+            },
+            {
+              "fieldName": "favorable_temp_min_c",
+              "property": {
+                "$ref": "#p:17"
+              }
+            },
+            {
+              "fieldName": "favorable_temp_max_c",
+              "property": {
+                "$ref": "#p:18"
+              }
+            },
+            {
+              "fieldName": "favorable_humidity_min",
+              "property": {
+                "$ref": "#p:19"
+              }
+            },
+            {
+              "fieldName": "favorable_humidity_max",
+              "property": {
+                "$ref": "#p:20"
+              }
+            }
+          ],
+          "tableName": "diseases.csv"
+        },
+        {
+          "node": {
+            "$ref": "#n:3"
+          },
+          "propertyMappings": [
+            {
+              "fieldName": "location_id",
+              "property": {
+                "$ref": "#p:21"
+              }
+            },
+            {
+              "fieldName": "location_name",
+              "property": {
+                "$ref": "#p:22"
+              }
+            },
+            {
+              "fieldName": "location_type",
+              "property": {
+                "$ref": "#p:23"
+              }
+            },
+            {
+              "fieldName": "climate_zone",
+              "property": {
+                "$ref": "#p:24"
+              }
+            },
+            {
+              "fieldName": "rainfall_pattern",
+              "property": {
+                "$ref": "#p:25"
+              }
+            },
+            {
+              "fieldName": "dominant_soil_id",
+              "property": {
+                "$ref": "#p:26"
+              }
+            },
+            {
+              "fieldName": "major_crops",
+              "property": {
+                "$ref": "#p:27"
+              }
+            }
+          ],
+          "tableName": "locations.csv"
+        },
+        {
+          "node": {
+            "$ref": "#n:4"
+          },
+          "propertyMappings": [
+            {
+              "fieldName": "soil_id",
+              "property": {
+                "$ref": "#p:28"
+              }
+            },
+            {
+              "fieldName": "soil_name",
+              "property": {
+                "$ref": "#p:29"
+              }
+            },
+            {
+              "fieldName": "texture",
+              "property": {
+                "$ref": "#p:30"
+              }
+            },
+            {
+              "fieldName": "ph_min",
+              "property": {
+                "$ref": "#p:31"
+              }
+            },
+            {
+              "fieldName": "ph_max",
+              "property": {
+                "$ref": "#p:32"
+              }
+            },
+            {
+              "fieldName": "water_retention",
+              "property": {
+                "$ref": "#p:33"
+              }
+            },
+            {
+              "fieldName": "drainage",
+              "property": {
+                "$ref": "#p:34"
+              }
+            },
+            {
+              "fieldName": "fertility",
+              "property": {
+                "$ref": "#p:35"
+              }
+            },
+            {
+              "fieldName": "found_in_regions",
+              "property": {
+                "$ref": "#p:36"
+              }
+            },
+            {
+              "fieldName": "suitable_for_crops",
+              "property": {
+                "$ref": "#p:37"
+              }
+            }
+          ],
+          "tableName": "soils.csv"
+        },
+        {
+          "node": {
+            "$ref": "#n:5"
+          },
+          "propertyMappings": [
+            {
+              "fieldName": "season_id",
+              "property": {
+                "$ref": "#p:38"
+              }
+            },
+            {
+              "fieldName": "season_name",
+              "property": {
+                "$ref": "#p:39"
+              }
+            },
+            {
+              "fieldName": "start_month",
+              "property": {
+                "$ref": "#p:40"
+              }
+            },
+            {
+              "fieldName": "end_month",
+              "property": {
+                "$ref": "#p:41"
+              }
+            },
+            {
+              "fieldName": "avg_rainfall_mm",
+              "property": {
+                "$ref": "#p:42"
+              }
+            },
+            {
+              "fieldName": "temp_range_c",
+              "property": {
+                "$ref": "#p:43"
+              }
+            },
+            {
+              "fieldName": "humidity_level",
+              "property": {
+                "$ref": "#p:44"
+              }
+            },
+            {
+              "fieldName": "duration_days",
+              "property": {
+                "$ref": "#p:45"
+              }
+            },
+            {
+              "fieldName": "description",
+              "property": {
+                "$ref": "#p:46"
+              }
+            },
+            {
+              "fieldName": "major_crops",
+              "property": {
+                "$ref": "#p:47"
+              }
+            }
+          ],
+          "tableName": "seasons.csv"
+        },
+        {
+          "node": {
+            "$ref": "#n:6"
+          },
+          "propertyMappings": [
+            {
+              "fieldName": "scheme_id",
+              "property": {
+                "$ref": "#p:48"
+              }
+            },
+            {
+              "fieldName": "scheme_name",
+              "property": {
+                "$ref": "#p:49"
+              }
+            },
+            {
+              "fieldName": "scheme_type",
+              "property": {
+                "$ref": "#p:50"
+              }
+            },
+            {
+              "fieldName": "focus_area",
+              "property": {
+                "$ref": "#p:51"
+              }
+            },
+            {
+              "fieldName": "applicable_crop_categories",
+              "property": {
+                "$ref": "#p:52"
+              }
+            },
+            {
+              "fieldName": "applicable_locations",
+              "property": {
+                "$ref": "#p:53"
+              }
+            },
+            {
+              "fieldName": "applicable_seasons",
+              "property": {
+                "$ref": "#p:54"
+              }
+            },
+            {
+              "fieldName": "description",
+              "property": {
+                "$ref": "#p:55"
+              }
+            }
+          ],
+          "tableName": "schemes.csv"
+        },
+        {
+          "node": {
+            "$ref": "#n:7"
+          },
+          "propertyMappings": [
+            {
+              "fieldName": "pest_id",
+              "property": {
+                "$ref": "#p:56"
+              }
+            },
+            {
+              "fieldName": "name",
+              "property": {
+                "$ref": "#p:57"
+              }
+            },
+            {
+              "fieldName": "damage_type",
+              "property": {
+                "$ref": "#p:58"
+              }
+            },
+            {
+              "fieldName": "peak_season",
+              "property": {
+                "$ref": "#p:59"
+              }
+            },
+            {
+              "fieldName": "control_method",
+              "property": {
+                "$ref": "#p:60"
+              }
+            }
+          ],
+          "tableName": "pests.csv"
+        },
+        {
+          "node": {
+            "$ref": "#n:8"
+          },
+          "propertyMappings": [
+            {
+              "fieldName": "treatment_id",
+              "property": {
+                "$ref": "#p:61"
+              }
+            },
+            {
+              "fieldName": "name",
+              "property": {
+                "$ref": "#p:62"
+              }
+            },
+            {
+              "fieldName": "type",
+              "property": {
+                "$ref": "#p:63"
+              }
+            },
+            {
+              "fieldName": "cost_level",
+              "property": {
+                "$ref": "#p:64"
+              }
+            }
+          ],
+          "tableName": "treatments.csv"
+        }
+      ],
+      "relationshipMappings": [
+        {
+          "fromMappings": {
+            "#p:1": "crop_id"
+          },
+          "propertyMappings": [
+            {
+              "fieldName": "edge_id",
+              "property": {
+                "$ref": "#p:65"
+              }
+            },
+            {
+              "fieldName": "crop_id",
+              "property": {
+                "$ref": "#p:66"
+              }
+            },
+            {
+              "fieldName": "location_id",
+              "property": {
+                "$ref": "#p:67"
+              }
+            },
+            {
+              "fieldName": "suitability_level",
+              "property": {
+                "$ref": "#p:68"
+              }
+            },
+            {
+              "fieldName": "suitability_score",
+              "property": {
+                "$ref": "#p:69"
+              }
+            },
+            {
+              "fieldName": "climate_zone",
+              "property": {
+                "$ref": "#p:70"
+              }
+            },
+            {
+              "fieldName": "soil_id",
+              "property": {
+                "$ref": "#p:71"
+              }
+            }
+          ],
+          "relationship": {
+            "$ref": "#r:1"
+          },
+          "tableName": "crop_location_edges.csv",
+          "toMappings": {
+            "#p:21": "location_id"
+          }
+        },
+        {
+          "fromMappings": {
+            "#p:1": "crop_id"
+          },
+          "propertyMappings": [
+            {
+              "fieldName": "edge_id",
+              "property": {
+                "$ref": "#p:72"
+              }
+            },
+            {
+              "fieldName": "crop_id",
+              "property": {
+                "$ref": "#p:73"
+              }
+            },
+            {
+              "fieldName": "pest_id",
+              "property": {
+                "$ref": "#p:74"
+              }
+            },
+            {
+              "fieldName": "damage_type",
+              "property": {
+                "$ref": "#p:75"
+              }
+            },
+            {
+              "fieldName": "peak_season_id",
+              "property": {
+                "$ref": "#p:76"
+              }
+            },
+            {
+              "fieldName": "control_method",
+              "property": {
+                "$ref": "#p:77"
+              }
+            },
+            {
+              "fieldName": "infestation_probability",
+              "property": {
+                "$ref": "#p:78"
+              }
+            }
+          ],
+          "relationship": {
+            "$ref": "#r:2"
+          },
+          "tableName": "crop_pest_edges.csv",
+          "toMappings": {
+            "#p:56": "pest_id"
+          }
+        },
+        {
+          "fromMappings": {
+            "#p:1": "crop_id"
+          },
+          "propertyMappings": [
+            {
+              "fieldName": "edge_id",
+              "property": {
+                "$ref": "#p:79"
+              }
+            },
+            {
+              "fieldName": "scheme_id",
+              "property": {
+                "$ref": "#p:80"
+              }
+            },
+            {
+              "fieldName": "crop_id",
+              "property": {
+                "$ref": "#p:81"
+              }
+            },
+            {
+              "fieldName": "benefit_type",
+              "property": {
+                "$ref": "#p:82"
+              }
+            },
+            {
+              "fieldName": "priority_level",
+              "property": {
+                "$ref": "#p:83"
+              }
+            }
+          ],
+          "relationship": {
+            "$ref": "#r:3"
+          },
+          "tableName": "scheme_crop_edges.csv",
+          "toMappings": {
+            "#p:48": "scheme_id"
+          }
+        },
+        {
+          "fromMappings": {
+            "#p:13": "disease_id"
+          },
+          "propertyMappings": [
+            {
+              "fieldName": "edge_id",
+              "property": {
+                "$ref": "#p:84"
+              }
+            },
+            {
+              "fieldName": "disease_id",
+              "property": {
+                "$ref": "#p:85"
+              }
+            },
+            {
+              "fieldName": "treatment_id",
+              "property": {
+                "$ref": "#p:86"
+              }
+            },
+            {
+              "fieldName": "treatment_type",
+              "property": {
+                "$ref": "#p:87"
+              }
+            },
+            {
+              "fieldName": "efficacy_score",
+              "property": {
+                "$ref": "#p:88"
+              }
+            },
+            {
+              "fieldName": "recommendation_level",
+              "property": {
+                "$ref": "#p:89"
+              }
+            }
+          ],
+          "relationship": {
+            "$ref": "#r:4"
+          },
+          "tableName": "disease_treatment_edges.csv",
+          "toMappings": {
+            "#p:61": "treatment_id"
+          }
+        },
+        {
+          "fromMappings": {
+            "#p:56": "pest_id"
+          },
+          "propertyMappings": [
+            {
+              "fieldName": "edge_id",
+              "property": {
+                "$ref": "#p:90"
+              }
+            },
+            {
+              "fieldName": "pest_id",
+              "property": {
+                "$ref": "#p:91"
+              }
+            },
+            {
+              "fieldName": "treatment_id",
+              "property": {
+                "$ref": "#p:92"
+              }
+            },
+            {
+              "fieldName": "damage_type_targeted",
+              "property": {
+                "$ref": "#p:93"
+              }
+            },
+            {
+              "fieldName": "efficacy_score",
+              "property": {
+                "$ref": "#p:94"
+              }
+            },
+            {
+              "fieldName": "application_priority",
+              "property": {
+                "$ref": "#p:95"
+              }
+            }
+          ],
+          "relationship": {
+            "$ref": "#r:5"
+          },
+          "tableName": "pest_treatment_edges.csv",
+          "toMappings": {
+            "#p:61": "treatment_id"
+          }
+        }
+      ]
+    },
+    "configurations": {
+      "idsToIgnore": []
+    }
+  }
+}

@@ -1,0 +1,2501 @@
+edge_id,crop_id,location_id,suitability_level,suitability_score,climate_zone,soil_id
+6001,551,56,Low,0.83,Tropical,7
+6002,551,39,Medium,0.62,Tropical Coastal,15
+6003,551,61,Low,0.42,Tropical,4
+6004,551,36,Low,0.67,Tropical,7
+6005,551,9,Medium,0.41,Temperate,2
+6006,552,44,Low,0.7,Tropical,9
+6007,552,38,Medium,0.55,Subtropical,11
+6008,552,29,High,0.84,Semi-arid,14
+6009,552,18,High,0.81,Subtropical,8
+6010,552,41,Medium,0.43,Tropical,4
+6011,553,19,Medium,0.75,Tropical,4
+6012,553,61,High,0.57,Tropical,10
+6013,553,60,Medium,0.75,Tropical Deltaic,6
+6014,553,65,Medium,0.75,Tropical Coastal,3
+6015,553,67,Low,0.4,Temperate Hill,12
+6016,554,4,High,0.89,Sub-tropical,11
+6017,554,61,Low,0.58,Tropical,6
+6018,554,5,Medium,0.88,Tropical,10
+6019,554,39,High,0.89,Tropical Coastal,15
+6020,554,32,Medium,0.43,Semi-arid,6
+6021,555,45,Low,0.49,Semi-arid,6
+6022,555,46,Medium,0.55,Tropical,13
+6023,555,61,High,0.55,Tropical,5
+6024,555,58,High,0.84,Tropical,5
+6025,555,55,Medium,0.53,Tropical Coastal,9
+6026,556,73,High,0.9,Tropical,9
+6027,556,13,Medium,0.41,Tropical,15
+6028,556,58,Medium,0.7,Tropical,14
+6029,556,40,Low,0.51,Semi-arid,11
+6030,556,30,High,0.64,Temperate,10
+6031,557,41,Low,0.9,Tropical,12
+6032,557,45,Low,0.51,Semi-arid,5
+6033,557,47,Low,0.77,Tropical Deltaic,3
+6034,557,57,Medium,0.7,Tropical,6
+6035,557,17,High,0.48,Subtropical,5
+6036,558,61,Medium,0.6,Tropical,4
+6037,558,43,Low,0.88,Semi-arid,8
+6038,558,59,Low,0.52,Tropical,14
+6039,558,10,Medium,0.8,Tropical,6
+6040,558,68,Medium,0.73,Temperate Hill,1
+6041,559,9,Medium,0.86,Temperate,10
+6042,559,61,Medium,0.73,Tropical,4
+6043,559,8,Low,0.55,Semi-arid,15
+6044,559,12,Low,0.48,Tropical,15
+6045,559,39,Low,0.81,Tropical Coastal,9
+6046,560,51,High,0.84,Semi-arid,4
+6047,560,55,High,0.81,Tropical Coastal,8
+6048,560,67,Medium,0.41,Temperate Hill,11
+6049,560,52,Medium,0.6,Semi-arid,13
+6050,560,62,Low,0.83,Tropical,1
+6051,561,14,High,0.81,Tropical,10
+6052,561,8,Medium,0.77,Semi-arid,4
+6053,561,33,Medium,0.66,Tropical,10
+6054,561,65,Medium,0.57,Tropical Coastal,8
+6055,561,56,Medium,0.72,Tropical,1
+6056,562,34,Low,0.68,Tropical,11
+6057,562,48,High,0.58,Tropical,9
+6058,562,43,High,0.51,Semi-arid,6
+6059,562,54,Medium,0.54,Tropical,13
+6060,562,73,High,0.73,Tropical,6
+6061,563,73,Medium,0.7,Tropical,9
+6062,563,74,Low,0.5,Semi-arid,2
+6063,563,1,Low,0.69,Tropical,7
+6064,563,56,Medium,0.76,Tropical,9
+6065,563,61,High,0.64,Tropical,12
+6066,564,33,Medium,0.85,Tropical,12
+6067,564,16,High,0.42,Subtropical,11
+6068,564,72,Low,0.43,Tropical,4
+6069,564,24,Medium,0.83,Tropical,12
+6070,564,53,Low,0.76,Tropical Coastal,7
+6071,565,32,Low,0.48,Semi-arid,6
+6072,565,44,Medium,0.89,Tropical,1
+6073,565,10,Medium,0.58,Tropical,9
+6074,565,53,High,0.48,Tropical Coastal,12
+6075,565,64,High,0.72,Tropical Coastal,1
+6076,566,25,Low,0.49,Subtropical,10
+6077,566,8,High,0.41,Semi-arid,10
+6078,566,67,Medium,0.7,Temperate Hill,6
+6079,566,24,Medium,0.61,Tropical,8
+6080,566,22,High,0.79,Temperate,15
+6081,567,36,High,0.6,Tropical,5
+6082,567,29,High,0.45,Semi-arid,14
+6083,567,38,Low,0.62,Subtropical,5
+6084,567,42,Low,0.57,Tropical,4
+6085,567,27,Low,0.66,Temperate,5
+6086,568,31,High,0.87,Cold Arid,14
+6087,568,34,Low,0.42,Tropical,8
+6088,568,47,High,0.73,Tropical Deltaic,12
+6089,568,76,Low,0.83,Semi-arid,8
+6090,568,71,Low,0.65,Tropical Deltaic,12
+6091,569,8,Medium,0.9,Semi-arid,14
+6092,569,15,High,0.88,Subtropical,1
+6093,569,22,High,0.49,Temperate,10
+6094,569,5,High,0.64,Tropical,15
+6095,569,56,Low,0.63,Tropical,2
+6096,570,50,Medium,0.65,Semi-arid,12
+6097,570,56,Medium,0.89,Tropical,10
+6098,570,30,High,0.83,Temperate,13
+6099,570,70,Low,0.69,Tropical Deltaic,4
+6100,570,36,High,0.51,Tropical,13
+6101,571,18,Medium,0.85,Subtropical,1
+6102,571,64,Low,0.76,Tropical Coastal,11
+6103,571,11,High,0.61,Tropical,4
+6104,571,47,High,0.46,Tropical Deltaic,5
+6105,571,37,High,0.79,Tropical,7
+6106,572,1,Medium,0.4,Tropical,9
+6107,572,4,Low,0.87,Sub-tropical,11
+6108,572,8,High,0.76,Semi-arid,9
+6109,572,65,Medium,0.72,Tropical Coastal,2
+6110,572,58,High,0.44,Tropical,14
+6111,573,23,High,0.52,Tropical,5
+6112,573,58,Medium,0.46,Tropical,6
+6113,573,29,High,0.47,Semi-arid,6
+6114,573,71,Low,0.81,Tropical Deltaic,11
+6115,573,10,High,0.77,Tropical,12
+6116,574,4,High,0.46,Sub-tropical,3
+6117,574,26,Medium,0.89,Sub-tropical,12
+6118,574,9,Medium,0.48,Temperate,14
+6119,574,58,Low,0.79,Tropical,7
+6120,574,43,Medium,0.46,Semi-arid,10
+6121,575,49,High,0.59,Semi-arid,9
+6122,575,66,Low,0.56,Tropical,12
+6123,575,32,Medium,0.42,Semi-arid,13
+6124,575,20,Medium,0.62,Semi-arid,11
+6125,575,61,Medium,0.46,Tropical,3
+6126,576,68,Medium,0.53,Temperate Hill,3
+6127,576,64,Medium,0.68,Tropical Coastal,14
+6128,576,60,High,0.79,Tropical Deltaic,9
+6129,576,7,Medium,0.58,Semi-arid,10
+6130,576,25,Low,0.61,Subtropical,12
+6131,577,5,Medium,0.77,Tropical,8
+6132,577,40,Medium,0.68,Semi-arid,13
+6133,577,23,High,0.58,Tropical,10
+6134,577,67,High,0.79,Temperate Hill,9
+6135,577,29,High,0.76,Semi-arid,13
+6136,578,32,High,0.51,Semi-arid,6
+6137,578,46,High,0.5,Tropical,6
+6138,578,58,High,0.89,Tropical,7
+6139,578,55,Medium,0.46,Tropical Coastal,11
+6140,578,66,High,0.62,Tropical,8
+6141,579,40,Medium,0.46,Semi-arid,7
+6142,579,54,High,0.48,Tropical,3
+6143,579,26,Low,0.54,Sub-tropical,3
+6144,579,69,Low,0.41,Tropical Coastal,11
+6145,579,20,Medium,0.83,Semi-arid,9
+6146,580,58,Medium,0.88,Tropical,9
+6147,580,59,High,0.6,Tropical,5
+6148,580,54,Medium,0.71,Tropical,5
+6149,580,19,Medium,0.65,Tropical,11
+6150,580,60,Low,0.57,Tropical Deltaic,3
+6151,581,50,Medium,0.4,Semi-arid,8
+6152,581,35,Low,0.61,Tropical,7
+6153,581,14,High,0.41,Tropical,6
+6154,581,46,Low,0.71,Tropical,9
+6155,581,10,High,0.45,Tropical,8
+6156,582,3,Medium,0.51,Subtropical,8
+6157,582,52,Medium,0.61,Semi-arid,12
+6158,582,53,Low,0.75,Tropical Coastal,1
+6159,582,41,High,0.77,Tropical,3
+6160,582,36,High,0.61,Tropical,2
+6161,583,19,Medium,0.45,Tropical,7
+6162,583,23,Low,0.86,Tropical,4
+6163,583,69,Medium,0.79,Tropical Coastal,9
+6164,583,37,Low,0.86,Tropical,12
+6165,583,17,High,0.88,Subtropical,1
+6166,584,58,Low,0.56,Tropical,12
+6167,584,64,Low,0.67,Tropical Coastal,5
+6168,584,9,High,0.73,Temperate,7
+6169,584,74,Medium,0.78,Semi-arid,9
+6170,584,66,High,0.78,Tropical,7
+6171,585,10,High,0.54,Tropical,8
+6172,585,73,Low,0.81,Tropical,9
+6173,585,68,High,0.69,Temperate Hill,2
+6174,585,69,Low,0.46,Tropical Coastal,4
+6175,585,37,Low,0.64,Tropical,4
+6176,586,61,Medium,0.87,Tropical,8
+6177,586,5,Medium,0.72,Tropical,5
+6178,586,24,Medium,0.73,Tropical,9
+6179,586,71,Low,0.72,Tropical Deltaic,10
+6180,586,19,Medium,0.61,Tropical,12
+6181,587,46,High,0.6,Tropical,4
+6182,587,42,High,0.84,Tropical,11
+6183,587,2,Medium,0.6,Subtropical,4
+6184,587,64,Medium,0.44,Tropical Coastal,1
+6185,587,35,High,0.84,Tropical,10
+6186,588,52,High,0.41,Semi-arid,10
+6187,588,8,High,0.42,Semi-arid,14
+6188,588,75,Low,0.7,Tropical,10
+6189,588,5,Low,0.75,Tropical,7
+6190,588,57,Low,0.8,Tropical,2
+6191,589,45,High,0.54,Semi-arid,12
+6192,589,10,Medium,0.86,Tropical,14
+6193,589,19,High,0.66,Tropical,2
+6194,589,71,Medium,0.79,Tropical Deltaic,13
+6195,589,34,Low,0.71,Tropical,5
+6196,590,49,Medium,0.81,Semi-arid,15
+6197,590,48,Medium,0.77,Tropical,13
+6198,590,3,High,0.68,Subtropical,11
+6199,590,27,High,0.49,Temperate,9
+6200,590,6,High,0.42,Tropical,6
+6201,591,21,Low,0.86,Arid,6
+6202,591,64,Medium,0.72,Tropical Coastal,10
+6203,591,5,Low,0.41,Tropical,9
+6204,591,61,Medium,0.63,Tropical,9
+6205,591,30,Medium,0.49,Temperate,2
+6206,592,75,Medium,0.48,Tropical,10
+6207,592,3,High,0.69,Subtropical,7
+6208,592,71,Low,0.6,Tropical Deltaic,5
+6209,592,9,High,0.85,Temperate,7
+6210,592,56,Low,0.47,Tropical,4
+6211,593,57,Medium,0.43,Tropical,2
+6212,593,33,Low,0.65,Tropical,4
+6213,593,13,High,0.85,Tropical,8
+6214,593,10,Medium,0.59,Tropical,10
+6215,593,26,Low,0.58,Sub-tropical,2
+6216,594,62,High,0.67,Tropical,10
+6217,594,60,Medium,0.85,Tropical Deltaic,5
+6218,594,43,High,0.48,Semi-arid,13
+6219,594,42,High,0.72,Tropical,6
+6220,594,63,Low,0.62,Tropical,13
+6221,595,27,High,0.87,Temperate,14
+6222,595,12,High,0.78,Tropical,9
+6223,595,60,Low,0.61,Tropical Deltaic,11
+6224,595,64,Low,0.52,Tropical Coastal,3
+6225,595,46,Low,0.76,Tropical,7
+6226,596,24,High,0.8,Tropical,5
+6227,596,7,Low,0.49,Semi-arid,7
+6228,596,25,Low,0.59,Subtropical,8
+6229,596,40,Medium,0.82,Semi-arid,8
+6230,596,48,High,0.54,Tropical,9
+6231,597,18,Low,0.51,Subtropical,5
+6232,597,72,Low,0.88,Tropical,6
+6233,597,3,High,0.8,Subtropical,14
+6234,597,63,High,0.55,Tropical,14
+6235,597,62,Low,0.54,Tropical,14
+6236,598,42,High,0.62,Tropical,8
+6237,598,40,Low,0.85,Semi-arid,4
+6238,598,68,Medium,0.53,Temperate Hill,1
+6239,598,45,Medium,0.82,Semi-arid,6
+6240,598,24,High,0.62,Tropical,5
+6241,599,41,Low,0.61,Tropical,1
+6242,599,29,High,0.55,Semi-arid,3
+6243,599,60,Medium,0.83,Tropical Deltaic,2
+6244,599,14,Medium,0.61,Tropical,15
+6245,599,28,Medium,0.43,Tropical,6
+6246,600,57,Medium,0.47,Tropical,14
+6247,600,53,Low,0.88,Tropical Coastal,11
+6248,600,2,Medium,0.58,Subtropical,15
+6249,600,51,Low,0.89,Semi-arid,13
+6250,600,63,Medium,0.4,Tropical,14
+6251,601,62,Medium,0.61,Tropical,12
+6252,601,3,Medium,0.55,Subtropical,2
+6253,601,42,High,0.76,Tropical,2
+6254,601,7,High,0.7,Semi-arid,13
+6255,601,48,Medium,0.47,Tropical,2
+6256,602,67,Low,0.47,Temperate Hill,9
+6257,602,24,Medium,0.4,Tropical,1
+6258,602,26,High,0.53,Sub-tropical,11
+6259,602,2,High,0.7,Subtropical,11
+6260,602,46,Medium,0.53,Tropical,8
+6261,603,65,Low,0.72,Tropical Coastal,2
+6262,603,66,Low,0.57,Tropical,6
+6263,603,34,High,0.72,Tropical,6
+6264,603,47,Medium,0.44,Tropical Deltaic,4
+6265,603,27,High,0.56,Temperate,7
+6266,604,60,Low,0.83,Tropical Deltaic,10
+6267,604,36,High,0.54,Tropical,14
+6268,604,4,Medium,0.71,Sub-tropical,1
+6269,604,66,Low,0.71,Tropical,6
+6270,604,42,Low,0.54,Tropical,9
+6271,605,32,Medium,0.57,Semi-arid,12
+6272,605,68,Medium,0.63,Temperate Hill,6
+6273,605,14,High,0.41,Tropical,3
+6274,605,73,High,0.77,Tropical,12
+6275,605,66,Low,0.88,Tropical,2
+6276,606,13,High,0.79,Tropical,9
+6277,606,23,Low,0.56,Tropical,13
+6278,606,53,Low,0.57,Tropical Coastal,5
+6279,606,72,Medium,0.44,Tropical,13
+6280,606,54,Medium,0.4,Tropical,9
+6281,607,75,Low,0.88,Tropical,14
+6282,607,61,Medium,0.54,Tropical,7
+6283,607,2,Medium,0.56,Subtropical,10
+6284,607,41,Medium,0.66,Tropical,5
+6285,607,7,Low,0.62,Semi-arid,5
+6286,608,50,High,0.54,Semi-arid,7
+6287,608,19,Low,0.49,Tropical,8
+6288,608,33,High,0.85,Tropical,2
+6289,608,7,High,0.43,Semi-arid,3
+6290,608,9,Low,0.61,Temperate,12
+6291,609,27,Low,0.43,Temperate,2
+6292,609,17,Medium,0.42,Subtropical,6
+6293,609,58,High,0.75,Tropical,8
+6294,609,26,High,0.72,Sub-tropical,14
+6295,609,25,Low,0.77,Subtropical,7
+6296,610,72,Low,0.45,Tropical,12
+6297,610,20,Low,0.54,Semi-arid,7
+6298,610,9,Medium,0.67,Temperate,11
+6299,610,47,Medium,0.79,Tropical Deltaic,13
+6300,610,64,Low,0.41,Tropical Coastal,14
+6301,611,66,Low,0.45,Tropical,7
+6302,611,45,Medium,0.76,Semi-arid,9
+6303,611,72,Low,0.41,Tropical,12
+6304,611,9,High,0.86,Temperate,6
+6305,611,60,High,0.48,Tropical Deltaic,1
+6306,612,16,High,0.61,Subtropical,2
+6307,612,74,Medium,0.5,Semi-arid,11
+6308,612,48,Low,0.81,Tropical,5
+6309,612,49,High,0.72,Semi-arid,6
+6310,612,65,Medium,0.75,Tropical Coastal,7
+6311,613,73,Low,0.89,Tropical,7
+6312,613,34,Low,0.74,Tropical,13
+6313,613,9,Medium,0.6,Temperate,8
+6314,613,6,Low,0.41,Tropical,4
+6315,613,22,Medium,0.76,Temperate,5
+6316,614,2,Medium,0.62,Subtropical,11
+6317,614,14,Low,0.8,Tropical,3
+6318,614,34,Medium,0.88,Tropical,2
+6319,614,20,Medium,0.75,Semi-arid,7
+6320,614,75,High,0.59,Tropical,6
+6321,615,14,Medium,0.8,Tropical,12
+6322,615,47,Low,0.45,Tropical Deltaic,1
+6323,615,42,High,0.52,Tropical,9
+6324,615,43,Low,0.71,Semi-arid,9
+6325,615,27,Low,0.42,Temperate,13
+6326,616,13,Low,0.67,Tropical,4
+6327,616,4,High,0.86,Sub-tropical,9
+6328,616,3,Low,0.57,Subtropical,6
+6329,616,23,Medium,0.53,Tropical,5
+6330,616,60,Medium,0.63,Tropical Deltaic,4
+6331,617,5,Low,0.63,Tropical,10
+6332,617,47,Medium,0.84,Tropical Deltaic,14
+6333,617,22,Low,0.66,Temperate,12
+6334,617,56,Medium,0.53,Tropical,1
+6335,617,53,Medium,0.74,Tropical Coastal,14
+6336,618,39,Medium,0.63,Tropical Coastal,12
+6337,618,22,High,0.61,Temperate,11
+6338,618,61,High,0.8,Tropical,14
+6339,618,68,High,0.59,Temperate Hill,4
+6340,618,49,Medium,0.76,Semi-arid,7
+6341,619,24,Medium,0.82,Tropical,4
+6342,619,36,Medium,0.44,Tropical,14
+6343,619,28,Medium,0.62,Tropical,8
+6344,619,19,Medium,0.74,Tropical,11
+6345,619,15,Medium,0.43,Subtropical,8
+6346,620,66,Low,0.71,Tropical,1
+6347,620,75,High,0.86,Tropical,13
+6348,620,72,Low,0.44,Tropical,13
+6349,620,48,Medium,0.53,Tropical,11
+6350,620,47,High,0.56,Tropical Deltaic,2
+6351,621,26,Medium,0.78,Sub-tropical,10
+6352,621,1,High,0.84,Tropical,9
+6353,621,3,Low,0.48,Subtropical,13
+6354,621,58,Medium,0.75,Tropical,13
+6355,621,45,Low,0.44,Semi-arid,1
+6356,622,43,High,0.58,Semi-arid,11
+6357,622,14,High,0.41,Tropical,11
+6358,622,26,High,0.52,Sub-tropical,1
+6359,622,61,High,0.76,Tropical,12
+6360,622,15,Low,0.49,Subtropical,14
+6361,623,14,High,0.62,Tropical,6
+6362,623,3,Medium,0.8,Subtropical,4
+6363,623,45,High,0.61,Semi-arid,13
+6364,623,25,High,0.63,Subtropical,9
+6365,623,44,Medium,0.87,Tropical,2
+6366,624,69,Low,0.73,Tropical Coastal,5
+6367,624,44,Low,0.86,Tropical,10
+6368,624,75,High,0.7,Tropical,4
+6369,624,33,Low,0.65,Tropical,11
+6370,624,65,Low,0.74,Tropical Coastal,10
+6371,625,46,High,0.86,Tropical,7
+6372,625,14,High,0.68,Tropical,14
+6373,625,52,Low,0.8,Semi-arid,9
+6374,625,73,High,0.79,Tropical,7
+6375,625,43,Medium,0.83,Semi-arid,1
+6376,626,27,Low,0.41,Temperate,12
+6377,626,65,Low,0.56,Tropical Coastal,9
+6378,626,74,Medium,0.81,Semi-arid,5
+6379,626,62,Low,0.88,Tropical,4
+6380,626,56,High,0.79,Tropical,8
+6381,627,11,Medium,0.53,Tropical,14
+6382,627,75,Low,0.76,Tropical,10
+6383,627,21,Medium,0.47,Arid,4
+6384,627,25,Low,0.55,Subtropical,3
+6385,627,28,High,0.82,Tropical,14
+6386,628,23,High,0.57,Tropical,2
+6387,628,70,High,0.82,Tropical Deltaic,8
+6388,628,12,Medium,0.61,Tropical,2
+6389,628,69,Medium,0.41,Tropical Coastal,9
+6390,628,27,Low,0.55,Temperate,2
+6391,629,36,Medium,0.49,Tropical,1
+6392,629,37,High,0.58,Tropical,4
+6393,629,2,Low,0.54,Subtropical,2
+6394,629,45,Low,0.57,Semi-arid,2
+6395,629,53,Low,0.61,Tropical Coastal,10
+6396,630,2,High,0.45,Subtropical,6
+6397,630,33,Low,0.84,Tropical,14
+6398,630,52,High,0.81,Semi-arid,5
+6399,630,63,Low,0.43,Tropical,13
+6400,630,53,Low,0.45,Tropical Coastal,4
+6401,631,13,High,0.63,Tropical,11
+6402,631,15,Low,0.58,Subtropical,6
+6403,631,40,High,0.53,Semi-arid,10
+6404,631,59,Low,0.55,Tropical,10
+6405,631,74,High,0.54,Semi-arid,11
+6406,632,75,High,0.57,Tropical,5
+6407,632,48,Medium,0.48,Tropical,5
+6408,632,39,High,0.72,Tropical Coastal,12
+6409,632,12,Low,0.69,Tropical,12
+6410,632,67,Medium,0.86,Temperate Hill,1
+6411,633,50,Low,0.87,Semi-arid,4
+6412,633,47,Medium,0.42,Tropical Deltaic,1
+6413,633,30,High,0.7,Temperate,8
+6414,633,52,Low,0.57,Semi-arid,7
+6415,633,58,High,0.6,Tropical,7
+6416,634,20,High,0.46,Semi-arid,1
+6417,634,40,Low,0.54,Semi-arid,6
+6418,634,35,High,0.61,Tropical,11
+6419,634,3,Medium,0.58,Subtropical,1
+6420,634,54,High,0.68,Tropical,14
+6421,635,60,High,0.67,Tropical Deltaic,6
+6422,635,72,High,0.59,Tropical,15
+6423,635,47,High,0.5,Tropical Deltaic,6
+6424,635,57,Medium,0.48,Tropical,10
+6425,635,51,Low,0.64,Semi-arid,13
+6426,636,56,Medium,0.8,Tropical,10
+6427,636,3,Low,0.58,Subtropical,1
+6428,636,65,High,0.75,Tropical Coastal,14
+6429,636,17,High,0.51,Subtropical,11
+6430,636,21,Low,0.61,Arid,11
+6431,637,72,Low,0.83,Tropical,15
+6432,637,73,Low,0.87,Tropical,12
+6433,637,23,Medium,0.76,Tropical,10
+6434,637,44,High,0.65,Tropical,2
+6435,637,9,Medium,0.66,Temperate,9
+6436,638,34,Medium,0.86,Tropical,9
+6437,638,35,Medium,0.77,Tropical,7
+6438,638,17,Low,0.53,Subtropical,13
+6439,638,71,Medium,0.42,Tropical Deltaic,10
+6440,638,31,High,0.63,Cold Arid,12
+6441,639,69,High,0.6,Tropical Coastal,13
+6442,639,26,High,0.5,Sub-tropical,4
+6443,639,65,Medium,0.61,Tropical Coastal,13
+6444,639,75,Medium,0.89,Tropical,3
+6445,639,32,High,0.49,Semi-arid,5
+6446,640,34,Medium,0.59,Tropical,3
+6447,640,50,Medium,0.79,Semi-arid,2
+6448,640,36,Low,0.61,Tropical,5
+6449,640,39,Low,0.44,Tropical Coastal,15
+6450,640,17,Medium,0.54,Subtropical,5
+6451,641,21,Medium,0.88,Arid,5
+6452,641,16,Medium,0.52,Subtropical,3
+6453,641,72,High,0.47,Tropical,14
+6454,641,59,Low,0.61,Tropical,8
+6455,641,6,Low,0.86,Tropical,7
+6456,642,59,High,0.54,Tropical,2
+6457,642,1,Medium,0.88,Tropical,5
+6458,642,38,Low,0.71,Subtropical,3
+6459,642,72,Medium,0.4,Tropical,1
+6460,642,4,Medium,0.86,Sub-tropical,9
+6461,643,18,Medium,0.58,Subtropical,15
+6462,643,10,Medium,0.71,Tropical,8
+6463,643,32,Low,0.77,Semi-arid,11
+6464,643,61,High,0.67,Tropical,14
+6465,643,2,High,0.46,Subtropical,11
+6466,644,54,High,0.56,Tropical,6
+6467,644,13,High,0.76,Tropical,5
+6468,644,10,High,0.6,Tropical,5
+6469,644,35,High,0.6,Tropical,6
+6470,644,69,High,0.71,Tropical Coastal,9
+6471,645,47,High,0.45,Tropical Deltaic,3
+6472,645,16,Medium,0.87,Subtropical,10
+6473,645,54,Medium,0.81,Tropical,13
+6474,645,28,Medium,0.73,Tropical,12
+6475,645,14,High,0.52,Tropical,11
+6476,646,72,High,0.59,Tropical,4
+6477,646,64,High,0.5,Tropical Coastal,15
+6478,646,74,Medium,0.53,Semi-arid,10
+6479,646,23,High,0.72,Tropical,15
+6480,646,24,High,0.56,Tropical,4
+6481,647,17,Medium,0.59,Subtropical,1
+6482,647,60,Low,0.49,Tropical Deltaic,10
+6483,647,27,High,0.77,Temperate,9
+6484,647,54,Medium,0.48,Tropical,13
+6485,647,42,Medium,0.47,Tropical,13
+6486,648,5,Medium,0.59,Tropical,5
+6487,648,44,Medium,0.47,Tropical,6
+6488,648,25,High,0.43,Subtropical,1
+6489,648,17,Low,0.49,Subtropical,14
+6490,648,45,High,0.46,Semi-arid,1
+6491,649,2,High,0.66,Subtropical,2
+6492,649,29,Low,0.65,Semi-arid,4
+6493,649,41,Low,0.5,Tropical,5
+6494,649,73,Medium,0.67,Tropical,9
+6495,649,3,Medium,0.87,Subtropical,2
+6496,650,46,Low,0.46,Tropical,11
+6497,650,53,Medium,0.42,Tropical Coastal,13
+6498,650,36,Medium,0.57,Tropical,6
+6499,650,11,Medium,0.67,Tropical,13
+6500,650,5,Low,0.88,Tropical,4
+6501,651,56,High,0.47,Tropical,1
+6502,651,5,Medium,0.57,Tropical,13
+6503,651,25,High,0.46,Subtropical,10
+6504,651,39,High,0.84,Tropical Coastal,9
+6505,651,68,Medium,0.89,Temperate Hill,10
+6506,652,63,Medium,0.8,Tropical,12
+6507,652,73,Medium,0.8,Tropical,12
+6508,652,52,Low,0.73,Semi-arid,15
+6509,652,25,High,0.45,Subtropical,15
+6510,652,21,Medium,0.44,Arid,1
+6511,653,58,Low,0.51,Tropical,11
+6512,653,21,High,0.41,Arid,7
+6513,653,56,High,0.83,Tropical,9
+6514,653,43,Medium,0.58,Semi-arid,1
+6515,653,7,Low,0.44,Semi-arid,3
+6516,654,36,Medium,0.4,Tropical,1
+6517,654,53,Medium,0.64,Tropical Coastal,14
+6518,654,59,Low,0.79,Tropical,9
+6519,654,29,High,0.41,Semi-arid,5
+6520,654,72,High,0.48,Tropical,13
+6521,655,25,Low,0.69,Subtropical,2
+6522,655,38,Medium,0.44,Subtropical,2
+6523,655,52,Low,0.85,Semi-arid,10
+6524,655,40,High,0.59,Semi-arid,4
+6525,655,72,Low,0.47,Tropical,10
+6526,656,6,Medium,0.89,Tropical,9
+6527,656,73,Medium,0.84,Tropical,14
+6528,656,22,High,0.55,Temperate,10
+6529,656,65,Medium,0.47,Tropical Coastal,11
+6530,656,47,Low,0.8,Tropical Deltaic,5
+6531,657,12,Medium,0.9,Tropical,9
+6532,657,1,High,0.63,Tropical,7
+6533,657,14,Low,0.5,Tropical,13
+6534,657,27,High,0.54,Temperate,4
+6535,657,65,Low,0.9,Tropical Coastal,5
+6536,658,60,Low,0.61,Tropical Deltaic,5
+6537,658,31,Medium,0.64,Cold Arid,1
+6538,658,64,High,0.62,Tropical Coastal,15
+6539,658,22,Medium,0.47,Temperate,10
+6540,658,1,Medium,0.79,Tropical,4
+6541,659,35,Low,0.89,Tropical,8
+6542,659,30,Medium,0.53,Temperate,6
+6543,659,27,Medium,0.44,Temperate,10
+6544,659,48,Low,0.55,Tropical,7
+6545,659,66,Medium,0.5,Tropical,13
+6546,660,40,High,0.81,Semi-arid,15
+6547,660,18,Low,0.54,Subtropical,13
+6548,660,13,Low,0.75,Tropical,4
+6549,660,52,High,0.54,Semi-arid,4
+6550,660,69,Low,0.85,Tropical Coastal,7
+6551,661,31,High,0.83,Cold Arid,13
+6552,661,28,Medium,0.69,Tropical,5
+6553,661,46,Low,0.57,Tropical,11
+6554,661,35,Low,0.77,Tropical,4
+6555,661,4,High,0.81,Sub-tropical,8
+6556,662,13,Low,0.4,Tropical,7
+6557,662,14,High,0.42,Tropical,6
+6558,662,55,Low,0.81,Tropical Coastal,5
+6559,662,41,Low,0.48,Tropical,4
+6560,662,63,High,0.62,Tropical,9
+6561,663,31,Low,0.73,Cold Arid,10
+6562,663,69,High,0.63,Tropical Coastal,15
+6563,663,62,Medium,0.89,Tropical,12
+6564,663,32,High,0.65,Semi-arid,12
+6565,663,72,High,0.59,Tropical,6
+6566,664,27,High,0.77,Temperate,12
+6567,664,34,High,0.56,Tropical,9
+6568,664,61,Medium,0.59,Tropical,13
+6569,664,24,Medium,0.68,Tropical,14
+6570,664,44,Medium,0.81,Tropical,15
+6571,665,72,Medium,0.76,Tropical,7
+6572,665,62,Medium,0.5,Tropical,7
+6573,665,32,Medium,0.69,Semi-arid,3
+6574,665,11,Low,0.65,Tropical,3
+6575,665,71,Medium,0.77,Tropical Deltaic,4
+6576,666,42,Medium,0.45,Tropical,15
+6577,666,54,High,0.48,Tropical,10
+6578,666,74,Medium,0.74,Semi-arid,9
+6579,666,75,Medium,0.81,Tropical,5
+6580,666,24,Low,0.73,Tropical,8
+6581,667,43,Medium,0.72,Semi-arid,15
+6582,667,39,Medium,0.84,Tropical Coastal,13
+6583,667,62,Low,0.55,Tropical,7
+6584,667,20,High,0.64,Semi-arid,6
+6585,667,71,Medium,0.56,Tropical Deltaic,1
+6586,668,31,Low,0.66,Cold Arid,11
+6587,668,71,High,0.73,Tropical Deltaic,8
+6588,668,27,High,0.42,Temperate,12
+6589,668,62,Medium,0.81,Tropical,14
+6590,668,29,High,0.56,Semi-arid,4
+6591,669,39,Low,0.6,Tropical Coastal,1
+6592,669,17,Medium,0.62,Subtropical,8
+6593,669,23,High,0.49,Tropical,6
+6594,669,56,High,0.77,Tropical,10
+6595,669,12,Low,0.58,Tropical,6
+6596,670,66,Low,0.56,Tropical,7
+6597,670,27,Medium,0.65,Temperate,7
+6598,670,30,Medium,0.69,Temperate,8
+6599,670,18,High,0.52,Subtropical,3
+6600,670,61,Low,0.58,Tropical,5
+6601,671,13,High,0.83,Tropical,11
+6602,671,59,High,0.58,Tropical,14
+6603,671,57,High,0.52,Tropical,13
+6604,671,4,High,0.49,Sub-tropical,13
+6605,671,19,Medium,0.5,Tropical,13
+6606,672,54,High,0.58,Tropical,10
+6607,672,69,Low,0.56,Tropical Coastal,5
+6608,672,28,Medium,0.78,Tropical,12
+6609,672,46,Low,0.43,Tropical,15
+6610,672,39,Low,0.84,Tropical Coastal,4
+6611,673,35,Medium,0.86,Tropical,9
+6612,673,48,High,0.73,Tropical,5
+6613,673,20,Medium,0.68,Semi-arid,2
+6614,673,66,Low,0.88,Tropical,7
+6615,673,70,High,0.69,Tropical Deltaic,11
+6616,674,67,Medium,0.56,Temperate Hill,5
+6617,674,35,High,0.6,Tropical,10
+6618,674,49,High,0.86,Semi-arid,15
+6619,674,57,Low,0.62,Tropical,7
+6620,674,71,Low,0.45,Tropical Deltaic,1
+6621,675,55,Medium,0.41,Tropical Coastal,3
+6622,675,23,High,0.88,Tropical,9
+6623,675,26,Medium,0.88,Sub-tropical,9
+6624,675,21,Medium,0.84,Arid,6
+6625,675,43,Low,0.4,Semi-arid,7
+6626,676,2,Medium,0.67,Subtropical,7
+6627,676,74,Low,0.74,Semi-arid,4
+6628,676,6,Low,0.8,Tropical,3
+6629,676,23,Medium,0.56,Tropical,9
+6630,676,14,Medium,0.58,Tropical,4
+6631,677,44,Low,0.84,Tropical,8
+6632,677,57,Low,0.86,Tropical,8
+6633,677,49,High,0.6,Semi-arid,7
+6634,677,46,Medium,0.87,Tropical,2
+6635,677,8,Low,0.74,Semi-arid,1
+6636,678,41,Low,0.75,Tropical,12
+6637,678,23,Medium,0.63,Tropical,9
+6638,678,71,Medium,0.44,Tropical Deltaic,8
+6639,678,4,Low,0.56,Sub-tropical,13
+6640,678,37,High,0.77,Tropical,3
+6641,679,11,High,0.84,Tropical,12
+6642,679,70,High,0.55,Tropical Deltaic,5
+6643,679,62,Medium,0.81,Tropical,14
+6644,679,2,Medium,0.85,Subtropical,4
+6645,679,4,High,0.8,Sub-tropical,13
+6646,680,43,Low,0.6,Semi-arid,7
+6647,680,33,Medium,0.51,Tropical,6
+6648,680,54,Low,0.6,Tropical,1
+6649,680,56,Low,0.5,Tropical,12
+6650,680,11,High,0.79,Tropical,4
+6651,681,1,Medium,0.87,Tropical,8
+6652,681,68,High,0.66,Temperate Hill,7
+6653,681,37,Low,0.43,Tropical,10
+6654,681,71,Low,0.5,Tropical Deltaic,8
+6655,681,64,Low,0.42,Tropical Coastal,4
+6656,682,46,High,0.53,Tropical,10
+6657,682,4,High,0.57,Sub-tropical,3
+6658,682,9,Medium,0.88,Temperate,7
+6659,682,48,Low,0.71,Tropical,13
+6660,682,34,Medium,0.86,Tropical,8
+6661,683,1,High,0.44,Tropical,12
+6662,683,32,Low,0.49,Semi-arid,5
+6663,683,45,Medium,0.54,Semi-arid,11
+6664,683,12,Medium,0.83,Tropical,10
+6665,683,9,Low,0.81,Temperate,15
+6666,684,63,Low,0.64,Tropical,15
+6667,684,56,Low,0.67,Tropical,10
+6668,684,15,High,0.89,Subtropical,3
+6669,684,66,High,0.57,Tropical,10
+6670,684,40,Medium,0.69,Semi-arid,15
+6671,685,21,Medium,0.48,Arid,1
+6672,685,10,High,0.79,Tropical,9
+6673,685,32,High,0.66,Semi-arid,8
+6674,685,31,Low,0.79,Cold Arid,14
+6675,685,9,Medium,0.88,Temperate,9
+6676,686,22,Low,0.42,Temperate,11
+6677,686,28,High,0.88,Tropical,8
+6678,686,18,High,0.57,Subtropical,12
+6679,686,4,Low,0.48,Sub-tropical,6
+6680,686,49,Medium,0.44,Semi-arid,15
+6681,687,54,Medium,0.66,Tropical,15
+6682,687,57,High,0.6,Tropical,9
+6683,687,39,High,0.43,Tropical Coastal,2
+6684,687,41,High,0.62,Tropical,3
+6685,687,74,Low,0.67,Semi-arid,13
+6686,688,7,Low,0.64,Semi-arid,9
+6687,688,65,Low,0.87,Tropical Coastal,10
+6688,688,42,Low,0.79,Tropical,15
+6689,688,75,High,0.53,Tropical,11
+6690,688,10,Low,0.89,Tropical,13
+6691,689,4,Low,0.75,Sub-tropical,10
+6692,689,27,Medium,0.59,Temperate,15
+6693,689,41,Low,0.61,Tropical,15
+6694,689,70,Medium,0.75,Tropical Deltaic,1
+6695,689,48,Low,0.84,Tropical,9
+6696,690,35,Low,0.85,Tropical,4
+6697,690,23,High,0.7,Tropical,15
+6698,690,33,High,0.41,Tropical,4
+6699,690,27,Low,0.52,Temperate,2
+6700,690,15,Medium,0.64,Subtropical,14
+6701,691,55,High,0.42,Tropical Coastal,4
+6702,691,66,Medium,0.45,Tropical,14
+6703,691,35,Low,0.64,Tropical,13
+6704,691,58,Low,0.63,Tropical,13
+6705,691,76,High,0.46,Semi-arid,1
+6706,692,22,Medium,0.41,Temperate,5
+6707,692,63,Medium,0.77,Tropical,8
+6708,692,75,Low,0.43,Tropical,15
+6709,692,17,High,0.78,Subtropical,13
+6710,692,34,Medium,0.57,Tropical,12
+6711,693,16,High,0.66,Subtropical,12
+6712,693,66,High,0.69,Tropical,14
+6713,693,69,High,0.47,Tropical Coastal,11
+6714,693,45,Medium,0.57,Semi-arid,10
+6715,693,5,High,0.46,Tropical,3
+6716,694,34,Low,0.57,Tropical,5
+6717,694,25,Medium,0.73,Subtropical,4
+6718,694,43,Low,0.64,Semi-arid,8
+6719,694,17,Medium,0.51,Subtropical,2
+6720,694,10,Low,0.76,Tropical,9
+6721,695,75,High,0.7,Tropical,13
+6722,695,66,High,0.76,Tropical,8
+6723,695,29,Medium,0.57,Semi-arid,7
+6724,695,4,High,0.76,Sub-tropical,3
+6725,695,57,Medium,0.46,Tropical,8
+6726,696,42,Low,0.84,Tropical,2
+6727,696,20,High,0.74,Semi-arid,3
+6728,696,24,High,0.83,Tropical,11
+6729,696,26,High,0.56,Sub-tropical,3
+6730,696,43,High,0.58,Semi-arid,15
+6731,697,22,Low,0.48,Temperate,1
+6732,697,70,Low,0.42,Tropical Deltaic,2
+6733,697,52,High,0.4,Semi-arid,9
+6734,697,50,Medium,0.67,Semi-arid,2
+6735,697,72,Medium,0.49,Tropical,1
+6736,698,70,Low,0.73,Tropical Deltaic,6
+6737,698,52,Medium,0.44,Semi-arid,8
+6738,698,50,Medium,0.52,Semi-arid,4
+6739,698,64,High,0.45,Tropical Coastal,4
+6740,698,75,Low,0.41,Tropical,1
+6741,699,35,Medium,0.45,Tropical,11
+6742,699,34,High,0.5,Tropical,1
+6743,699,75,High,0.63,Tropical,10
+6744,699,6,Low,0.9,Tropical,2
+6745,699,33,High,0.73,Tropical,11
+6746,700,68,Low,0.84,Temperate Hill,4
+6747,700,45,Low,0.6,Semi-arid,8
+6748,700,64,Medium,0.7,Tropical Coastal,7
+6749,700,18,Low,0.5,Subtropical,1
+6750,700,61,Low,0.75,Tropical,12
+6751,701,37,Low,0.76,Tropical,2
+6752,701,49,Medium,0.8,Semi-arid,9
+6753,701,72,High,0.41,Tropical,14
+6754,701,69,High,0.52,Tropical Coastal,11
+6755,701,35,High,0.49,Tropical,13
+6756,702,71,Medium,0.45,Tropical Deltaic,1
+6757,702,30,Medium,0.62,Temperate,7
+6758,702,33,Medium,0.45,Tropical,3
+6759,702,63,Low,0.82,Tropical,10
+6760,702,2,Low,0.68,Subtropical,5
+6761,703,19,Low,0.45,Tropical,4
+6762,703,69,Medium,0.8,Tropical Coastal,10
+6763,703,66,Low,0.85,Tropical,10
+6764,703,31,Medium,0.82,Cold Arid,5
+6765,703,76,Low,0.46,Semi-arid,1
+6766,704,66,Low,0.44,Tropical,5
+6767,704,59,Low,0.89,Tropical,6
+6768,704,14,Low,0.48,Tropical,9
+6769,704,21,Low,0.6,Arid,13
+6770,704,62,Medium,0.58,Tropical,5
+6771,705,52,Medium,0.55,Semi-arid,14
+6772,705,32,Medium,0.44,Semi-arid,5
+6773,705,2,Medium,0.56,Subtropical,7
+6774,705,11,Low,0.6,Tropical,2
+6775,705,24,Low,0.52,Tropical,10
+6776,706,19,High,0.77,Tropical,8
+6777,706,5,Low,0.81,Tropical,7
+6778,706,66,Low,0.8,Tropical,11
+6779,706,33,High,0.69,Tropical,5
+6780,706,58,Low,0.44,Tropical,5
+6781,707,46,Low,0.69,Tropical,15
+6782,707,23,High,0.42,Tropical,12
+6783,707,49,Low,0.62,Semi-arid,12
+6784,707,63,High,0.43,Tropical,11
+6785,707,34,Low,0.53,Tropical,10
+6786,708,10,Medium,0.51,Tropical,2
+6787,708,22,High,0.51,Temperate,15
+6788,708,17,High,0.44,Subtropical,13
+6789,708,21,Medium,0.54,Arid,6
+6790,708,23,Medium,0.53,Tropical,8
+6791,709,21,Medium,0.73,Arid,4
+6792,709,64,High,0.88,Tropical Coastal,15
+6793,709,51,High,0.71,Semi-arid,14
+6794,709,12,High,0.88,Tropical,13
+6795,709,45,High,0.48,Semi-arid,11
+6796,710,22,Low,0.65,Temperate,2
+6797,710,27,Medium,0.6,Temperate,1
+6798,710,61,High,0.74,Tropical,12
+6799,710,75,High,0.69,Tropical,12
+6800,710,6,Low,0.74,Tropical,11
+6801,711,76,Low,0.63,Semi-arid,2
+6802,711,70,Low,0.56,Tropical Deltaic,12
+6803,711,45,Low,0.74,Semi-arid,11
+6804,711,68,Low,0.61,Temperate Hill,3
+6805,711,67,Medium,0.66,Temperate Hill,13
+6806,712,35,Medium,0.56,Tropical,12
+6807,712,42,Medium,0.7,Tropical,12
+6808,712,41,Medium,0.51,Tropical,6
+6809,712,49,Medium,0.42,Semi-arid,6
+6810,712,2,Medium,0.89,Subtropical,6
+6811,713,63,Medium,0.66,Tropical,3
+6812,713,26,Medium,0.47,Sub-tropical,12
+6813,713,32,Medium,0.72,Semi-arid,2
+6814,713,48,Low,0.78,Tropical,1
+6815,713,51,Low,0.71,Semi-arid,10
+6816,714,69,Low,0.41,Tropical Coastal,11
+6817,714,27,Medium,0.85,Temperate,5
+6818,714,73,Low,0.85,Tropical,11
+6819,714,52,Low,0.82,Semi-arid,2
+6820,714,64,Low,0.86,Tropical Coastal,4
+6821,715,34,Low,0.59,Tropical,12
+6822,715,68,Low,0.73,Temperate Hill,2
+6823,715,41,High,0.66,Tropical,15
+6824,715,55,High,0.57,Tropical Coastal,9
+6825,715,39,High,0.77,Tropical Coastal,12
+6826,716,76,High,0.49,Semi-arid,3
+6827,716,22,High,0.88,Temperate,15
+6828,716,14,Medium,0.44,Tropical,15
+6829,716,68,High,0.79,Temperate Hill,3
+6830,716,8,High,0.75,Semi-arid,5
+6831,717,7,Medium,0.87,Semi-arid,13
+6832,717,30,Medium,0.88,Temperate,14
+6833,717,69,Low,0.85,Tropical Coastal,10
+6834,717,59,Medium,0.83,Tropical,7
+6835,717,10,Low,0.45,Tropical,7
+6836,718,4,Medium,0.51,Sub-tropical,14
+6837,718,27,High,0.79,Temperate,10
+6838,718,2,High,0.87,Subtropical,14
+6839,718,5,Low,0.56,Tropical,8
+6840,718,44,High,0.72,Tropical,4
+6841,719,60,High,0.85,Tropical Deltaic,2
+6842,719,50,Low,0.81,Semi-arid,9
+6843,719,13,High,0.7,Tropical,5
+6844,719,19,Medium,0.65,Tropical,2
+6845,719,49,Low,0.45,Semi-arid,11
+6846,720,60,Medium,0.58,Tropical Deltaic,1
+6847,720,74,Medium,0.79,Semi-arid,10
+6848,720,43,High,0.48,Semi-arid,9
+6849,720,75,Medium,0.66,Tropical,8
+6850,720,5,High,0.64,Tropical,6
+6851,721,76,Medium,0.41,Semi-arid,7
+6852,721,6,High,0.7,Tropical,8
+6853,721,54,High,0.45,Tropical,12
+6854,721,52,Low,0.85,Semi-arid,7
+6855,721,41,Medium,0.45,Tropical,9
+6856,722,38,Medium,0.8,Subtropical,7
+6857,722,54,High,0.63,Tropical,6
+6858,722,75,Low,0.54,Tropical,15
+6859,722,62,High,0.75,Tropical,9
+6860,722,27,Low,0.79,Temperate,10
+6861,723,37,High,0.81,Tropical,1
+6862,723,64,Medium,0.71,Tropical Coastal,11
+6863,723,18,High,0.51,Subtropical,11
+6864,723,44,Low,0.42,Tropical,1
+6865,723,40,Medium,0.63,Semi-arid,6
+6866,724,4,Low,0.79,Sub-tropical,9
+6867,724,57,Medium,0.87,Tropical,2
+6868,724,65,Low,0.44,Tropical Coastal,10
+6869,724,26,Low,0.47,Sub-tropical,12
+6870,724,71,High,0.83,Tropical Deltaic,11
+6871,725,44,Medium,0.41,Tropical,14
+6872,725,46,Medium,0.41,Tropical,9
+6873,725,68,Low,0.76,Temperate Hill,7
+6874,725,38,High,0.42,Subtropical,8
+6875,725,7,Medium,0.45,Semi-arid,14
+6876,726,72,Low,0.75,Tropical,10
+6877,726,31,High,0.67,Cold Arid,6
+6878,726,37,Medium,0.41,Tropical,4
+6879,726,61,Low,0.72,Tropical,6
+6880,726,20,High,0.85,Semi-arid,3
+6881,727,30,Medium,0.49,Temperate,2
+6882,727,39,High,0.63,Tropical Coastal,10
+6883,727,15,Low,0.45,Subtropical,2
+6884,727,1,Low,0.41,Tropical,3
+6885,727,23,Low,0.75,Tropical,13
+6886,728,35,Medium,0.8,Tropical,15
+6887,728,68,High,0.49,Temperate Hill,13
+6888,728,29,Low,0.86,Semi-arid,1
+6889,728,62,High,0.44,Tropical,13
+6890,728,17,Medium,0.54,Subtropical,15
+6891,729,66,High,0.57,Tropical,15
+6892,729,54,Medium,0.52,Tropical,5
+6893,729,3,Medium,0.63,Subtropical,14
+6894,729,48,Low,0.5,Tropical,9
+6895,729,41,High,0.77,Tropical,3
+6896,730,3,High,0.45,Subtropical,8
+6897,730,68,Low,0.55,Temperate Hill,1
+6898,730,9,Low,0.67,Temperate,11
+6899,730,45,Low,0.78,Semi-arid,9
+6900,730,25,Medium,0.6,Subtropical,15
+6901,731,71,Low,0.82,Tropical Deltaic,3
+6902,731,22,Low,0.51,Temperate,3
+6903,731,7,Medium,0.44,Semi-arid,5
+6904,731,52,High,0.49,Semi-arid,4
+6905,731,64,High,0.81,Tropical Coastal,14
+6906,732,12,Medium,0.85,Tropical,2
+6907,732,65,High,0.87,Tropical Coastal,7
+6908,732,21,Low,0.8,Arid,8
+6909,732,26,High,0.78,Sub-tropical,1
+6910,732,51,Medium,0.71,Semi-arid,7
+6911,733,70,Low,0.56,Tropical Deltaic,13
+6912,733,71,High,0.75,Tropical Deltaic,11
+6913,733,58,High,0.63,Tropical,6
+6914,733,29,High,0.62,Semi-arid,11
+6915,733,7,High,0.46,Semi-arid,12
+6916,734,37,Low,0.41,Tropical,8
+6917,734,28,High,0.42,Tropical,10
+6918,734,70,Low,0.43,Tropical Deltaic,2
+6919,734,3,Medium,0.89,Subtropical,13
+6920,734,38,Low,0.53,Subtropical,13
+6921,735,62,Medium,0.45,Tropical,10
+6922,735,53,Medium,0.68,Tropical Coastal,1
+6923,735,64,High,0.76,Tropical Coastal,15
+6924,735,39,Low,0.59,Tropical Coastal,8
+6925,735,24,Low,0.81,Tropical,9
+6926,736,59,High,0.62,Tropical,1
+6927,736,64,High,0.56,Tropical Coastal,1
+6928,736,27,High,0.51,Temperate,10
+6929,736,52,High,0.68,Semi-arid,1
+6930,736,48,High,0.85,Tropical,14
+6931,737,69,Low,0.65,Tropical Coastal,12
+6932,737,64,Medium,0.66,Tropical Coastal,13
+6933,737,24,Medium,0.87,Tropical,10
+6934,737,53,Low,0.63,Tropical Coastal,6
+6935,737,62,Low,0.64,Tropical,4
+6936,738,55,Low,0.54,Tropical Coastal,10
+6937,738,66,High,0.73,Tropical,2
+6938,738,33,High,0.55,Tropical,12
+6939,738,7,High,0.83,Semi-arid,13
+6940,738,32,High,0.79,Semi-arid,11
+6941,739,23,Medium,0.83,Tropical,4
+6942,739,50,Medium,0.67,Semi-arid,8
+6943,739,29,High,0.49,Semi-arid,1
+6944,739,11,High,0.47,Tropical,12
+6945,739,57,High,0.49,Tropical,2
+6946,740,4,Medium,0.54,Sub-tropical,5
+6947,740,52,High,0.72,Semi-arid,11
+6948,740,40,High,0.6,Semi-arid,14
+6949,740,37,Medium,0.75,Tropical,12
+6950,740,62,High,0.65,Tropical,4
+6951,741,52,Low,0.49,Semi-arid,11
+6952,741,38,High,0.65,Subtropical,11
+6953,741,31,High,0.79,Cold Arid,13
+6954,741,63,Low,0.57,Tropical,10
+6955,741,35,Low,0.58,Tropical,13
+6956,742,74,Medium,0.49,Semi-arid,7
+6957,742,64,Low,0.43,Tropical Coastal,9
+6958,742,12,Medium,0.44,Tropical,9
+6959,742,66,Medium,0.57,Tropical,10
+6960,742,25,High,0.53,Subtropical,10
+6961,743,67,Low,0.66,Temperate Hill,7
+6962,743,14,Medium,0.42,Tropical,11
+6963,743,74,Low,0.85,Semi-arid,13
+6964,743,62,Low,0.59,Tropical,10
+6965,743,50,Low,0.87,Semi-arid,1
+6966,744,11,Low,0.71,Tropical,7
+6967,744,9,High,0.72,Temperate,9
+6968,744,43,High,0.62,Semi-arid,6
+6969,744,3,Low,0.78,Subtropical,4
+6970,744,71,High,0.89,Tropical Deltaic,10
+6971,745,40,Low,0.4,Semi-arid,4
+6972,745,55,High,0.56,Tropical Coastal,6
+6973,745,50,High,0.78,Semi-arid,1
+6974,745,31,High,0.57,Cold Arid,4
+6975,745,43,Medium,0.89,Semi-arid,10
+6976,746,64,Medium,0.61,Tropical Coastal,1
+6977,746,4,Low,0.74,Sub-tropical,12
+6978,746,53,Low,0.76,Tropical Coastal,1
+6979,746,56,Medium,0.89,Tropical,7
+6980,746,68,Medium,0.62,Temperate Hill,9
+6981,747,10,High,0.76,Tropical,10
+6982,747,4,Medium,0.61,Sub-tropical,2
+6983,747,33,Medium,0.71,Tropical,1
+6984,747,32,High,0.53,Semi-arid,8
+6985,747,70,High,0.75,Tropical Deltaic,9
+6986,748,20,High,0.89,Semi-arid,2
+6987,748,69,High,0.41,Tropical Coastal,2
+6988,748,62,Medium,0.62,Tropical,3
+6989,748,56,Medium,0.49,Tropical,11
+6990,748,26,Medium,0.71,Sub-tropical,3
+6991,749,10,High,0.73,Tropical,14
+6992,749,42,High,0.49,Tropical,8
+6993,749,50,High,0.82,Semi-arid,8
+6994,749,43,Low,0.68,Semi-arid,4
+6995,749,8,Medium,0.59,Semi-arid,1
+6996,750,69,Medium,0.58,Tropical Coastal,3
+6997,750,50,Medium,0.84,Semi-arid,5
+6998,750,45,Low,0.86,Semi-arid,13
+6999,750,37,Low,0.6,Tropical,11
+7000,750,71,Low,0.53,Tropical Deltaic,10
+7001,751,66,Low,0.43,Tropical,5
+7002,751,2,Low,0.67,Subtropical,6
+7003,751,9,Low,0.81,Temperate,9
+7004,751,3,Medium,0.65,Subtropical,11
+7005,751,8,Medium,0.63,Semi-arid,12
+7006,752,11,Medium,0.65,Tropical,11
+7007,752,6,Medium,0.42,Tropical,8
+7008,752,7,Low,0.51,Semi-arid,9
+7009,752,36,Medium,0.85,Tropical,13
+7010,752,14,Low,0.73,Tropical,11
+7011,753,34,Low,0.51,Tropical,5
+7012,753,73,Low,0.69,Tropical,10
+7013,753,7,Low,0.8,Semi-arid,15
+7014,753,33,High,0.84,Tropical,9
+7015,753,14,High,0.61,Tropical,2
+7016,754,12,Low,0.7,Tropical,15
+7017,754,16,Low,0.48,Subtropical,4
+7018,754,9,Medium,0.42,Temperate,1
+7019,754,49,Medium,0.51,Semi-arid,1
+7020,754,19,High,0.62,Tropical,14
+7021,755,55,Low,0.46,Tropical Coastal,12
+7022,755,46,Medium,0.76,Tropical,6
+7023,755,7,Medium,0.56,Semi-arid,3
+7024,755,18,High,0.51,Subtropical,6
+7025,755,26,High,0.88,Sub-tropical,4
+7026,756,61,High,0.41,Tropical,8
+7027,756,30,High,0.77,Temperate,10
+7028,756,13,High,0.64,Tropical,8
+7029,756,39,Low,0.62,Tropical Coastal,13
+7030,756,53,Low,0.75,Tropical Coastal,11
+7031,757,76,High,0.82,Semi-arid,11
+7032,757,59,Medium,0.4,Tropical,6
+7033,757,15,Low,0.62,Subtropical,14
+7034,757,46,Low,0.71,Tropical,7
+7035,757,38,Medium,0.63,Subtropical,15
+7036,758,76,Medium,0.57,Semi-arid,2
+7037,758,31,High,0.59,Cold Arid,10
+7038,758,47,Low,0.89,Tropical Deltaic,9
+7039,758,63,High,0.46,Tropical,5
+7040,758,18,Medium,0.56,Subtropical,12
+7041,759,27,Low,0.44,Temperate,15
+7042,759,13,High,0.76,Tropical,4
+7043,759,10,Medium,0.62,Tropical,2
+7044,759,51,Low,0.83,Semi-arid,12
+7045,759,8,High,0.79,Semi-arid,6
+7046,760,32,High,0.52,Semi-arid,14
+7047,760,25,High,0.6,Subtropical,8
+7048,760,7,Medium,0.46,Semi-arid,11
+7049,760,61,Low,0.64,Tropical,15
+7050,760,41,Medium,0.41,Tropical,6
+7051,761,38,High,0.58,Subtropical,4
+7052,761,26,Low,0.85,Sub-tropical,13
+7053,761,43,Low,0.73,Semi-arid,11
+7054,761,42,High,0.49,Tropical,2
+7055,761,72,Medium,0.45,Tropical,1
+7056,762,7,Medium,0.81,Semi-arid,15
+7057,762,50,High,0.62,Semi-arid,12
+7058,762,76,Medium,0.69,Semi-arid,5
+7059,762,14,Low,0.59,Tropical,7
+7060,762,58,Low,0.86,Tropical,14
+7061,763,55,Medium,0.73,Tropical Coastal,12
+7062,763,74,Medium,0.47,Semi-arid,4
+7063,763,61,Medium,0.85,Tropical,14
+7064,763,1,Medium,0.5,Tropical,3
+7065,763,52,High,0.48,Semi-arid,5
+7066,764,23,Medium,0.72,Tropical,7
+7067,764,54,Low,0.71,Tropical,14
+7068,764,61,Low,0.83,Tropical,8
+7069,764,60,Medium,0.75,Tropical Deltaic,4
+7070,764,58,High,0.58,Tropical,14
+7071,765,66,Medium,0.75,Tropical,5
+7072,765,3,Medium,0.79,Subtropical,11
+7073,765,58,Low,0.69,Tropical,6
+7074,765,76,High,0.75,Semi-arid,10
+7075,765,53,Medium,0.41,Tropical Coastal,5
+7076,766,11,Low,0.72,Tropical,8
+7077,766,13,Low,0.83,Tropical,13
+7078,766,42,Medium,0.51,Tropical,9
+7079,766,41,Low,0.72,Tropical,10
+7080,766,33,High,0.41,Tropical,6
+7081,767,57,High,0.75,Tropical,3
+7082,767,33,High,0.59,Tropical,13
+7083,767,35,Low,0.77,Tropical,1
+7084,767,53,Medium,0.53,Tropical Coastal,8
+7085,767,30,Low,0.89,Temperate,5
+7086,768,64,Low,0.7,Tropical Coastal,11
+7087,768,57,Low,0.82,Tropical,2
+7088,768,18,Medium,0.7,Subtropical,15
+7089,768,14,High,0.55,Tropical,3
+7090,768,9,Medium,0.5,Temperate,13
+7091,769,6,Low,0.47,Tropical,1
+7092,769,73,High,0.77,Tropical,14
+7093,769,19,Medium,0.53,Tropical,9
+7094,769,66,High,0.58,Tropical,12
+7095,769,28,Medium,0.67,Tropical,6
+7096,770,37,Medium,0.78,Tropical,8
+7097,770,45,Medium,0.55,Semi-arid,10
+7098,770,76,Medium,0.45,Semi-arid,4
+7099,770,75,High,0.87,Tropical,12
+7100,770,16,Low,0.58,Subtropical,15
+7101,771,66,Medium,0.65,Tropical,11
+7102,771,17,Low,0.5,Subtropical,6
+7103,771,70,Low,0.65,Tropical Deltaic,1
+7104,771,31,Medium,0.57,Cold Arid,9
+7105,771,16,High,0.58,Subtropical,1
+7106,772,52,High,0.86,Semi-arid,6
+7107,772,6,High,0.43,Tropical,14
+7108,772,40,High,0.78,Semi-arid,9
+7109,772,43,Low,0.63,Semi-arid,1
+7110,772,34,High,0.73,Tropical,1
+7111,773,47,Low,0.88,Tropical Deltaic,8
+7112,773,67,High,0.71,Temperate Hill,1
+7113,773,66,Low,0.74,Tropical,15
+7114,773,73,High,0.69,Tropical,5
+7115,773,26,Low,0.79,Sub-tropical,3
+7116,774,35,Medium,0.52,Tropical,11
+7117,774,65,Low,0.62,Tropical Coastal,14
+7118,774,42,Medium,0.86,Tropical,12
+7119,774,20,High,0.42,Semi-arid,1
+7120,774,16,Medium,0.69,Subtropical,1
+7121,775,15,Low,0.72,Subtropical,9
+7122,775,62,Low,0.52,Tropical,6
+7123,775,66,Medium,0.49,Tropical,10
+7124,775,47,Medium,0.43,Tropical Deltaic,3
+7125,775,9,Medium,0.43,Temperate,6
+7126,776,62,High,0.56,Tropical,4
+7127,776,61,Low,0.5,Tropical,4
+7128,776,1,Low,0.73,Tropical,12
+7129,776,12,Medium,0.51,Tropical,7
+7130,776,49,Low,0.57,Semi-arid,6
+7131,777,5,Low,0.46,Tropical,13
+7132,777,2,Low,0.8,Subtropical,5
+7133,777,24,Medium,0.77,Tropical,15
+7134,777,61,High,0.5,Tropical,8
+7135,777,16,High,0.47,Subtropical,8
+7136,778,68,High,0.61,Temperate Hill,11
+7137,778,14,High,0.46,Tropical,14
+7138,778,37,High,0.61,Tropical,3
+7139,778,3,Low,0.72,Subtropical,10
+7140,778,23,High,0.71,Tropical,2
+7141,779,69,Medium,0.43,Tropical Coastal,1
+7142,779,72,High,0.71,Tropical,14
+7143,779,36,Low,0.74,Tropical,6
+7144,779,63,Low,0.47,Tropical,5
+7145,779,12,High,0.47,Tropical,12
+7146,780,43,Low,0.69,Semi-arid,1
+7147,780,5,Low,0.42,Tropical,3
+7148,780,10,Low,0.56,Tropical,8
+7149,780,44,Low,0.81,Tropical,2
+7150,780,76,Medium,0.8,Semi-arid,13
+7151,781,46,Medium,0.69,Tropical,1
+7152,781,66,Low,0.75,Tropical,7
+7153,781,15,Medium,0.45,Subtropical,8
+7154,781,75,Medium,0.45,Tropical,12
+7155,781,21,Medium,0.64,Arid,2
+7156,782,29,High,0.48,Semi-arid,10
+7157,782,75,Low,0.52,Tropical,10
+7158,782,32,Medium,0.69,Semi-arid,1
+7159,782,12,High,0.52,Tropical,13
+7160,782,52,Medium,0.53,Semi-arid,12
+7161,783,49,High,0.87,Semi-arid,13
+7162,783,48,Low,0.45,Tropical,11
+7163,783,3,Low,0.73,Subtropical,12
+7164,783,21,Medium,0.61,Arid,7
+7165,783,50,Low,0.53,Semi-arid,14
+7166,784,12,Medium,0.43,Tropical,13
+7167,784,39,Medium,0.41,Tropical Coastal,11
+7168,784,62,Low,0.79,Tropical,2
+7169,784,19,Medium,0.7,Tropical,4
+7170,784,31,Medium,0.47,Cold Arid,11
+7171,785,61,Low,0.63,Tropical,7
+7172,785,24,Medium,0.87,Tropical,2
+7173,785,20,High,0.57,Semi-arid,11
+7174,785,47,High,0.69,Tropical Deltaic,11
+7175,785,48,Low,0.89,Tropical,12
+7176,786,42,Medium,0.79,Tropical,8
+7177,786,33,Low,0.46,Tropical,1
+7178,786,15,High,0.49,Subtropical,2
+7179,786,47,Low,0.57,Tropical Deltaic,1
+7180,786,35,Low,0.45,Tropical,4
+7181,787,12,Low,0.53,Tropical,1
+7182,787,34,Low,0.41,Tropical,14
+7183,787,40,Medium,0.73,Semi-arid,13
+7184,787,38,High,0.88,Subtropical,6
+7185,787,64,High,0.43,Tropical Coastal,2
+7186,788,62,Medium,0.48,Tropical,6
+7187,788,23,High,0.67,Tropical,15
+7188,788,47,Medium,0.6,Tropical Deltaic,6
+7189,788,8,Medium,0.43,Semi-arid,6
+7190,788,55,Low,0.45,Tropical Coastal,10
+7191,789,28,High,0.53,Tropical,8
+7192,789,16,Medium,0.76,Subtropical,1
+7193,789,8,Medium,0.52,Semi-arid,14
+7194,789,48,High,0.57,Tropical,2
+7195,789,35,High,0.66,Tropical,6
+7196,790,46,High,0.66,Tropical,9
+7197,790,2,Medium,0.56,Subtropical,15
+7198,790,73,Medium,0.49,Tropical,3
+7199,790,54,Low,0.89,Tropical,3
+7200,790,4,Medium,0.44,Sub-tropical,2
+7201,791,11,High,0.62,Tropical,2
+7202,791,38,Medium,0.89,Subtropical,8
+7203,791,31,Medium,0.57,Cold Arid,13
+7204,791,59,Medium,0.88,Tropical,11
+7205,791,66,Medium,0.74,Tropical,7
+7206,792,63,Medium,0.83,Tropical,5
+7207,792,51,Low,0.49,Semi-arid,5
+7208,792,4,High,0.53,Sub-tropical,15
+7209,792,18,Low,0.78,Subtropical,3
+7210,792,11,Low,0.45,Tropical,5
+7211,793,12,Low,0.56,Tropical,3
+7212,793,11,Medium,0.64,Tropical,11
+7213,793,31,Low,0.67,Cold Arid,3
+7214,793,60,Low,0.72,Tropical Deltaic,4
+7215,793,26,High,0.78,Sub-tropical,4
+7216,794,22,Low,0.44,Temperate,14
+7217,794,42,Medium,0.71,Tropical,1
+7218,794,61,Medium,0.56,Tropical,2
+7219,794,44,Low,0.78,Tropical,2
+7220,794,51,Low,0.64,Semi-arid,10
+7221,795,33,Medium,0.51,Tropical,11
+7222,795,34,Medium,0.5,Tropical,3
+7223,795,30,High,0.84,Temperate,7
+7224,795,22,Low,0.57,Temperate,12
+7225,795,56,High,0.53,Tropical,11
+7226,796,2,Medium,0.72,Subtropical,3
+7227,796,27,Medium,0.83,Temperate,10
+7228,796,45,High,0.48,Semi-arid,15
+7229,796,52,Low,0.88,Semi-arid,5
+7230,796,38,Low,0.67,Subtropical,14
+7231,797,43,Low,0.78,Semi-arid,9
+7232,797,54,Low,0.69,Tropical,9
+7233,797,47,Low,0.56,Tropical Deltaic,5
+7234,797,73,Low,0.81,Tropical,4
+7235,797,72,Low,0.55,Tropical,11
+7236,798,20,High,0.64,Semi-arid,13
+7237,798,24,Medium,0.75,Tropical,12
+7238,798,74,High,0.57,Semi-arid,14
+7239,798,58,High,0.8,Tropical,2
+7240,798,9,Low,0.78,Temperate,5
+7241,799,8,Low,0.51,Semi-arid,6
+7242,799,4,High,0.77,Sub-tropical,15
+7243,799,63,Low,0.7,Tropical,8
+7244,799,50,Medium,0.51,Semi-arid,8
+7245,799,75,Medium,0.43,Tropical,1
+7246,800,10,High,0.89,Tropical,5
+7247,800,23,Medium,0.78,Tropical,15
+7248,800,20,High,0.63,Semi-arid,12
+7249,800,60,High,0.79,Tropical Deltaic,1
+7250,800,26,Low,0.89,Sub-tropical,4
+7251,801,7,High,0.47,Semi-arid,7
+7252,801,1,Low,0.85,Tropical,4
+7253,801,17,Low,0.55,Subtropical,13
+7254,801,2,Medium,0.53,Subtropical,11
+7255,801,66,Low,0.48,Tropical,14
+7256,802,9,High,0.86,Temperate,15
+7257,802,58,Low,0.65,Tropical,6
+7258,802,3,Low,0.87,Subtropical,2
+7259,802,44,Medium,0.5,Tropical,15
+7260,802,48,High,0.56,Tropical,6
+7261,803,18,Low,0.6,Subtropical,13
+7262,803,69,High,0.81,Tropical Coastal,15
+7263,803,21,Medium,0.72,Arid,11
+7264,803,39,Medium,0.7,Tropical Coastal,7
+7265,803,59,Low,0.86,Tropical,2
+7266,804,13,High,0.4,Tropical,2
+7267,804,51,High,0.88,Semi-arid,11
+7268,804,14,High,0.5,Tropical,8
+7269,804,47,Medium,0.86,Tropical Deltaic,11
+7270,804,67,Low,0.8,Temperate Hill,6
+7271,805,56,Medium,0.5,Tropical,8
+7272,805,62,Low,0.58,Tropical,3
+7273,805,2,Medium,0.78,Subtropical,1
+7274,805,17,High,0.74,Subtropical,10
+7275,805,55,Medium,0.75,Tropical Coastal,15
+7276,806,39,High,0.46,Tropical Coastal,8
+7277,806,30,Medium,0.47,Temperate,14
+7278,806,6,Low,0.69,Tropical,9
+7279,806,56,Medium,0.86,Tropical,8
+7280,806,1,Medium,0.43,Tropical,4
+7281,807,38,Low,0.88,Subtropical,1
+7282,807,5,Medium,0.49,Tropical,6
+7283,807,36,High,0.64,Tropical,3
+7284,807,18,High,0.49,Subtropical,4
+7285,807,69,Medium,0.62,Tropical Coastal,14
+7286,808,45,Low,0.73,Semi-arid,3
+7287,808,74,Low,0.82,Semi-arid,12
+7288,808,58,High,0.83,Tropical,14
+7289,808,27,High,0.58,Temperate,14
+7290,808,75,Low,0.7,Tropical,4
+7291,809,29,High,0.64,Semi-arid,1
+7292,809,4,Low,0.42,Sub-tropical,12
+7293,809,56,Low,0.88,Tropical,1
+7294,809,21,Medium,0.75,Arid,6
+7295,809,45,Medium,0.77,Semi-arid,13
+7296,810,4,Low,0.53,Sub-tropical,12
+7297,810,60,Medium,0.81,Tropical Deltaic,5
+7298,810,22,Low,0.7,Temperate,1
+7299,810,47,Low,0.51,Tropical Deltaic,1
+7300,810,71,Low,0.8,Tropical Deltaic,13
+7301,811,19,Low,0.65,Tropical,7
+7302,811,17,High,0.7,Subtropical,5
+7303,811,75,Medium,0.81,Tropical,15
+7304,811,64,High,0.82,Tropical Coastal,11
+7305,811,12,Low,0.87,Tropical,7
+7306,812,33,Low,0.56,Tropical,4
+7307,812,29,High,0.41,Semi-arid,9
+7308,812,71,Low,0.61,Tropical Deltaic,6
+7309,812,48,Medium,0.52,Tropical,15
+7310,812,76,High,0.45,Semi-arid,5
+7311,813,23,High,0.41,Tropical,2
+7312,813,56,High,0.79,Tropical,14
+7313,813,41,High,0.69,Tropical,7
+7314,813,25,Medium,0.55,Subtropical,1
+7315,813,55,Low,0.54,Tropical Coastal,15
+7316,814,9,Low,0.81,Temperate,3
+7317,814,57,Low,0.86,Tropical,5
+7318,814,60,Low,0.73,Tropical Deltaic,14
+7319,814,14,Medium,0.66,Tropical,15
+7320,814,72,Low,0.72,Tropical,6
+7321,815,34,Medium,0.79,Tropical,7
+7322,815,30,High,0.63,Temperate,9
+7323,815,49,Low,0.49,Semi-arid,4
+7324,815,55,High,0.55,Tropical Coastal,8
+7325,815,5,Low,0.7,Tropical,11
+7326,816,42,High,0.73,Tropical,8
+7327,816,44,Medium,0.51,Tropical,8
+7328,816,7,Low,0.41,Semi-arid,8
+7329,816,60,Medium,0.45,Tropical Deltaic,5
+7330,816,67,High,0.61,Temperate Hill,12
+7331,817,42,High,0.86,Tropical,14
+7332,817,2,Low,0.66,Subtropical,15
+7333,817,10,High,0.71,Tropical,13
+7334,817,41,Medium,0.75,Tropical,11
+7335,817,1,High,0.59,Tropical,1
+7336,818,68,High,0.45,Temperate Hill,15
+7337,818,59,Medium,0.45,Tropical,14
+7338,818,47,Low,0.6,Tropical Deltaic,8
+7339,818,70,Medium,0.56,Tropical Deltaic,5
+7340,818,11,Medium,0.61,Tropical,4
+7341,819,4,Medium,0.45,Sub-tropical,5
+7342,819,20,Medium,0.89,Semi-arid,13
+7343,819,34,High,0.58,Tropical,7
+7344,819,45,Medium,0.51,Semi-arid,9
+7345,819,69,Low,0.78,Tropical Coastal,9
+7346,820,74,Low,0.74,Semi-arid,13
+7347,820,14,Low,0.54,Tropical,2
+7348,820,70,Low,0.86,Tropical Deltaic,15
+7349,820,61,Medium,0.68,Tropical,11
+7350,820,16,Low,0.81,Subtropical,4
+7351,821,60,Medium,0.58,Tropical Deltaic,1
+7352,821,59,Low,0.69,Tropical,4
+7353,821,50,Medium,0.74,Semi-arid,15
+7354,821,67,Medium,0.55,Temperate Hill,7
+7355,821,12,High,0.75,Tropical,7
+7356,822,34,Low,0.46,Tropical,12
+7357,822,22,Low,0.59,Temperate,10
+7358,822,17,Medium,0.69,Subtropical,9
+7359,822,72,Low,0.49,Tropical,4
+7360,822,68,High,0.8,Temperate Hill,6
+7361,823,4,Low,0.77,Sub-tropical,1
+7362,823,14,Medium,0.69,Tropical,8
+7363,823,22,Low,0.88,Temperate,4
+7364,823,59,Medium,0.41,Tropical,3
+7365,823,41,Low,0.66,Tropical,1
+7366,824,63,Medium,0.46,Tropical,11
+7367,824,74,Low,0.83,Semi-arid,4
+7368,824,7,Medium,0.89,Semi-arid,15
+7369,824,53,High,0.75,Tropical Coastal,9
+7370,824,8,Low,0.57,Semi-arid,15
+7371,825,16,Medium,0.66,Subtropical,14
+7372,825,39,Medium,0.47,Tropical Coastal,14
+7373,825,74,Medium,0.55,Semi-arid,13
+7374,825,14,Low,0.44,Tropical,5
+7375,825,22,High,0.55,Temperate,11
+7376,826,38,High,0.72,Subtropical,3
+7377,826,28,High,0.9,Tropical,10
+7378,826,57,Low,0.88,Tropical,10
+7379,826,36,Low,0.65,Tropical,8
+7380,826,23,High,0.4,Tropical,15
+7381,827,74,High,0.85,Semi-arid,12
+7382,827,40,Low,0.6,Semi-arid,9
+7383,827,68,High,0.65,Temperate Hill,15
+7384,827,30,Medium,0.58,Temperate,1
+7385,827,73,Medium,0.9,Tropical,4
+7386,828,33,High,0.53,Tropical,15
+7387,828,51,Low,0.5,Semi-arid,8
+7388,828,45,Low,0.78,Semi-arid,2
+7389,828,13,High,0.51,Tropical,3
+7390,828,71,Low,0.75,Tropical Deltaic,11
+7391,829,36,High,0.41,Tropical,8
+7392,829,26,High,0.66,Sub-tropical,1
+7393,829,7,High,0.53,Semi-arid,3
+7394,829,76,High,0.72,Semi-arid,8
+7395,829,53,High,0.78,Tropical Coastal,6
+7396,830,26,Medium,0.63,Sub-tropical,1
+7397,830,75,High,0.51,Tropical,15
+7398,830,30,Medium,0.43,Temperate,11
+7399,830,51,Low,0.51,Semi-arid,4
+7400,830,45,High,0.85,Semi-arid,14
+7401,831,44,Medium,0.64,Tropical,10
+7402,831,68,High,0.44,Temperate Hill,3
+7403,831,47,High,0.71,Tropical Deltaic,9
+7404,831,5,Medium,0.77,Tropical,2
+7405,831,7,Medium,0.68,Semi-arid,13
+7406,832,47,Medium,0.83,Tropical Deltaic,13
+7407,832,31,Low,0.55,Cold Arid,13
+7408,832,69,High,0.41,Tropical Coastal,15
+7409,832,51,High,0.7,Semi-arid,7
+7410,832,46,Low,0.6,Tropical,5
+7411,833,56,Low,0.7,Tropical,15
+7412,833,57,High,0.52,Tropical,9
+7413,833,59,High,0.78,Tropical,1
+7414,833,47,Medium,0.54,Tropical Deltaic,15
+7415,833,11,Medium,0.58,Tropical,10
+7416,834,37,High,0.84,Tropical,10
+7417,834,15,Low,0.57,Subtropical,6
+7418,834,75,Medium,0.75,Tropical,10
+7419,834,8,Low,0.41,Semi-arid,9
+7420,834,58,High,0.54,Tropical,2
+7421,835,28,High,0.81,Tropical,9
+7422,835,9,Medium,0.73,Temperate,13
+7423,835,32,High,0.81,Semi-arid,12
+7424,835,47,Medium,0.43,Tropical Deltaic,5
+7425,835,58,High,0.77,Tropical,5
+7426,836,44,High,0.72,Tropical,9
+7427,836,38,Medium,0.64,Subtropical,1
+7428,836,14,Medium,0.53,Tropical,7
+7429,836,65,Medium,0.51,Tropical Coastal,11
+7430,836,56,Medium,0.79,Tropical,10
+7431,837,14,Low,0.87,Tropical,2
+7432,837,64,Medium,0.66,Tropical Coastal,1
+7433,837,45,Medium,0.68,Semi-arid,3
+7434,837,49,Low,0.64,Semi-arid,11
+7435,837,3,Low,0.88,Subtropical,12
+7436,838,2,Low,0.63,Subtropical,9
+7437,838,72,High,0.87,Tropical,9
+7438,838,75,High,0.59,Tropical,4
+7439,838,49,Medium,0.72,Semi-arid,13
+7440,838,20,High,0.89,Semi-arid,3
+7441,839,45,High,0.67,Semi-arid,14
+7442,839,34,High,0.84,Tropical,13
+7443,839,44,Low,0.67,Tropical,3
+7444,839,54,Low,0.75,Tropical,6
+7445,839,35,High,0.83,Tropical,13
+7446,840,41,Low,0.43,Tropical,1
+7447,840,56,Low,0.41,Tropical,15
+7448,840,45,High,0.71,Semi-arid,5
+7449,840,62,Low,0.44,Tropical,13
+7450,840,54,High,0.52,Tropical,1
+7451,841,51,Low,0.72,Semi-arid,1
+7452,841,11,Medium,0.86,Tropical,3
+7453,841,24,Medium,0.65,Tropical,8
+7454,841,50,Low,0.71,Semi-arid,9
+7455,841,64,Medium,0.67,Tropical Coastal,12
+7456,842,65,Low,0.45,Tropical Coastal,11
+7457,842,59,Low,0.49,Tropical,13
+7458,842,51,Low,0.59,Semi-arid,11
+7459,842,44,High,0.79,Tropical,10
+7460,842,64,High,0.85,Tropical Coastal,14
+7461,843,40,Low,0.41,Semi-arid,9
+7462,843,27,Medium,0.8,Temperate,15
+7463,843,65,Medium,0.49,Tropical Coastal,11
+7464,843,44,Low,0.52,Tropical,2
+7465,843,58,Low,0.73,Tropical,2
+7466,844,14,Medium,0.52,Tropical,15
+7467,844,19,High,0.46,Tropical,9
+7468,844,51,High,0.42,Semi-arid,7
+7469,844,46,High,0.56,Tropical,11
+7470,844,55,High,0.68,Tropical Coastal,15
+7471,845,20,Medium,0.44,Semi-arid,6
+7472,845,55,High,0.69,Tropical Coastal,4
+7473,845,3,Medium,0.71,Subtropical,1
+7474,845,62,Low,0.78,Tropical,7
+7475,845,9,Medium,0.86,Temperate,7
+7476,846,49,Medium,0.44,Semi-arid,5
+7477,846,58,High,0.68,Tropical,8
+7478,846,35,High,0.82,Tropical,8
+7479,846,17,Low,0.82,Subtropical,14
+7480,846,10,High,0.67,Tropical,10
+7481,847,39,Medium,0.57,Tropical Coastal,5
+7482,847,33,High,0.82,Tropical,8
+7483,847,13,Low,0.76,Tropical,12
+7484,847,69,High,0.85,Tropical Coastal,8
+7485,847,57,High,0.47,Tropical,7
+7486,848,33,Medium,0.89,Tropical,12
+7487,848,16,Low,0.5,Subtropical,14
+7488,848,12,High,0.46,Tropical,3
+7489,848,57,Medium,0.73,Tropical,4
+7490,848,48,Medium,0.83,Tropical,4
+7491,849,5,High,0.49,Tropical,1
+7492,849,53,High,0.65,Tropical Coastal,7
+7493,849,50,High,0.67,Semi-arid,3
+7494,849,68,Medium,0.56,Temperate Hill,13
+7495,849,58,Medium,0.78,Tropical,4
+7496,850,26,High,0.61,Sub-tropical,14
+7497,850,38,Medium,0.45,Subtropical,8
+7498,850,44,Medium,0.74,Tropical,4
+7499,850,2,High,0.57,Subtropical,5
+7500,850,63,Medium,0.44,Tropical,9
+7501,851,28,High,0.43,Tropical,14
+7502,851,34,Medium,0.86,Tropical,3
+7503,851,3,High,0.57,Subtropical,14
+7504,851,69,Low,0.76,Tropical Coastal,12
+7505,851,62,Medium,0.51,Tropical,14
+7506,852,48,Medium,0.44,Tropical,3
+7507,852,40,Low,0.55,Semi-arid,2
+7508,852,49,Low,0.52,Semi-arid,5
+7509,852,58,Medium,0.72,Tropical,9
+7510,852,16,High,0.47,Subtropical,10
+7511,853,42,Low,0.49,Tropical,12
+7512,853,53,Medium,0.45,Tropical Coastal,9
+7513,853,27,High,0.41,Temperate,13
+7514,853,9,Medium,0.53,Temperate,1
+7515,853,67,Medium,0.41,Temperate Hill,5
+7516,854,6,High,0.87,Tropical,13
+7517,854,66,High,0.83,Tropical,5
+7518,854,58,High,0.55,Tropical,14
+7519,854,25,Low,0.47,Subtropical,14
+7520,854,10,Low,0.71,Tropical,9
+7521,855,16,Medium,0.85,Subtropical,5
+7522,855,54,High,0.69,Tropical,9
+7523,855,51,Low,0.65,Semi-arid,4
+7524,855,48,Low,0.5,Tropical,11
+7525,855,2,Low,0.65,Subtropical,7
+7526,856,63,Medium,0.53,Tropical,13
+7527,856,16,Low,0.51,Subtropical,13
+7528,856,64,High,0.47,Tropical Coastal,15
+7529,856,24,High,0.72,Tropical,9
+7530,856,34,Medium,0.66,Tropical,5
+7531,857,6,Medium,0.44,Tropical,3
+7532,857,12,High,0.51,Tropical,4
+7533,857,72,High,0.9,Tropical,1
+7534,857,28,High,0.83,Tropical,13
+7535,857,65,Medium,0.49,Tropical Coastal,13
+7536,858,63,Medium,0.68,Tropical,9
+7537,858,15,Low,0.66,Subtropical,7
+7538,858,4,Medium,0.88,Sub-tropical,15
+7539,858,3,Medium,0.81,Subtropical,10
+7540,858,49,Medium,0.74,Semi-arid,5
+7541,859,38,Low,0.4,Subtropical,14
+7542,859,61,Medium,0.62,Tropical,10
+7543,859,57,High,0.4,Tropical,15
+7544,859,34,High,0.5,Tropical,10
+7545,859,74,High,0.63,Semi-arid,6
+7546,860,19,Low,0.68,Tropical,11
+7547,860,68,Low,0.56,Temperate Hill,6
+7548,860,26,High,0.74,Sub-tropical,11
+7549,860,61,Low,0.69,Tropical,2
+7550,860,65,High,0.54,Tropical Coastal,1
+7551,861,34,Low,0.74,Tropical,1
+7552,861,36,Medium,0.54,Tropical,3
+7553,861,5,Medium,0.79,Tropical,1
+7554,861,70,Medium,0.61,Tropical Deltaic,2
+7555,861,45,High,0.84,Semi-arid,12
+7556,862,50,High,0.51,Semi-arid,2
+7557,862,9,Medium,0.83,Temperate,2
+7558,862,56,Medium,0.81,Tropical,15
+7559,862,25,Low,0.67,Subtropical,9
+7560,862,21,High,0.85,Arid,9
+7561,863,8,Medium,0.8,Semi-arid,4
+7562,863,15,High,0.74,Subtropical,10
+7563,863,20,Low,0.52,Semi-arid,5
+7564,863,34,High,0.84,Tropical,9
+7565,863,58,Low,0.77,Tropical,1
+7566,864,29,Low,0.68,Semi-arid,7
+7567,864,16,High,0.65,Subtropical,5
+7568,864,20,Medium,0.73,Semi-arid,6
+7569,864,37,Medium,0.51,Tropical,6
+7570,864,23,Low,0.59,Tropical,13
+7571,865,50,Low,0.86,Semi-arid,2
+7572,865,12,Low,0.82,Tropical,13
+7573,865,75,Low,0.57,Tropical,4
+7574,865,4,Low,0.47,Sub-tropical,4
+7575,865,6,Low,0.8,Tropical,10
+7576,866,34,Low,0.65,Tropical,9
+7577,866,73,Medium,0.66,Tropical,1
+7578,866,47,Low,0.81,Tropical Deltaic,2
+7579,866,21,High,0.54,Arid,10
+7580,866,44,High,0.7,Tropical,7
+7581,867,42,Low,0.45,Tropical,2
+7582,867,40,Low,0.58,Semi-arid,7
+7583,867,7,High,0.67,Semi-arid,12
+7584,867,28,Low,0.42,Tropical,9
+7585,867,64,Low,0.69,Tropical Coastal,9
+7586,868,41,Low,0.76,Tropical,5
+7587,868,35,Low,0.58,Tropical,3
+7588,868,21,Medium,0.86,Arid,2
+7589,868,47,High,0.72,Tropical Deltaic,13
+7590,868,27,Medium,0.64,Temperate,14
+7591,869,37,High,0.46,Tropical,1
+7592,869,19,Medium,0.67,Tropical,15
+7593,869,54,Medium,0.47,Tropical,14
+7594,869,73,Medium,0.85,Tropical,6
+7595,869,38,Low,0.9,Subtropical,7
+7596,870,51,High,0.82,Semi-arid,11
+7597,870,62,Medium,0.76,Tropical,4
+7598,870,59,High,0.87,Tropical,14
+7599,870,72,Low,0.54,Tropical,3
+7600,870,41,High,0.67,Tropical,4
+7601,871,50,Low,0.57,Semi-arid,7
+7602,871,46,Low,0.6,Tropical,6
+7603,871,62,Medium,0.51,Tropical,6
+7604,871,53,Medium,0.56,Tropical Coastal,9
+7605,871,32,High,0.89,Semi-arid,14
+7606,872,67,High,0.55,Temperate Hill,15
+7607,872,47,High,0.49,Tropical Deltaic,5
+7608,872,25,Medium,0.84,Subtropical,12
+7609,872,71,High,0.68,Tropical Deltaic,7
+7610,872,6,High,0.64,Tropical,14
+7611,873,44,Low,0.48,Tropical,1
+7612,873,72,High,0.54,Tropical,3
+7613,873,58,Medium,0.7,Tropical,3
+7614,873,31,Low,0.6,Cold Arid,13
+7615,873,34,High,0.59,Tropical,12
+7616,874,41,Low,0.51,Tropical,5
+7617,874,36,Low,0.65,Tropical,13
+7618,874,49,High,0.49,Semi-arid,15
+7619,874,58,Medium,0.89,Tropical,12
+7620,874,42,Medium,0.43,Tropical,12
+7621,875,38,Medium,0.76,Subtropical,11
+7622,875,48,Low,0.42,Tropical,4
+7623,875,39,Low,0.7,Tropical Coastal,13
+7624,875,65,High,0.59,Tropical Coastal,11
+7625,875,29,Medium,0.45,Semi-arid,9
+7626,876,39,Low,0.49,Tropical Coastal,1
+7627,876,46,Low,0.86,Tropical,5
+7628,876,69,Medium,0.75,Tropical Coastal,1
+7629,876,70,High,0.63,Tropical Deltaic,12
+7630,876,18,Medium,0.71,Subtropical,2
+7631,877,43,Medium,0.6,Semi-arid,1
+7632,877,55,Medium,0.59,Tropical Coastal,15
+7633,877,3,Medium,0.6,Subtropical,15
+7634,877,62,Low,0.54,Tropical,1
+7635,877,25,Medium,0.41,Subtropical,3
+7636,878,4,High,0.5,Sub-tropical,4
+7637,878,10,High,0.71,Tropical,2
+7638,878,65,Low,0.82,Tropical Coastal,4
+7639,878,15,High,0.68,Subtropical,2
+7640,878,5,Low,0.55,Tropical,1
+7641,879,25,Medium,0.67,Subtropical,4
+7642,879,51,High,0.43,Semi-arid,12
+7643,879,46,High,0.43,Tropical,6
+7644,879,29,Low,0.56,Semi-arid,7
+7645,879,28,Medium,0.63,Tropical,3
+7646,880,24,Low,0.49,Tropical,3
+7647,880,40,High,0.57,Semi-arid,8
+7648,880,71,Medium,0.73,Tropical Deltaic,1
+7649,880,60,Low,0.87,Tropical Deltaic,8
+7650,880,30,Low,0.83,Temperate,5
+7651,881,11,Low,0.48,Tropical,12
+7652,881,34,Low,0.67,Tropical,14
+7653,881,67,Low,0.79,Temperate Hill,1
+7654,881,43,Medium,0.49,Semi-arid,5
+7655,881,73,Low,0.52,Tropical,6
+7656,882,37,Low,0.72,Tropical,11
+7657,882,72,Medium,0.77,Tropical,14
+7658,882,42,Medium,0.64,Tropical,4
+7659,882,22,Low,0.43,Temperate,13
+7660,882,63,Medium,0.72,Tropical,2
+7661,883,22,Low,0.78,Temperate,5
+7662,883,74,Low,0.74,Semi-arid,14
+7663,883,36,High,0.73,Tropical,7
+7664,883,24,Medium,0.55,Tropical,9
+7665,883,29,High,0.51,Semi-arid,7
+7666,884,61,High,0.63,Tropical,11
+7667,884,18,Medium,0.59,Subtropical,3
+7668,884,38,Medium,0.8,Subtropical,13
+7669,884,16,Low,0.59,Subtropical,4
+7670,884,73,Low,0.83,Tropical,14
+7671,885,36,Low,0.83,Tropical,9
+7672,885,54,Medium,0.68,Tropical,13
+7673,885,33,Medium,0.52,Tropical,5
+7674,885,61,Low,0.75,Tropical,4
+7675,885,4,Medium,0.77,Sub-tropical,4
+7676,886,30,High,0.66,Temperate,11
+7677,886,26,High,0.46,Sub-tropical,12
+7678,886,60,Low,0.85,Tropical Deltaic,3
+7679,886,48,Low,0.51,Tropical,2
+7680,886,53,Medium,0.66,Tropical Coastal,9
+7681,887,53,Medium,0.55,Tropical Coastal,11
+7682,887,9,Low,0.89,Temperate,10
+7683,887,8,Low,0.56,Semi-arid,12
+7684,887,51,High,0.55,Semi-arid,3
+7685,887,68,Low,0.47,Temperate Hill,13
+7686,888,28,Low,0.49,Tropical,6
+7687,888,10,Low,0.68,Tropical,13
+7688,888,74,Low,0.6,Semi-arid,14
+7689,888,58,Low,0.46,Tropical,4
+7690,888,61,Medium,0.9,Tropical,9
+7691,889,64,Medium,0.62,Tropical Coastal,8
+7692,889,1,Medium,0.5,Tropical,14
+7693,889,17,High,0.68,Subtropical,12
+7694,889,56,High,0.61,Tropical,13
+7695,889,7,High,0.89,Semi-arid,15
+7696,890,8,High,0.71,Semi-arid,1
+7697,890,4,Medium,0.66,Sub-tropical,1
+7698,890,61,Low,0.48,Tropical,1
+7699,890,24,High,0.67,Tropical,12
+7700,890,74,Medium,0.66,Semi-arid,15
+7701,891,63,Medium,0.82,Tropical,14
+7702,891,57,Medium,0.56,Tropical,2
+7703,891,76,Low,0.86,Semi-arid,8
+7704,891,70,Low,0.57,Tropical Deltaic,15
+7705,891,32,Medium,0.79,Semi-arid,3
+7706,892,30,Medium,0.63,Temperate,11
+7707,892,56,High,0.9,Tropical,7
+7708,892,32,High,0.41,Semi-arid,12
+7709,892,22,Low,0.85,Temperate,9
+7710,892,73,Medium,0.75,Tropical,5
+7711,893,60,High,0.73,Tropical Deltaic,4
+7712,893,56,Low,0.5,Tropical,7
+7713,893,71,High,0.64,Tropical Deltaic,1
+7714,893,13,Low,0.69,Tropical,1
+7715,893,9,Low,0.68,Temperate,9
+7716,894,46,High,0.75,Tropical,5
+7717,894,62,Low,0.5,Tropical,1
+7718,894,53,High,0.84,Tropical Coastal,12
+7719,894,64,Low,0.41,Tropical Coastal,10
+7720,894,56,Medium,0.63,Tropical,6
+7721,895,56,Low,0.9,Tropical,14
+7722,895,30,Low,0.78,Temperate,9
+7723,895,69,Medium,0.47,Tropical Coastal,7
+7724,895,5,Medium,0.81,Tropical,6
+7725,895,76,Medium,0.69,Semi-arid,9
+7726,896,72,Low,0.45,Tropical,1
+7727,896,52,Low,0.8,Semi-arid,4
+7728,896,68,Low,0.68,Temperate Hill,15
+7729,896,53,Low,0.79,Tropical Coastal,9
+7730,896,64,Low,0.56,Tropical Coastal,11
+7731,897,56,Low,0.43,Tropical,2
+7732,897,75,Low,0.85,Tropical,10
+7733,897,38,Medium,0.75,Subtropical,11
+7734,897,62,Medium,0.67,Tropical,6
+7735,897,20,Medium,0.47,Semi-arid,8
+7736,898,72,Medium,0.59,Tropical,1
+7737,898,20,Medium,0.54,Semi-arid,10
+7738,898,6,Medium,0.68,Tropical,7
+7739,898,47,High,0.44,Tropical Deltaic,7
+7740,898,68,High,0.48,Temperate Hill,9
+7741,899,59,Medium,0.63,Tropical,3
+7742,899,65,Medium,0.72,Tropical Coastal,8
+7743,899,17,Medium,0.73,Subtropical,1
+7744,899,4,High,0.87,Sub-tropical,3
+7745,899,68,Low,0.51,Temperate Hill,3
+7746,900,15,Medium,0.7,Subtropical,7
+7747,900,31,Medium,0.52,Cold Arid,11
+7748,900,20,Medium,0.41,Semi-arid,6
+7749,900,49,Low,0.85,Semi-arid,10
+7750,900,69,High,0.48,Tropical Coastal,7
+7751,901,51,High,0.62,Semi-arid,3
+7752,901,40,High,0.48,Semi-arid,3
+7753,901,66,High,0.68,Tropical,9
+7754,901,29,Medium,0.84,Semi-arid,2
+7755,901,42,Medium,0.58,Tropical,2
+7756,902,68,Low,0.71,Temperate Hill,6
+7757,902,32,Medium,0.43,Semi-arid,14
+7758,902,11,Medium,0.49,Tropical,8
+7759,902,45,High,0.88,Semi-arid,7
+7760,902,7,High,0.52,Semi-arid,4
+7761,903,26,Medium,0.87,Sub-tropical,3
+7762,903,30,Medium,0.78,Temperate,14
+7763,903,16,Low,0.58,Subtropical,3
+7764,903,62,Low,0.69,Tropical,11
+7765,903,75,Low,0.68,Tropical,4
+7766,904,29,Medium,0.45,Semi-arid,8
+7767,904,75,Low,0.4,Tropical,6
+7768,904,37,Low,0.41,Tropical,8
+7769,904,27,Medium,0.86,Temperate,8
+7770,904,14,High,0.42,Tropical,13
+7771,905,22,Medium,0.47,Temperate,1
+7772,905,1,High,0.41,Tropical,2
+7773,905,55,Low,0.81,Tropical Coastal,14
+7774,905,71,High,0.52,Tropical Deltaic,9
+7775,905,63,Medium,0.41,Tropical,11
+7776,906,31,Low,0.44,Cold Arid,7
+7777,906,52,Low,0.9,Semi-arid,11
+7778,906,44,Medium,0.47,Tropical,7
+7779,906,7,Low,0.61,Semi-arid,15
+7780,906,56,Medium,0.4,Tropical,9
+7781,907,41,Medium,0.65,Tropical,1
+7782,907,5,High,0.83,Tropical,8
+7783,907,59,High,0.73,Tropical,14
+7784,907,21,High,0.75,Arid,11
+7785,907,32,High,0.6,Semi-arid,1
+7786,908,7,High,0.49,Semi-arid,4
+7787,908,13,Medium,0.48,Tropical,8
+7788,908,64,Low,0.67,Tropical Coastal,5
+7789,908,16,Medium,0.66,Subtropical,11
+7790,908,32,Medium,0.67,Semi-arid,9
+7791,909,65,Low,0.56,Tropical Coastal,13
+7792,909,10,High,0.7,Tropical,2
+7793,909,41,High,0.51,Tropical,7
+7794,909,47,Medium,0.57,Tropical Deltaic,10
+7795,909,24,High,0.71,Tropical,7
+7796,910,32,High,0.89,Semi-arid,9
+7797,910,41,Medium,0.87,Tropical,5
+7798,910,23,Medium,0.56,Tropical,8
+7799,910,12,High,0.55,Tropical,7
+7800,910,61,High,0.49,Tropical,2
+7801,911,74,Medium,0.42,Semi-arid,9
+7802,911,15,Low,0.78,Subtropical,10
+7803,911,46,Low,0.51,Tropical,4
+7804,911,70,Low,0.66,Tropical Deltaic,15
+7805,911,63,Medium,0.81,Tropical,4
+7806,912,32,Medium,0.61,Semi-arid,9
+7807,912,24,Medium,0.89,Tropical,3
+7808,912,6,High,0.7,Tropical,7
+7809,912,65,Medium,0.83,Tropical Coastal,12
+7810,912,36,High,0.77,Tropical,1
+7811,913,5,High,0.67,Tropical,6
+7812,913,76,Low,0.49,Semi-arid,8
+7813,913,14,Medium,0.57,Tropical,11
+7814,913,48,High,0.72,Tropical,1
+7815,913,11,High,0.76,Tropical,15
+7816,914,47,Medium,0.75,Tropical Deltaic,12
+7817,914,30,Low,0.7,Temperate,11
+7818,914,41,Low,0.45,Tropical,13
+7819,914,72,Low,0.49,Tropical,7
+7820,914,60,High,0.61,Tropical Deltaic,14
+7821,915,37,Medium,0.44,Tropical,5
+7822,915,41,Low,0.42,Tropical,10
+7823,915,29,High,0.86,Semi-arid,3
+7824,915,61,High,0.62,Tropical,14
+7825,915,60,High,0.52,Tropical Deltaic,14
+7826,916,5,Low,0.72,Tropical,11
+7827,916,61,High,0.84,Tropical,9
+7828,916,34,Medium,0.44,Tropical,6
+7829,916,20,Low,0.77,Semi-arid,3
+7830,916,76,High,0.86,Semi-arid,2
+7831,917,31,Medium,0.75,Cold Arid,3
+7832,917,62,Low,0.85,Tropical,2
+7833,917,33,Low,0.73,Tropical,13
+7834,917,53,High,0.68,Tropical Coastal,6
+7835,917,58,Low,0.41,Tropical,7
+7836,918,62,Low,0.43,Tropical,2
+7837,918,26,High,0.57,Sub-tropical,15
+7838,918,46,Low,0.52,Tropical,15
+7839,918,13,Low,0.41,Tropical,11
+7840,918,64,High,0.58,Tropical Coastal,6
+7841,919,18,Low,0.59,Subtropical,7
+7842,919,47,High,0.66,Tropical Deltaic,9
+7843,919,34,Medium,0.79,Tropical,4
+7844,919,39,Low,0.64,Tropical Coastal,2
+7845,919,59,Medium,0.51,Tropical,9
+7846,920,5,Medium,0.62,Tropical,6
+7847,920,48,High,0.43,Tropical,10
+7848,920,7,Low,0.73,Semi-arid,8
+7849,920,29,High,0.61,Semi-arid,8
+7850,920,58,High,0.73,Tropical,13
+7851,921,17,Medium,0.51,Subtropical,15
+7852,921,76,High,0.61,Semi-arid,10
+7853,921,64,Low,0.83,Tropical Coastal,7
+7854,921,27,Medium,0.81,Temperate,13
+7855,921,45,Low,0.57,Semi-arid,11
+7856,922,39,High,0.43,Tropical Coastal,2
+7857,922,21,Medium,0.73,Arid,12
+7858,922,36,Medium,0.51,Tropical,12
+7859,922,71,Medium,0.63,Tropical Deltaic,13
+7860,922,45,Medium,0.64,Semi-arid,14
+7861,923,10,Medium,0.8,Tropical,15
+7862,923,5,Low,0.81,Tropical,6
+7863,923,16,High,0.51,Subtropical,7
+7864,923,53,Low,0.68,Tropical Coastal,3
+7865,923,61,Medium,0.79,Tropical,9
+7866,924,29,Low,0.76,Semi-arid,5
+7867,924,70,Medium,0.41,Tropical Deltaic,3
+7868,924,69,High,0.65,Tropical Coastal,15
+7869,924,44,Medium,0.67,Tropical,4
+7870,924,56,Medium,0.56,Tropical,7
+7871,925,19,High,0.75,Tropical,14
+7872,925,41,Medium,0.68,Tropical,15
+7873,925,13,Low,0.8,Tropical,11
+7874,925,55,Medium,0.8,Tropical Coastal,3
+7875,925,6,Low,0.42,Tropical,2
+7876,926,1,Low,0.72,Tropical,8
+7877,926,70,High,0.63,Tropical Deltaic,11
+7878,926,8,High,0.42,Semi-arid,11
+7879,926,49,High,0.47,Semi-arid,5
+7880,926,13,Medium,0.43,Tropical,11
+7881,927,48,Medium,0.49,Tropical,10
+7882,927,10,Medium,0.72,Tropical,11
+7883,927,65,Medium,0.56,Tropical Coastal,10
+7884,927,46,High,0.49,Tropical,8
+7885,927,76,Low,0.89,Semi-arid,11
+7886,928,59,Medium,0.5,Tropical,13
+7887,928,76,Low,0.81,Semi-arid,12
+7888,928,54,Low,0.63,Tropical,3
+7889,928,65,Medium,0.83,Tropical Coastal,3
+7890,928,57,Medium,0.65,Tropical,11
+7891,929,47,Medium,0.83,Tropical Deltaic,8
+7892,929,15,Medium,0.53,Subtropical,13
+7893,929,56,High,0.85,Tropical,6
+7894,929,69,Medium,0.65,Tropical Coastal,2
+7895,929,37,High,0.72,Tropical,7
+7896,930,6,High,0.45,Tropical,14
+7897,930,11,Low,0.5,Tropical,11
+7898,930,53,High,0.65,Tropical Coastal,11
+7899,930,15,Medium,0.76,Subtropical,12
+7900,930,10,Medium,0.68,Tropical,1
+7901,931,64,Medium,0.83,Tropical Coastal,14
+7902,931,49,High,0.76,Semi-arid,14
+7903,931,57,Medium,0.62,Tropical,14
+7904,931,7,Low,0.87,Semi-arid,12
+7905,931,44,High,0.54,Tropical,1
+7906,932,53,Medium,0.78,Tropical Coastal,8
+7907,932,50,High,0.53,Semi-arid,3
+7908,932,11,High,0.52,Tropical,9
+7909,932,4,Low,0.71,Sub-tropical,12
+7910,932,57,Low,0.73,Tropical,1
+7911,933,26,Medium,0.88,Sub-tropical,10
+7912,933,54,Low,0.87,Tropical,13
+7913,933,35,Low,0.71,Tropical,11
+7914,933,7,Low,0.44,Semi-arid,13
+7915,933,11,High,0.85,Tropical,4
+7916,934,20,Medium,0.56,Semi-arid,11
+7917,934,19,High,0.5,Tropical,10
+7918,934,29,High,0.81,Semi-arid,2
+7919,934,11,Medium,0.74,Tropical,8
+7920,934,45,Medium,0.54,Semi-arid,9
+7921,935,3,Low,0.63,Subtropical,11
+7922,935,22,Low,0.9,Temperate,6
+7923,935,21,High,0.71,Arid,5
+7924,935,12,Low,0.45,Tropical,13
+7925,935,4,Low,0.48,Sub-tropical,2
+7926,936,38,Medium,0.61,Subtropical,4
+7927,936,29,Medium,0.46,Semi-arid,2
+7928,936,22,Medium,0.62,Temperate,11
+7929,936,76,High,0.88,Semi-arid,6
+7930,936,55,High,0.41,Tropical Coastal,9
+7931,937,65,Medium,0.72,Tropical Coastal,15
+7932,937,1,High,0.73,Tropical,2
+7933,937,3,High,0.9,Subtropical,12
+7934,937,43,Medium,0.55,Semi-arid,14
+7935,937,52,High,0.81,Semi-arid,4
+7936,938,49,Medium,0.81,Semi-arid,15
+7937,938,62,Medium,0.78,Tropical,2
+7938,938,19,Medium,0.84,Tropical,5
+7939,938,17,Medium,0.66,Subtropical,15
+7940,938,28,Medium,0.65,Tropical,13
+7941,939,57,Low,0.43,Tropical,15
+7942,939,73,Low,0.4,Tropical,4
+7943,939,17,High,0.8,Subtropical,14
+7944,939,14,Low,0.67,Tropical,7
+7945,939,75,Medium,0.44,Tropical,4
+7946,940,38,Medium,0.51,Subtropical,2
+7947,940,13,Low,0.5,Tropical,7
+7948,940,46,Low,0.57,Tropical,8
+7949,940,42,Low,0.69,Tropical,12
+7950,940,58,High,0.74,Tropical,14
+7951,941,11,Medium,0.87,Tropical,2
+7952,941,43,Medium,0.5,Semi-arid,12
+7953,941,67,Low,0.49,Temperate Hill,2
+7954,941,23,High,0.72,Tropical,1
+7955,941,32,Low,0.88,Semi-arid,13
+7956,942,22,Low,0.54,Temperate,13
+7957,942,66,Medium,0.48,Tropical,6
+7958,942,59,Medium,0.72,Tropical,15
+7959,942,48,High,0.61,Tropical,14
+7960,942,32,Medium,0.83,Semi-arid,9
+7961,943,63,Low,0.45,Tropical,3
+7962,943,7,Low,0.65,Semi-arid,7
+7963,943,34,Medium,0.83,Tropical,7
+7964,943,21,High,0.87,Arid,15
+7965,943,19,Low,0.63,Tropical,5
+7966,944,43,Medium,0.43,Semi-arid,2
+7967,944,13,High,0.67,Tropical,15
+7968,944,30,Medium,0.61,Temperate,8
+7969,944,60,Medium,0.49,Tropical Deltaic,14
+7970,944,73,Medium,0.69,Tropical,10
+7971,945,59,Low,0.55,Tropical,15
+7972,945,43,Medium,0.7,Semi-arid,9
+7973,945,3,Medium,0.52,Subtropical,7
+7974,945,51,Medium,0.59,Semi-arid,12
+7975,945,52,Medium,0.8,Semi-arid,10
+7976,946,32,Medium,0.84,Semi-arid,7
+7977,946,76,Low,0.82,Semi-arid,7
+7978,946,7,High,0.57,Semi-arid,6
+7979,946,57,Low,0.85,Tropical,14
+7980,946,66,High,0.81,Tropical,1
+7981,947,71,High,0.66,Tropical Deltaic,3
+7982,947,13,High,0.8,Tropical,15
+7983,947,10,Low,0.42,Tropical,10
+7984,947,8,Medium,0.73,Semi-arid,7
+7985,947,51,Low,0.84,Semi-arid,11
+7986,948,4,Low,0.54,Sub-tropical,9
+7987,948,27,High,0.81,Temperate,6
+7988,948,2,Medium,0.64,Subtropical,12
+7989,948,59,High,0.56,Tropical,1
+7990,948,70,Medium,0.81,Tropical Deltaic,2
+7991,949,1,Medium,0.79,Tropical,9
+7992,949,32,Low,0.64,Semi-arid,5
+7993,949,17,Low,0.44,Subtropical,13
+7994,949,33,Medium,0.84,Tropical,15
+7995,949,48,Medium,0.77,Tropical,4
+7996,950,61,Medium,0.75,Tropical,6
+7997,950,68,High,0.6,Temperate Hill,15
+7998,950,22,High,0.43,Temperate,6
+7999,950,36,Low,0.76,Tropical,11
+8000,950,5,High,0.67,Tropical,2
+8001,951,26,Low,0.74,Sub-tropical,13
+8002,951,75,High,0.43,Tropical,4
+8003,951,70,High,0.85,Tropical Deltaic,7
+8004,951,45,Medium,0.42,Semi-arid,11
+8005,951,18,High,0.72,Subtropical,13
+8006,952,22,High,0.4,Temperate,1
+8007,952,20,Medium,0.66,Semi-arid,13
+8008,952,28,Medium,0.68,Tropical,15
+8009,952,2,High,0.66,Subtropical,14
+8010,952,69,Medium,0.65,Tropical Coastal,1
+8011,953,34,Medium,0.78,Tropical,10
+8012,953,22,Low,0.78,Temperate,11
+8013,953,48,Medium,0.47,Tropical,12
+8014,953,33,Low,0.83,Tropical,7
+8015,953,42,High,0.57,Tropical,13
+8016,954,16,Low,0.6,Subtropical,3
+8017,954,75,Low,0.9,Tropical,10
+8018,954,57,High,0.58,Tropical,1
+8019,954,18,Low,0.73,Subtropical,10
+8020,954,43,High,0.5,Semi-arid,1
+8021,955,37,High,0.54,Tropical,7
+8022,955,1,High,0.71,Tropical,5
+8023,955,21,Medium,0.82,Arid,11
+8024,955,38,Low,0.83,Subtropical,7
+8025,955,30,High,0.73,Temperate,14
+8026,956,32,Low,0.64,Semi-arid,2
+8027,956,6,Medium,0.45,Tropical,4
+8028,956,54,Medium,0.84,Tropical,8
+8029,956,73,High,0.58,Tropical,11
+8030,956,68,Medium,0.64,Temperate Hill,13
+8031,957,30,Medium,0.73,Temperate,11
+8032,957,15,High,0.87,Subtropical,10
+8033,957,38,Low,0.8,Subtropical,8
+8034,957,52,High,0.49,Semi-arid,2
+8035,957,23,Low,0.88,Tropical,10
+8036,958,8,Medium,0.46,Semi-arid,5
+8037,958,65,High,0.6,Tropical Coastal,5
+8038,958,46,Medium,0.44,Tropical,15
+8039,958,17,High,0.53,Subtropical,12
+8040,958,37,High,0.45,Tropical,14
+8041,959,16,Low,0.66,Subtropical,11
+8042,959,4,Medium,0.8,Sub-tropical,2
+8043,959,23,High,0.8,Tropical,2
+8044,959,19,Low,0.42,Tropical,15
+8045,959,27,Medium,0.42,Temperate,11
+8046,960,61,Medium,0.48,Tropical,11
+8047,960,34,Low,0.7,Tropical,3
+8048,960,9,High,0.42,Temperate,8
+8049,960,64,High,0.7,Tropical Coastal,10
+8050,960,14,Medium,0.48,Tropical,5
+8051,961,29,Low,0.61,Semi-arid,8
+8052,961,64,Low,0.74,Tropical Coastal,4
+8053,961,49,Low,0.79,Semi-arid,3
+8054,961,11,Low,0.75,Tropical,6
+8055,961,10,Medium,0.74,Tropical,10
+8056,962,22,Low,0.81,Temperate,9
+8057,962,1,High,0.55,Tropical,15
+8058,962,26,High,0.66,Sub-tropical,1
+8059,962,63,Low,0.87,Tropical,15
+8060,962,23,Medium,0.67,Tropical,13
+8061,963,46,Medium,0.46,Tropical,4
+8062,963,51,Low,0.56,Semi-arid,15
+8063,963,53,High,0.48,Tropical Coastal,15
+8064,963,61,Low,0.88,Tropical,7
+8065,963,60,Low,0.81,Tropical Deltaic,2
+8066,964,9,High,0.47,Temperate,3
+8067,964,37,High,0.51,Tropical,8
+8068,964,31,High,0.81,Cold Arid,12
+8069,964,52,Low,0.84,Semi-arid,12
+8070,964,48,Medium,0.87,Tropical,15
+8071,965,75,Medium,0.44,Tropical,12
+8072,965,11,Medium,0.72,Tropical,11
+8073,965,31,Low,0.87,Cold Arid,5
+8074,965,64,Low,0.61,Tropical Coastal,3
+8075,965,69,Low,0.63,Tropical Coastal,14
+8076,966,40,Medium,0.52,Semi-arid,11
+8077,966,43,Medium,0.48,Semi-arid,13
+8078,966,62,High,0.59,Tropical,10
+8079,966,5,Medium,0.83,Tropical,10
+8080,966,46,Medium,0.78,Tropical,7
+8081,967,20,Low,0.7,Semi-arid,4
+8082,967,19,Low,0.54,Tropical,2
+8083,967,25,Low,0.84,Subtropical,6
+8084,967,56,High,0.66,Tropical,15
+8085,967,70,Low,0.48,Tropical Deltaic,7
+8086,968,4,Medium,0.55,Sub-tropical,10
+8087,968,51,High,0.67,Semi-arid,11
+8088,968,62,High,0.83,Tropical,14
+8089,968,65,Low,0.85,Tropical Coastal,5
+8090,968,55,Medium,0.75,Tropical Coastal,10
+8091,969,29,Medium,0.41,Semi-arid,14
+8092,969,53,Low,0.79,Tropical Coastal,13
+8093,969,11,Medium,0.48,Tropical,10
+8094,969,33,High,0.73,Tropical,10
+8095,969,48,Medium,0.72,Tropical,6
+8096,970,73,Medium,0.86,Tropical,11
+8097,970,8,Medium,0.85,Semi-arid,15
+8098,970,12,Low,0.73,Tropical,11
+8099,970,4,Low,0.71,Sub-tropical,11
+8100,970,34,Low,0.41,Tropical,5
+8101,971,38,Medium,0.86,Subtropical,11
+8102,971,43,Low,0.75,Semi-arid,6
+8103,971,16,High,0.83,Subtropical,12
+8104,971,15,Low,0.84,Subtropical,2
+8105,971,70,High,0.62,Tropical Deltaic,7
+8106,972,46,Low,0.64,Tropical,1
+8107,972,2,Low,0.7,Subtropical,13
+8108,972,30,Low,0.54,Temperate,6
+8109,972,61,High,0.4,Tropical,15
+8110,972,43,Medium,0.42,Semi-arid,2
+8111,973,56,Medium,0.5,Tropical,4
+8112,973,61,Medium,0.7,Tropical,15
+8113,973,52,High,0.54,Semi-arid,2
+8114,973,32,Medium,0.49,Semi-arid,14
+8115,973,34,Medium,0.87,Tropical,1
+8116,974,58,High,0.41,Tropical,12
+8117,974,15,High,0.76,Subtropical,9
+8118,974,41,High,0.79,Tropical,8
+8119,974,16,Medium,0.82,Subtropical,9
+8120,974,7,Medium,0.5,Semi-arid,7
+8121,975,43,High,0.82,Semi-arid,1
+8122,975,49,Medium,0.62,Semi-arid,4
+8123,975,19,Medium,0.86,Tropical,10
+8124,975,65,High,0.65,Tropical Coastal,15
+8125,975,25,High,0.49,Subtropical,6
+8126,976,16,High,0.79,Subtropical,7
+8127,976,30,Low,0.51,Temperate,8
+8128,976,34,High,0.75,Tropical,13
+8129,976,57,Low,0.58,Tropical,7
+8130,976,50,Medium,0.61,Semi-arid,5
+8131,977,8,Low,0.48,Semi-arid,9
+8132,977,22,Low,0.74,Temperate,4
+8133,977,25,High,0.85,Subtropical,8
+8134,977,19,High,0.66,Tropical,7
+8135,977,76,Low,0.54,Semi-arid,11
+8136,978,40,Low,0.42,Semi-arid,12
+8137,978,45,High,0.45,Semi-arid,9
+8138,978,31,Medium,0.66,Cold Arid,4
+8139,978,24,High,0.61,Tropical,9
+8140,978,69,Low,0.72,Tropical Coastal,15
+8141,979,46,Medium,0.8,Tropical,7
+8142,979,32,High,0.85,Semi-arid,1
+8143,979,76,Medium,0.59,Semi-arid,9
+8144,979,56,Medium,0.42,Tropical,12
+8145,979,61,Medium,0.56,Tropical,5
+8146,980,21,Medium,0.72,Arid,12
+8147,980,38,Medium,0.76,Subtropical,8
+8148,980,20,Medium,0.48,Semi-arid,8
+8149,980,37,High,0.73,Tropical,13
+8150,980,57,High,0.45,Tropical,8
+8151,981,30,Medium,0.86,Temperate,12
+8152,981,11,Medium,0.64,Tropical,9
+8153,981,56,Low,0.57,Tropical,8
+8154,981,9,Low,0.59,Temperate,4
+8155,981,10,Low,0.77,Tropical,6
+8156,982,36,Medium,0.84,Tropical,6
+8157,982,73,Medium,0.89,Tropical,6
+8158,982,71,Medium,0.74,Tropical Deltaic,6
+8159,982,1,Medium,0.63,Tropical,2
+8160,982,2,Medium,0.89,Subtropical,4
+8161,983,29,High,0.53,Semi-arid,4
+8162,983,53,High,0.49,Tropical Coastal,4
+8163,983,56,Low,0.78,Tropical,3
+8164,983,20,Medium,0.87,Semi-arid,15
+8165,983,2,Low,0.68,Subtropical,12
+8166,984,76,Low,0.49,Semi-arid,3
+8167,984,1,High,0.72,Tropical,5
+8168,984,38,Low,0.41,Subtropical,3
+8169,984,57,Medium,0.87,Tropical,2
+8170,984,75,Medium,0.62,Tropical,15
+8171,985,65,Medium,0.69,Tropical Coastal,2
+8172,985,27,High,0.44,Temperate,15
+8173,985,7,High,0.44,Semi-arid,15
+8174,985,38,Low,0.75,Subtropical,5
+8175,985,29,Low,0.57,Semi-arid,3
+8176,986,8,Low,0.9,Semi-arid,7
+8177,986,26,High,0.64,Sub-tropical,13
+8178,986,27,Medium,0.66,Temperate,14
+8179,986,71,High,0.69,Tropical Deltaic,12
+8180,986,73,Low,0.62,Tropical,1
+8181,987,35,Low,0.52,Tropical,8
+8182,987,44,High,0.51,Tropical,9
+8183,987,60,Low,0.79,Tropical Deltaic,9
+8184,987,20,Low,0.47,Semi-arid,2
+8185,987,12,High,0.51,Tropical,11
+8186,988,57,High,0.68,Tropical,8
+8187,988,72,Medium,0.51,Tropical,4
+8188,988,21,High,0.42,Arid,11
+8189,988,8,High,0.54,Semi-arid,9
+8190,988,19,Low,0.67,Tropical,2
+8191,989,25,High,0.66,Subtropical,5
+8192,989,67,Low,0.81,Temperate Hill,5
+8193,989,20,Medium,0.43,Semi-arid,8
+8194,989,55,Medium,0.65,Tropical Coastal,10
+8195,989,12,High,0.52,Tropical,15
+8196,990,60,Medium,0.62,Tropical Deltaic,2
+8197,990,39,Medium,0.63,Tropical Coastal,14
+8198,990,9,Low,0.48,Temperate,5
+8199,990,2,Low,0.86,Subtropical,10
+8200,990,25,Low,0.73,Subtropical,2
+8201,991,59,High,0.6,Tropical,7
+8202,991,73,High,0.5,Tropical,15
+8203,991,35,High,0.7,Tropical,1
+8204,991,54,High,0.47,Tropical,13
+8205,991,4,High,0.42,Sub-tropical,4
+8206,992,51,Medium,0.6,Semi-arid,14
+8207,992,65,High,0.78,Tropical Coastal,5
+8208,992,52,High,0.71,Semi-arid,1
+8209,992,58,Low,0.8,Tropical,13
+8210,992,31,Medium,0.78,Cold Arid,7
+8211,993,59,Low,0.56,Tropical,10
+8212,993,11,High,0.63,Tropical,11
+8213,993,74,High,0.54,Semi-arid,14
+8214,993,18,Low,0.73,Subtropical,15
+8215,993,2,Medium,0.74,Subtropical,5
+8216,994,10,High,0.65,Tropical,8
+8217,994,74,High,0.57,Semi-arid,12
+8218,994,32,High,0.88,Semi-arid,4
+8219,994,22,Low,0.69,Temperate,4
+8220,994,31,Medium,0.88,Cold Arid,13
+8221,995,21,High,0.79,Arid,12
+8222,995,2,High,0.69,Subtropical,3
+8223,995,59,High,0.51,Tropical,2
+8224,995,3,Medium,0.62,Subtropical,8
+8225,995,13,High,0.54,Tropical,4
+8226,996,45,Low,0.78,Semi-arid,13
+8227,996,23,High,0.63,Tropical,3
+8228,996,53,High,0.64,Tropical Coastal,14
+8229,996,46,Medium,0.83,Tropical,6
+8230,996,73,Medium,0.77,Tropical,11
+8231,997,17,High,0.66,Subtropical,2
+8232,997,19,Medium,0.53,Tropical,2
+8233,997,2,High,0.67,Subtropical,15
+8234,997,67,Low,0.85,Temperate Hill,1
+8235,997,49,High,0.55,Semi-arid,4
+8236,998,33,Medium,0.83,Tropical,3
+8237,998,65,High,0.6,Tropical Coastal,1
+8238,998,56,Medium,0.86,Tropical,1
+8239,998,32,Medium,0.66,Semi-arid,9
+8240,998,8,High,0.72,Semi-arid,10
+8241,999,67,High,0.64,Temperate Hill,11
+8242,999,17,Medium,0.52,Subtropical,7
+8243,999,24,Low,0.82,Tropical,6
+8244,999,64,Low,0.82,Tropical Coastal,7
+8245,999,61,High,0.68,Tropical,10
+8246,1000,21,Medium,0.75,Arid,6
+8247,1000,29,Low,0.67,Semi-arid,9
+8248,1000,76,Medium,0.65,Semi-arid,6
+8249,1000,38,Medium,0.51,Subtropical,4
+8250,1000,14,Low,0.79,Tropical,4
+8251,1001,9,Low,0.42,Temperate,11
+8252,1001,32,Low,0.88,Semi-arid,12
+8253,1001,30,Medium,0.52,Temperate,3
+8254,1001,64,Low,0.84,Tropical Coastal,5
+8255,1001,48,High,0.76,Tropical,10
+8256,1002,35,High,0.66,Tropical,5
+8257,1002,9,Medium,0.56,Temperate,1
+8258,1002,52,Medium,0.62,Semi-arid,4
+8259,1002,1,Medium,0.44,Tropical,7
+8260,1002,73,Medium,0.75,Tropical,7
+8261,1003,24,Low,0.49,Tropical,15
+8262,1003,13,High,0.51,Tropical,3
+8263,1003,18,Low,0.66,Subtropical,13
+8264,1003,25,High,0.49,Subtropical,9
+8265,1003,67,Medium,0.55,Temperate Hill,8
+8266,1004,48,Low,0.43,Tropical,11
+8267,1004,28,Low,0.58,Tropical,13
+8268,1004,65,Medium,0.61,Tropical Coastal,1
+8269,1004,14,High,0.49,Tropical,5
+8270,1004,17,Low,0.82,Subtropical,9
+8271,1005,31,High,0.79,Cold Arid,2
+8272,1005,74,High,0.44,Semi-arid,9
+8273,1005,8,Low,0.54,Semi-arid,15
+8274,1005,58,Low,0.73,Tropical,15
+8275,1005,41,Medium,0.83,Tropical,2
+8276,1006,47,High,0.71,Tropical Deltaic,7
+8277,1006,16,Medium,0.62,Subtropical,10
+8278,1006,7,Medium,0.69,Semi-arid,15
+8279,1006,41,High,0.48,Tropical,5
+8280,1006,6,Medium,0.42,Tropical,14
+8281,1007,75,High,0.67,Tropical,14
+8282,1007,66,Medium,0.44,Tropical,4
+8283,1007,39,Low,0.83,Tropical Coastal,8
+8284,1007,44,Low,0.72,Tropical,9
+8285,1007,59,Low,0.49,Tropical,14
+8286,1008,45,Medium,0.77,Semi-arid,1
+8287,1008,12,Low,0.41,Tropical,9
+8288,1008,74,Low,0.74,Semi-arid,6
+8289,1008,2,Low,0.4,Subtropical,1
+8290,1008,44,Medium,0.48,Tropical,2
+8291,1009,29,High,0.85,Semi-arid,5
+8292,1009,22,Medium,0.78,Temperate,9
+8293,1009,42,Low,0.66,Tropical,10
+8294,1009,53,High,0.85,Tropical Coastal,7
+8295,1009,33,Medium,0.88,Tropical,7
+8296,1010,51,Medium,0.68,Semi-arid,13
+8297,1010,68,High,0.88,Temperate Hill,15
+8298,1010,27,Low,0.81,Temperate,1
+8299,1010,64,High,0.72,Tropical Coastal,13
+8300,1010,72,Low,0.75,Tropical,2
+8301,1011,18,High,0.49,Subtropical,15
+8302,1011,17,Medium,0.88,Subtropical,7
+8303,1011,37,High,0.42,Tropical,11
+8304,1011,14,High,0.72,Tropical,13
+8305,1011,46,Low,0.81,Tropical,7
+8306,1012,49,High,0.42,Semi-arid,8
+8307,1012,8,Medium,0.53,Semi-arid,6
+8308,1012,68,High,0.44,Temperate Hill,11
+8309,1012,5,Medium,0.7,Tropical,2
+8310,1012,42,Medium,0.5,Tropical,9
+8311,1013,47,High,0.7,Tropical Deltaic,9
+8312,1013,61,Medium,0.58,Tropical,13
+8313,1013,22,Medium,0.88,Temperate,14
+8314,1013,28,Medium,0.73,Tropical,5
+8315,1013,8,Medium,0.7,Semi-arid,9
+8316,1014,13,Medium,0.87,Tropical,3
+8317,1014,40,Low,0.46,Semi-arid,8
+8318,1014,56,Low,0.45,Tropical,2
+8319,1014,67,High,0.65,Temperate Hill,9
+8320,1014,69,Medium,0.88,Tropical Coastal,1
+8321,1015,31,Medium,0.76,Cold Arid,8
+8322,1015,61,Low,0.69,Tropical,5
+8323,1015,32,Medium,0.88,Semi-arid,2
+8324,1015,36,Low,0.58,Tropical,14
+8325,1015,6,High,0.61,Tropical,8
+8326,1016,67,High,0.65,Temperate Hill,13
+8327,1016,40,Medium,0.68,Semi-arid,5
+8328,1016,61,Low,0.6,Tropical,6
+8329,1016,53,High,0.54,Tropical Coastal,5
+8330,1016,26,High,0.65,Sub-tropical,6
+8331,1017,64,High,0.53,Tropical Coastal,2
+8332,1017,58,Medium,0.71,Tropical,9
+8333,1017,43,Low,0.79,Semi-arid,14
+8334,1017,31,Medium,0.61,Cold Arid,6
+8335,1017,72,High,0.82,Tropical,10
+8336,1018,47,Medium,0.52,Tropical Deltaic,13
+8337,1018,7,Low,0.43,Semi-arid,4
+8338,1018,41,Low,0.73,Tropical,3
+8339,1018,57,Medium,0.74,Tropical,13
+8340,1018,33,Medium,0.9,Tropical,4
+8341,1019,17,Low,0.81,Subtropical,5
+8342,1019,33,Low,0.4,Tropical,5
+8343,1019,15,High,0.88,Subtropical,4
+8344,1019,39,High,0.52,Tropical Coastal,4
+8345,1019,37,High,0.89,Tropical,6
+8346,1020,31,Medium,0.48,Cold Arid,15
+8347,1020,48,Medium,0.83,Tropical,5
+8348,1020,2,High,0.71,Subtropical,12
+8349,1020,22,Medium,0.46,Temperate,12
+8350,1020,73,Medium,0.78,Tropical,9
+8351,1021,74,Low,0.79,Semi-arid,8
+8352,1021,59,Low,0.52,Tropical,5
+8353,1021,33,Low,0.88,Tropical,4
+8354,1021,47,High,0.45,Tropical Deltaic,2
+8355,1021,14,High,0.86,Tropical,4
+8356,1022,67,Low,0.51,Temperate Hill,11
+8357,1022,71,Low,0.77,Tropical Deltaic,1
+8358,1022,60,High,0.68,Tropical Deltaic,11
+8359,1022,66,Low,0.82,Tropical,1
+8360,1022,3,High,0.63,Subtropical,7
+8361,1023,19,Medium,0.46,Tropical,5
+8362,1023,72,Medium,0.86,Tropical,8
+8363,1023,31,Medium,0.9,Cold Arid,12
+8364,1023,10,High,0.58,Tropical,14
+8365,1023,69,High,0.62,Tropical Coastal,8
+8366,1024,42,Low,0.41,Tropical,8
+8367,1024,75,Medium,0.69,Tropical,14
+8368,1024,7,High,0.7,Semi-arid,5
+8369,1024,71,Low,0.7,Tropical Deltaic,11
+8370,1024,23,Medium,0.42,Tropical,2
+8371,1025,26,High,0.63,Sub-tropical,5
+8372,1025,3,Low,0.45,Subtropical,2
+8373,1025,15,High,0.47,Subtropical,10
+8374,1025,69,Medium,0.46,Tropical Coastal,9
+8375,1025,10,Medium,0.79,Tropical,6
+8376,1026,18,High,0.69,Subtropical,5
+8377,1026,37,Medium,0.9,Tropical,5
+8378,1026,49,High,0.81,Semi-arid,13
+8379,1026,5,High,0.84,Tropical,13
+8380,1026,41,Low,0.46,Tropical,2
+8381,1027,48,Medium,0.76,Tropical,9
+8382,1027,38,Medium,0.49,Subtropical,5
+8383,1027,67,Medium,0.68,Temperate Hill,15
+8384,1027,71,Low,0.42,Tropical Deltaic,8
+8385,1027,43,Medium,0.79,Semi-arid,2
+8386,1028,51,Medium,0.83,Semi-arid,15
+8387,1028,25,Medium,0.47,Subtropical,11
+8388,1028,56,Low,0.8,Tropical,9
+8389,1028,22,Medium,0.54,Temperate,7
+8390,1028,44,Medium,0.63,Tropical,10
+8391,1029,70,High,0.64,Tropical Deltaic,8
+8392,1029,45,High,0.53,Semi-arid,2
+8393,1029,13,Medium,0.43,Tropical,2
+8394,1029,47,Low,0.57,Tropical Deltaic,4
+8395,1029,72,High,0.57,Tropical,12
+8396,1030,27,High,0.86,Temperate,1
+8397,1030,49,Medium,0.4,Semi-arid,1
+8398,1030,39,Low,0.9,Tropical Coastal,3
+8399,1030,24,High,0.58,Tropical,7
+8400,1030,61,High,0.61,Tropical,14
+8401,1031,72,High,0.45,Tropical,9
+8402,1031,51,High,0.41,Semi-arid,11
+8403,1031,48,High,0.41,Tropical,2
+8404,1031,46,Medium,0.64,Tropical,13
+8405,1031,55,Low,0.85,Tropical Coastal,6
+8406,1032,10,High,0.43,Tropical,5
+8407,1032,41,High,0.66,Tropical,5
+8408,1032,30,High,0.44,Temperate,3
+8409,1032,7,Low,0.89,Semi-arid,14
+8410,1032,19,Low,0.66,Tropical,4
+8411,1033,15,Medium,0.76,Subtropical,6
+8412,1033,55,Medium,0.5,Tropical Coastal,11
+8413,1033,3,High,0.55,Subtropical,4
+8414,1033,37,Low,0.88,Tropical,9
+8415,1033,1,Medium,0.79,Tropical,11
+8416,1034,73,High,0.8,Tropical,3
+8417,1034,31,Medium,0.63,Cold Arid,7
+8418,1034,32,High,0.55,Semi-arid,7
+8419,1034,51,High,0.57,Semi-arid,8
+8420,1034,29,High,0.49,Semi-arid,7
+8421,1035,58,Medium,0.66,Tropical,14
+8422,1035,45,High,0.41,Semi-arid,2
+8423,1035,55,Low,0.89,Tropical Coastal,15
+8424,1035,65,Medium,0.78,Tropical Coastal,2
+8425,1035,38,High,0.66,Subtropical,3
+8426,1036,62,Medium,0.78,Tropical,7
+8427,1036,3,High,0.54,Subtropical,5
+8428,1036,26,Low,0.74,Sub-tropical,5
+8429,1036,69,Low,0.67,Tropical Coastal,12
+8430,1036,22,Medium,0.49,Temperate,10
+8431,1037,4,Low,0.57,Sub-tropical,2
+8432,1037,60,Low,0.84,Tropical Deltaic,14
+8433,1037,53,High,0.53,Tropical Coastal,7
+8434,1037,63,Medium,0.53,Tropical,3
+8435,1037,71,High,0.84,Tropical Deltaic,4
+8436,1038,37,Medium,0.47,Tropical,13
+8437,1038,45,High,0.69,Semi-arid,3
+8438,1038,32,High,0.44,Semi-arid,14
+8439,1038,4,Low,0.43,Sub-tropical,14
+8440,1038,20,Low,0.68,Semi-arid,8
+8441,1039,33,High,0.75,Tropical,13
+8442,1039,64,High,0.56,Tropical Coastal,15
+8443,1039,49,Low,0.75,Semi-arid,11
+8444,1039,12,Medium,0.62,Tropical,12
+8445,1039,57,Medium,0.88,Tropical,9
+8446,1040,13,Low,0.46,Tropical,4
+8447,1040,61,Medium,0.58,Tropical,3
+8448,1040,56,High,0.59,Tropical,13
+8449,1040,6,Medium,0.65,Tropical,14
+8450,1040,31,Low,0.49,Cold Arid,7
+8451,1041,29,Low,0.73,Semi-arid,9
+8452,1041,30,High,0.45,Temperate,15
+8453,1041,75,Medium,0.62,Tropical,11
+8454,1041,43,Low,0.53,Semi-arid,1
+8455,1041,26,Low,0.72,Sub-tropical,2
+8456,1042,45,High,0.7,Semi-arid,15
+8457,1042,43,Low,0.76,Semi-arid,13
+8458,1042,58,High,0.79,Tropical,10
+8459,1042,49,Medium,0.84,Semi-arid,9
+8460,1042,72,Medium,0.83,Tropical,5
+8461,1043,27,Low,0.41,Temperate,5
+8462,1043,3,High,0.74,Subtropical,9
+8463,1043,57,Low,0.71,Tropical,13
+8464,1043,63,Medium,0.57,Tropical,11
+8465,1043,30,Medium,0.68,Temperate,6
+8466,1044,32,High,0.48,Semi-arid,11
+8467,1044,43,Low,0.53,Semi-arid,10
+8468,1044,67,Medium,0.84,Temperate Hill,7
+8469,1044,5,High,0.71,Tropical,2
+8470,1044,41,Low,0.81,Tropical,5
+8471,1045,62,Medium,0.42,Tropical,14
+8472,1045,76,Low,0.69,Semi-arid,1
+8473,1045,2,Medium,0.84,Subtropical,9
+8474,1045,7,Low,0.51,Semi-arid,5
+8475,1045,49,Low,0.57,Semi-arid,8
+8476,1046,34,Medium,0.58,Tropical,4
+8477,1046,18,High,0.47,Subtropical,14
+8478,1046,20,Medium,0.41,Semi-arid,3
+8479,1046,73,Medium,0.52,Tropical,2
+8480,1046,35,High,0.79,Tropical,6
+8481,1047,69,Low,0.75,Tropical Coastal,1
+8482,1047,48,Low,0.64,Tropical,8
+8483,1047,61,High,0.55,Tropical,5
+8484,1047,38,Medium,0.49,Subtropical,10
+8485,1047,33,High,0.83,Tropical,11
+8486,1048,72,Low,0.5,Tropical,1
+8487,1048,16,Low,0.43,Subtropical,6
+8488,1048,8,Low,0.6,Semi-arid,8
+8489,1048,50,Medium,0.7,Semi-arid,5
+8490,1048,51,High,0.51,Semi-arid,8
+8491,1049,5,Medium,0.69,Tropical,15
+8492,1049,37,Medium,0.47,Tropical,8
+8493,1049,45,Medium,0.68,Semi-arid,13
+8494,1049,7,Medium,0.88,Semi-arid,6
+8495,1049,6,High,0.72,Tropical,9
+8496,1050,68,High,0.52,Temperate Hill,9
+8497,1050,63,Low,0.47,Tropical,15
+8498,1050,54,Medium,0.47,Tropical,4
+8499,1050,76,Low,0.51,Semi-arid,10
+8500,1050,8,High,0.42,Semi-arid,9

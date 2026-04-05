@@ -1,0 +1,81 @@
+treatment_id,name,type,cost_level
+1,Tricyclazole,Chemical,Medium
+2,Carbendazim,Chemical,Low
+3,Copper Oxychloride,Chemical,Low
+4,Mancozeb,Chemical,Low
+5,Propiconazole,Chemical,Medium
+6,Tebuconazole,Chemical,Medium
+7,Azoxystrobin,Chemical,High
+8,Chlorothalonil,Chemical,Medium
+9,Thiram,Chemical,Low
+10,Captan,Chemical,Medium
+11,Streptocycline,Chemical,Medium
+12,Bordeaux Mixture,Chemical,Low
+13,Sulfur,Chemical,Low
+14,Thiophanate Methyl,Chemical,Medium
+15,Hexaconazole,Chemical,Medium
+16,Trichoderma,Biological,Low
+17,Pseudomonas,Biological,Low
+18,Bacillus,Biological,Medium
+19,Neem Oil,Organic,Low
+20,Garlic Extract,Organic,Low
+21,Panchagavya,Organic,Low
+22,Cow Urine,Organic,Low
+23,Vermicompost Tea,Organic,Low
+24,Jeevamrut,Organic,Low
+25,Beejamrut,Organic,Low
+26,Neemastra,Organic,Low
+27,Brahmastra,Organic,Low
+28,Agniastra,Organic,Low
+29,Crop Rotation,Cultural,Low
+30,Resistant Varieties,Cultural,Medium
+31,Seed Treatment,Cultural,Low
+32,Field Sanitation,Cultural,Low
+33,Roguing,Cultural,Low
+34,Burning Infected Parts,Cultural,Low
+35,Soil Solarization,Cultural,Low
+36,Deep Plowing,Cultural,Low
+37,Proper Drainage,Cultural,Medium
+38,Balanced Fertilization,Cultural,Medium
+39,Timely Sowing,Cultural,Low
+40,Proper Spacing,Cultural,Low
+41,Zinc Sulfate,Chemical,Low
+42,Ferrous Sulfate,Chemical,Low
+43,Magnesium Sulfate,Chemical,Low
+44,Boron,Chemical,Low
+45,Manganese Sulfate,Chemical,Low
+46,Lime Application,Chemical,Low
+47,Gypsum,Chemical,Low
+48,Potash,Chemical,Low
+49,DAP Fertilizer,Chemical,Medium
+50,Urea,Chemical,Low
+51,NPK Complex,Chemical,Medium
+52,Micronutrient Mix,Chemical,Medium
+53,Validamycin,Chemical,High
+54,Kasugamycin,Chemical,High
+55,Metalaxyl,Chemical,Medium
+56,Cymoxanil,Chemical,Medium
+57,Dimethomorph,Chemical,High
+58,Flubendiamide,Chemical,High
+59,Spinosad,Chemical,High
+60,Imidacloprid,Chemical,Medium
+61,Chlorpyrifos,Chemical,Medium
+62,Quinalphos,Chemical,Low
+63,Malathion,Chemical,Low
+64,Dichlorvos,Chemical,Medium
+65,Monocrotophos,Chemical,Medium
+66,Dimethoate,Chemical,Low
+67,Acephate,Chemical,Medium
+68,Profenofos,Chemical,Medium
+69,Lambda Cyhalothrin,Chemical,Medium
+70,Cypermethrin,Chemical,Low
+71,Deltamethrin,Chemical,Medium
+72,Bifenthrin,Chemical,Medium
+73,Fipronil,Chemical,High
+74,Cartap Hydrochloride,Chemical,Medium
+75,Buprofezin,Chemical,High
+76,Acetamiprid,Chemical,Medium
+77,Thiamethoxam,Chemical,Medium
+78,Emamectin Benzoate,Chemical,High
+79,Indoxacarb,Chemical,High
+80,Rynaxypyr,Chemical,High

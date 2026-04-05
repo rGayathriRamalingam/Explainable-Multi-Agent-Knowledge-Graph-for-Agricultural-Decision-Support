@@ -1,0 +1,41 @@
+scheme_id,scheme_name,scheme_type,focus_area,applicable_crop_categories,applicable_locations,applicable_seasons,description,eligibility,benefits,conflict_resolution
+1,PM-KISAN,Central,Income Support,All,All India,All,Direct income support ₹6000/year to farmers,Landholding farmers; marginal/small/medium,₹6000/year in 3 instalments; reduces distress; supports all crops,true
+2,PMFBY,Central,Crop Insurance,All,All India,All,Pradhan Mantri Fasal Bima Yojana — crop loss insurance,All farmers including sharecroppers,Premium subsidy; claim for yield/loss; covers natural calamities,true
+3,PM-ASHA,Central,Price Support,"Cereal,Oilseed,Pulse",All India,"Kharif,Rabi",Ensures MSP for oilseeds pulses copra,Producers of oilseeds pulses copra,Price assurance; procurement support; reduces crop conflict for same-season crops,true
+4,PKVY,Central,Organic Farming,All,All India,All,Paramparagat Krishi Vikas Yojana — organic cluster farming,Farmers in cluster; 3-year commitment,Support for organic inputs; premium prices; crop diversification,true
+5,NMOOP,Central,Oilseed Production,Oilseed,All India,"Kharif,Rabi",National Mission on Oilseeds and Oil Palm,Oilseed growers,Seed subsidy; MSP; area expansion; reduces cereal-oilseed conflict,true
+6,NHM,Central,Horticulture,"Fruit,Vegetable,Spice",All India,All,National Horticulture Mission,Horticulture farmers,Planting material; drip; cold storage; diversification from staples,true
+7,MIDH,Central,Integrated Horticulture,"Fruit,Vegetable,Ornamental",All India,All,Mission for Integrated Development of Horticulture,Same as NHM,Integrated development; post-harvest; marketing,true
+8,RKVY,Central,Agricultural Development,All,All India,All,Rashtriya Krishi Vikas Yojana,State/group projects,Flexible funding; location-specific crops; conflict resolution projects,true
+9,NFSM,Central,Food Security,"Cereal,Pulse",All India,"Kharif,Rabi",National Food Security Mission,Cereal and pulse growers,Seed; technology; productivity; supports crop rotation to reduce conflict,true
+10,SMAM,Central,Farm Mechanization,All,All India,All,Sub-Mission on Agricultural Mechanization,All farmers,Subsidy on machinery; custom hiring; reduces labour conflict between overlapping crops,true
+11,ATMA,Central,Technology Dissemination,All,All India,All,Agricultural Technology Management Agency,Farmers and groups,Extension; best practices; crop planning to avoid conflicts,true
+12,MNREGS-Agri,Central,Rural Employment,"Fodder,Plantation",All India,All,MGNREGA linked to farm bunding and plantation,Rural households,Work for land development; fodder/plantation; alternative to single-crop conflict,true
+13,NMAET,Central,Agri Extension,All,All India,All,National Mission for Agricultural Extension and Technology,All farmers,Extension services; KVKs; advisory on crop choice and conflicts,true
+14,Soil Health Card,Central,Soil Management,All,All India,All,Soil testing and fertilizer recommendation,All farmers,Free soil test; crop-specific recommendation; reduces nutrient conflict,true
+15,PM-KSY,Central,Water Conservation,All,All India,"Kharif,Rabi",Per Drop More Crop — micro irrigation,Farmers adopting drip/sprinkler,Subsidy on micro-irrigation; supports multiple crops; water conflict reduction,true
+16,PMKK,Central,Cold Chain,"Fruit,Vegetable",All India,All,Cold storage and supply chain for perishables,Horticulture farmers,Cold chain subsidy; reduces glut; supports diversification,true
+17,NABARD KCC,Central,Credit,All,All India,All,Kisan Credit Card — short-term crop loans,All farmers,Credit for crops; flexible for crop change; supports conflict resolution,true
+18,ISAM,Central,Storage,"Cereal,Pulse,Oilseed",All India,Rabi,Integrated Scheme on Agriculture Marketing,Producers of notified crops,Storage subsidy; market access; reduces same-season sell conflict,true
+19,ACABC,Central,Agribusiness,All,All India,All,Agri Clinics and Agri Business Centres,Agri graduates,Support to set up advisory; crop planning; conflict advisory,true
+20,PMKVY-Agri,Central,Skill Development,All,All India,All,Agricultural skill training scheme,Youth and farmers,Training in modern practices; crop selection; conflict management,true
+21,TN Uzhavar Passport,State-TN,Identity+Credit,All,Tamil Nadu,All,Farmer registration and welfare scheme,TN farmers,Identity; credit; benefits across crops,true
+22,TN CM Drought Relief,State-TN,Disaster Relief,"Cereal,Pulse,Oilseed",Tamil Nadu,Kharif,Drought compensation for TN farmers,Affected TN farmers,Relief when crop fails; supports crop switch,true
+23,TN Crop Loan Waiver,State-TN,Debt Relief,All,Tamil Nadu,All,Agricultural loan waiver for TN farmers,Eligible TN farmers,Debt relief; fresh start for crop choice,true
+24,TN Precision Farming,State-TN,Technology,"Vegetable,Fruit",Tamil Nadu,All,Precision farming dev project TN,TN horticulture farmers,Technology; optimal crop mix; less conflict,true
+25,TN Banana Mission,State-TN,Horticulture,Fruit,Tamil Nadu,All,Banana cultivation promotion in TN,Banana growers in TN,Support for banana; alternative to paddy conflict,true
+26,TN Sugarcane Dev,State-TN,Cash Crop,Sugar,Tamil Nadu,Perennial,Sugarcane productivity and price support,Sugarcane growers TN,Productivity; price; long-duration crop clarity,true
+27,TN Floricultural Mission,State-TN,Horticulture,Ornamental,Tamil Nadu,All,Flower cultivation and export promotion TN,Flower growers TN,Diversification; export; no season conflict with food crops,true
+28,TN Pulse Village,State-TN,Food Security,Pulse,Tamil Nadu,Rabi,Pulse cultivation cluster scheme TN,Pulse growers TN,Cluster approach; MSP; Rabi alternative,true
+29,WDPSM Maharashtra,State-MH,Watershed,All,Maharashtra,Kharif,Watershed development for rain-fed areas,MH watershed areas,Water harvesting; crop planning; conflict reduction,true
+30,MP Bhavantar Bhugtan,State-MP,Price Support,"Oilseed,Pulse",Madhya Pradesh,Kharif,Price difference payment for farmers,MP oilseed/pulse growers,Price support; reduces crop conflict for oilseeds/pulses,true
+31,UP Kisan Uday,State-UP,Solar Pumps,All,Uttar Pradesh,All,Solar pump distribution for irrigation,UP farmers,Solar pumps; irrigation for multiple crops; reduces water conflict,true
+32,Punjab Smart Farming,State-PB,Technology,Cereal,Punjab,"Kharif,Rabi",Digital agri services for Punjab farmers,Punjab farmers,Digital advisory; crop rotation; conflict awareness,true
+33,Kerala Coconut Dev,State-KL,Plantation,Plantation,Kerala,Perennial,Coconut plantation development board,Kerala coconut growers,Plantation support; perennial crop; no seasonal conflict,true
+34,AP YSR Rythu Bharosa,State-AP,Income Support,All,Andhra Pradesh,All,AP farmer income support ₹13500/year,AP farmers,₹13500/year; supports any crop choice,true
+35,Telangana Rythu Bandhu,State-TG,Income Support,All,Telangana,All,Investment support per acre for TG farmers,Telangana farmers,Per-acre support; crop-neutral; conflict resolution,true
+36,Karnataka RKY,State-KA,Krishi,All,Karnataka,All,Raitha Kshema Yojana — farmer welfare KA,Karnataka farmers,Welfare; insurance; crop support,true
+37,WBMA West Bengal,State-WB,Marketing,"Vegetable,Fruit",West Bengal,All,Farmer-market direct link WB,WB horticulture farmers,Market link; diversification; reduces vegetable conflict,true
+38,Rajasthan Kisan Mitra,State-RJ,Dryland Farming,"Cereal,Pulse",Rajasthan,Kharif,Support for desert-zone farmers,Rajasthan dryland farmers,Dryland crops; low water conflict,true
+39,NE Organic Mission,Central-NE,Organic,All,North East India,All,Organic farming mission for NE states,NE farmers,Organic support; diversification; conflict-free practices,true
+40,PMKM Spice Mission,Central,Spice Dev,Spice,Spice-growing states,All,PM Krishi-Mitra for spice promotion,Spice growers,Spice promotion; intercropping; reduces monocrop conflict,true
